@@ -1,31 +1,31 @@
 {
-  "lastUpdated": "2026-11-28T07:41:17.623557Z",
-  "totalAdded": 44,
-  "totalRemoved": 9,
-  "totalNew": 9,
-  "totalUpdated": 35,
+  "lastUpdated": "2026-11-28T19:58:10.381614Z",
+  "totalAdded": 0,
+  "totalRemoved": 0,
+  "totalNew": 0,
+  "totalUpdated": 0,
   "totalCommits": 5,
   "commits": [
     {
-      "sha": "750586292483ee68234630d8b0b1f4fc0dc7cbf4",
-      "date": "2026-11-28T00:10:46Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
+      "sha": "3ba45b759e0ee94b182a5e74377ebfd2bf3b4504",
+      "date": "2026-11-28T06:41:28Z",
+      "message": "updated 2 pages",
       "added": [
         {
-          "link": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "link": "* ⭐ **[SeaDex](https://seadex.moe/)** or [SeaDex Mirror](https://seadex.pages.dev/) - Anime Video Quality Guide / [Docs](https://releases.moe/about)",
           "source": "video",
           "type": "updated",
-          "relatedLink": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
-        },
-        {
-          "link": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+          "relatedLink": "* ⭐ **[SeaDex](https://releases.moe/)** or [SeaDex Mirror](https://seadex.pages.dev/) - Anime Video Quality Guide / [Docs](https://releases.moe/about)"
         }
       ],
-      "removed": [],
-      "isHistorical": false
+      "removed": [
+        {
+          "link": "* [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - Video Face Swap / Windows, macOS, Linux",
+          "source": "video-tools",
+          "type": "removed"
+        }
+      ],
+      "isHistorical": true
     },
     {
       "sha": "450c6b3d27443b50b9714f4a7ed6bfd8438d5154",
@@ -312,28 +312,28 @@
           "type": "removed"
         }
       ],
-      "isHistorical": false
+      "isHistorical": true
     },
     {
-      "sha": "3ba45b759e0ee94b182a5e74377ebfd2bf3b4504",
-      "date": "2026-11-28T06:41:28Z",
-      "message": "updated 2 pages",
+      "sha": "750586292483ee68234630d8b0b1f4fc0dc7cbf4",
+      "date": "2026-11-28T00:10:46Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
       "added": [
         {
-          "link": "* ⭐ **[SeaDex](https://seadex.moe/)** or [SeaDex Mirror](https://seadex.pages.dev/) - Anime Video Quality Guide / [Docs](https://releases.moe/about)",
+          "link": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
           "source": "video",
           "type": "updated",
-          "relatedLink": "* ⭐ **[SeaDex](https://releases.moe/)** or [SeaDex Mirror](https://seadex.pages.dev/) - Anime Video Quality Guide / [Docs](https://releases.moe/about)"
-        }
-      ],
-      "removed": [
+          "relatedLink": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
         {
-          "link": "* [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - Video Face Swap / Windows, macOS, Linux",
-          "source": "video-tools",
-          "type": "removed"
+          "link": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
         }
       ],
-      "isHistorical": false
+      "removed": [],
+      "isHistorical": true
     },
     {
       "sha": "739c35d7c9d1cc6b89480d6768fbb89b00596991",
