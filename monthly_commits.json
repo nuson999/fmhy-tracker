@@ -1,8 +1,354 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-11-28T19:58:10.547422Z",
-  "totalCommits": 102,
+  "generatedAt": "2026-11-29T07:19:16.925635Z",
+  "totalCommits": 105,
   "commits": [
+    {
+      "sha": "f8402eeda94facfe9c5a20cbd64a1eca61992cb5",
+      "date": "2026-11-29T06:49:17Z",
+      "message": "updated 14 pages",
+      "added": [
+        {
+          "link": "* [⁠The Listening Room](https://thelisteningroom.net/) - DJ Mixes / Compilations",
+          "source": "audio",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠rox](https://rox.music/) - Audio Player / Windows, macOS, Linux / [GitHub](https://github.com/zealsprince/rox)",
+          "source": "audio",
+          "type": "new"
+        },
+        {
+          "link": "* **Note** - Always scan downloaded software with **[VirusTotal](https://www.virustotal.com/gui/)** before installation and run it in a sandboxed environment like **[Triage](https://tria.ge/)** to prevent system compromise. Note that any apps with fake names are generally not worth using. Many popular file hosts have download buttons that redirect to fake malicious download pages. Using the full version of [uBlock Origin](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_adblocking) can prevent this but it doesn't always work. Read this [guide](https://rentry.co/is-it-safe-to-download) to learn what fake malicious download pages look like and how to avoid them. A general rule is to avoid download pages that open in a new tab or redirected page, real downloads happen within the same page as the file host.",
+          "source": "downloading",
+          "type": "updated",
+          "relatedLink": "* **Note** - Always scan downloaded software with **[VirusTotal](https://www.virustotal.com/gui/)** before installation and run it in a sandboxed environment like **[Triage](https://tria.ge/)** to prevent system compromise. Note that any apps with fake names are generally not worth using. Many popular file hosts have download buttons that redirect to fake malicious download pages. Using the full version of [uBlock Origin](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_adblocking) can prevent this but it doesn't always work. Read this [guide](https://cs.rin.ru/forum/viewtopic.php?f=14&t=159345) to learn what fake malicious download pages look like and how to avoid them. A general rule is to avoid download pages that open in a new tab or redirected page, real downloads happen within the same page as the file host."
+        },
+        {
+          "link": "* **Note** - General DDL sites use multiple sources, so it's best to avoid them for software and games. If needed, use **[redirect bypassers](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools/#wiki_.25B7_redirect_bypass)** to skip link shorteners. Many popular file hosts have download buttons that redirect to fake malicious download pages. Using the full version of [uBlock Origin](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_adblocking) can prevent this but it doesn't always work. Read this [guide](https://rentry.co/is-it-safe-to-download) to learn what fake malicious download pages look like and how to avoid them. A general rule is to avoid download pages that open in a new tab or redirected page, real downloads happen within the same page as the file host.",
+          "source": "downloading",
+          "type": "updated",
+          "relatedLink": "* **Note** - General DDL sites use multiple sources, so it's best to avoid them for software and games. If needed, use **[redirect bypassers](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools/#wiki_.25B7_redirect_bypass)** to skip link shorteners. Many popular file hosts have download buttons that redirect to fake malicious download pages. Using the full version of [uBlock Origin](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_adblocking) can prevent this but it doesn't always work. Read this [guide](https://cs.rin.ru/forum/viewtopic.php?f=14&t=159345) to learn what fake malicious download pages look like and how to avoid them. A general rule is to avoid download pages that open in a new tab or redirected page, real downloads happen within the same page as the file host."
+        },
+        {
+          "link": "* [⁠MathNet](https://mathnet.mit.edu/) - Math Equations / Problems",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠CarbonCost](https://carboncost.me/) - Compare Carbon Emission Costs of Everyday Things",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠AnkerGames Launcher](https://ankergames.net/launcher) - Game Launcher / Downloader / Achievement Support / Windows, Linux",
+          "source": "gaming-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [Archipelago](https://archipelago.gg/) - Multi-Game Randomizer / Cross-Game Modification System / [Games Sheet](https://docs.google.com/spreadsheets/d/1iuzDTOAvdoNe8Ne8i461qGNucg5OuEoF-Ikqs8aUQZw/)",
+          "source": "gaming-tools",
+          "type": "updated",
+          "relatedLink": "* [Archipelago](https://archipelago.gg/) - Multi-Game Randomizer"
+        },
+        {
+          "link": "* [Home Headquarters](https://homeheadquarters.net/) or [Destination Home](https://destinationhome.online/) - PlayStation Home Revival Projects",
+          "source": "gaming-tools",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[Fishstrap](https://fishstrap.app)** or **[Corestrap](https://corestrap.app/)** / [Discord](https://discord.com/invite/nKjV3mGq6R) / [GitHub](https://github.com/bloxstraplabs/bloxstrap) - Roblox Player + Studio Bootstrapper",
+          "source": "gaming-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Fishstrap](https://fishstrap.app)** or **[Bloxstrap](https://bloxstraplabs.com/)** / [Discord](https://discord.com/invite/nKjV3mGq6R) / [GitHub](https://github.com/bloxstraplabs/bloxstrap) - Roblox Player + Studio Bootstrapper"
+        },
+        {
+          "link": "* **Note** - Many popular file hosts have download buttons that redirect to fake malicious download pages. Using the full version of [uBlock Origin](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_adblocking) can prevent this but it doesn't always work. Check [this guide](https://rentry.co/is-it-safe-to-download) to learn what fake malicious download pages look like and how to avoid them. A general rule is to avoid download pages that open in a new tab or redirected page, real downloads happen within the same page as the file host.",
+          "source": "gaming",
+          "type": "updated",
+          "relatedLink": "* **Note** - Many popular file hosts have download buttons that redirect to fake malicious download pages. Using the full version of [uBlock Origin](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_adblocking) can prevent this but it doesn't always work. Check [this guide](https://cs.rin.ru/forum/viewtopic.php?f=14&t=159345) to learn what fake malicious download pages look like and how to avoid them. A general rule is to avoid download pages that open in a new tab or redirected page, real downloads happen within the same page as the file host."
+        },
+        {
+          "link": "* ⭐ **[AnkerGames](https://ankergames.net/)** - Download / Torrent (Sign-Up, 7 Monthly) / Pre-Installed / [Launcher](https://ankergames.net/launcher) / [Fluxer](https://fluxer.gg/1Tt9Lw5B) / [Subreddit](https://www.reddit.com/r/Anker_Games_/) / [Discord](https://discord.gg/nnMnGzDbwg)",
+          "source": "gaming",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[AnkerGames](https://ankergames.net/)** - Download / Torrent (Sign-Up, 7 Monthly) / Pre-Installed / [Fluxer](https://fluxer.gg/1Tt9Lw5B) / [Subreddit](https://www.reddit.com/r/Anker_Games_/) / [Discord](https://discord.gg/nnMnGzDbwg)"
+        },
+        {
+          "link": "* [Quiver Launcher](https://quiverlauncher.com/) / [GitHub](https://github.com/tgeorgiadis/quiver-launcher) or [⁠Recomp Launcher](https://recomplauncher.com/) / [GitHub](https://github.com/elripalda/RecompLauncher) or [Decomp Buddy](https://decompbuddy.com/) - Launch / Manage Recompiled Games",
+          "source": "gaming",
+          "type": "updated",
+          "relatedLink": "* [Quiver Launcher](https://quiverlauncher.com/) / [GitHub](https://github.com/tgeorgiadis/quiver-launcher) or [Decomp Buddy](https://decompbuddy.com/) - Launch / Manage Recompiled Games ⁠"
+        },
+        {
+          "link": "* [Home Headquarters](https://homeheadquarters.net/) or [Destination Home](https://destinationhome.online/) - PlayStation Home Revival Projects",
+          "source": "gaming",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Jinxed](https://jinxed.party/) - Multiplayer Trivia Game / [Discord](https://discord.com/invite/SKhfPsTvSf)",
+          "source": "gaming",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Daily Orbs](https://dailyorbs.com/) - Daily Trivia Puzzles",
+          "source": "gaming",
+          "type": "new"
+        },
+        {
+          "link": "* [Familypedia](https://familypedia.fandom.com/) or [Gramps](https://gramps-project.org/blog/) - Find Family Trees",
+          "source": "misc",
+          "type": "updated",
+          "relatedLink": "* [Familypedia](https://familypedia.fandom.com/), [Gramps](https://gramps-project.org/blog/), [FamilySearch](https://www.familysearch.org/) or [WikiTree](https://wikitree.com/) - Find Family Trees"
+        },
+        {
+          "link": "* ⭐ **[Valenced](https://valenced.app/)** / [Discord](https://discord.com/invite/dtBTQHYSx4) / [Fonts](https://github.com/Rairof/Theme-Fonts), [2](https://github.com/Purple-EyeZ/Bunny-Fonts) / [GitHub](https://github.com/Valenced), **[⁠raincord](https://www.raincord.dev/)** / [Discord](https://discord.gg/qkdPGunwjW) or [⁠Unbound](https://unbound.rip/) / [GitHub](https://github.com/marioparaschiv/unbound) - Modded Discord Clients",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Valenced](https://valenced.app/)** / [Discord](https://discord.com/invite/dtBTQHYSx4) / [Fonts](https://github.com/Rairof/Theme-Fonts), [2](https://github.com/Purple-EyeZ/Bunny-Fonts) / [GitHub](https://github.com/Valenced) or **[⁠raincord](https://www.raincord.dev/)** / [Discord](https://discord.gg/qkdPGunwjW) - Modded Discord Clients"
+        },
+        {
+          "link": "* [Nexa App](https://nexa.mov/apps) - Movies / TV / Anime",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[⁠raincord](https://www.raincord.dev/)** / [Discord](https://discord.gg/qkdPGunwjW) or [⁠Unbound](https://unbound.rip/) / [GitHub](https://github.com/marioparaschiv/unbound) - Modded Discord Clients",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[⁠raincord](https://www.raincord.dev/)** - Modded Discord Clients / [Discord](https://discord.gg/qkdPGunwjW)"
+        },
+        {
+          "link": "* [Is It Safe to Download?](https://rentry.co/is-it-safe-to-download) - Guide to Verifying Links & Files Safely",
+          "source": "privacy",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠rifteyy](https://rifteyy.org/) - Malware Removal Guides / Blog / [Infostealer Prevention / Recovery](https://rifteyy.org/report/the-ultimate-guide-to-infostealers)",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [⁠rifteyy](https://rifteyy.org/) - Malware Removal Guides / Blog / [Infostealer Prevention / Recovery](https://rifteyy.org/report/the-ultimate-guide-to-infostealers)"
+        },
+        {
+          "link": "* ⭐ **[Cloudflare One](https://one.one.one.one/)** or [Oblivion](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/alt-warp-clients.md) - Free / Unlimited / [Wireguard](https://rentry.co/foss-warp) (kill switch) / [Discord](https://discord.com/invite/cloudflaredev)",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Cloudflare One](https://one.one.one.one/)** or / [Oblivion](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/alt-warp-clients.md) - Free / Unlimited / [Wireguard](https://rentry.co/foss-warp) (kill switch) / [Discord](https://discord.com/invite/cloudflaredev)"
+        },
+        {
+          "link": "* [Cover](https://frenchfrysoftware.com/cover/), [Comic Library Utilities](https://clucomics.org/) / [GitHub](https://github.com/allaboutduncan/comic-utils), [MComix](https://sourceforge.net/projects/mcomix/), [CBR Reader](https://www.cdisplayex.com/), [Stump](https://www.stumpapp.dev/), [⁠GonVisor](https://www.gonvisor.com/), [comic-book-reader](https://github.com/binarynonsense/comic-book-reader), [OpenComic](https://github.com/ollm/OpenComic) or [YACReader](https://yacreader.com/) / [Discord](https://discord.gg/dA5xABa85j) / [GitHub](https://github.com/YACReader/yacreader) - Comic Readers / Managers",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* [Cover](https://frenchfrysoftware.com/cover/), [Comic Library Utilities](https://clucomics.org/) / [GitHub](https://github.com/allaboutduncan/comic-utils), [MComix](https://sourceforge.net/projects/mcomix/), [CBR Reader](https://www.cdisplayex.com/), [Stump](https://www.stumpapp.dev/), [⁠GonVisor](https://www.gonvisor.com/), [comic-book-reader](https://github.com/binarynonsense/comic-book-reader), [OpenComic](https://github.com/ollm/OpenComic) or [YACReader](https://yacreader.com/) - Comic Readers / Managers"
+        },
+        {
+          "link": "* [Loading Artist](https://loadingartist.com/) - Webcomics / [Discord](https://discord.gg/loadingartist)",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* [Loading Artist](https://loadingartist.com/) - Webcomics"
+        },
+        {
+          "link": "* [⁠Comic Studio](https://comic.studio/browse) - Webcomics / [Discord](https://discord.gg/UCtUShgZSc)",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* [⁠Comic Studio](https://comic.studio/browse) - Webcomics"
+        },
+        {
+          "link": "* ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://manga.st/), [3](https://mangadot.st/), [4](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://manga.st/), [3](https://mangadot.st/) / [Matrix](https://fuckdm.ca/)"
+        },
+        {
+          "link": "* [⁠Mighty Avengers](https://mightyavengers.net/) - Avengers Comics Database + Summaries",
+          "source": "reading",
+          "type": "new"
+        },
+        {
+          "link": "* [Lurkology](https://lurkology.com/) - Twitch Chat History / Logs",
+          "source": "social-media-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [delete-likes-from-x-com.md](https://gist.github.com/aymericbeaumet/d1d6799a1b765c3c8bc0b675b1a1547d) - Delete X.com Likes / Favorites",
+          "source": "social-media-tools",
+          "type": "updated",
+          "relatedLink": "* [delete-likes-from-x-com.md](https://gist.github.com/aymericbeaumet/d1d6799a1b765c3c8bc0b675b1a1547d) - Delete X.com Likes / Favorites"
+        },
+        {
+          "link": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Catflix](https://catflix.mov/)**, [2](https://beta.cinecat.eu/) - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)"
+        },
+        {
+          "link": "* 🌟 **[Miruro](https://miruro.cx)** or [AniVault](https://anivault.tv/) - Hard Subs / Soft Subs / Dub / Auto-Next / [Status](https://status.miruro.com/) / [Subreddit](https://www.reddit.com/r/miruro/) / [Discord](https://discord.com/invite/kuon)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Miruro](https://miruro.cx)** or [AniVault](https://anivault.tv/) - Hard Subs / Soft Subs / Dub / Auto-Next / [Status](https://status.miruro.com/) / [Subreddit](https://www.reddit.com/r/miruro/)"
+        },
+        {
+          "link": "* [Itasha](https://itasha.live/) - Sub / Dub / Auto-Next",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Parade TV](https://taylor.fyi/parade/) - Macy's Thanksgiving Day Parade Archive (1924 to Now)",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [Strumyk](https://strumyk.pk/) or [Strims24](https://strims24.st/) / [Status](https://strumyk.domains/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Strumyk](https://strumyk.pk/) or [Strims24](https://strims24.st/) / [Status](https://strumyk.domains/)"
+        },
+        {
+          "link": "* [Nexa App](https://nexa.mov/apps) - Streaming App / Windows, macOS, Linux",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [Nexa App](https://nexa.mov/apps) - Streaming App",
+          "source": "video",
+          "type": "new"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [Usenet File Hashes](https://gist.github.com/4chenz/de3a3490aff19fd72e4fdd9b7dafc8f4) - Link File Hashes",
+          "source": "downloading",
+          "type": "removed"
+        },
+        {
+          "link": "* [Cut The Knot](https://cut-the-knot.org/) or [⁠MathNet](https://mathnet.mit.edu/) - Math Equations / Problems",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Anker Launcher](https://ankergames.net/launcher) - Game Launcher / Downloader / Achievement Support / Windows, Linux",
+          "source": "gaming-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [LuaTools](https://lua.tools/) - Steam Game Unlocker w/ Multitool, DLC Unlocker + Auto Online Fix / [Discord](https://discord.gg/luatools) / [GitHub](https://github.com/madoiscool/LuaTools)",
+          "source": "linux-macos",
+          "type": "removed"
+        },
+        {
+          "link": "* [zarzel's workshop](https://t.me/zarzelworkshop) - Tweaked Apps",
+          "source": "mobile",
+          "type": "removed"
+        },
+        {
+          "link": "* [tweetXer](https://github.com/lucahammer/tweetXer) - Delete X.com Posts",
+          "source": "privacy",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Twitch Logs](https://tv.supa.sh/logs) - Twitch Chat History / Logs",
+          "source": "social-media-tools",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true,
+      "dateGroup": "today"
+    },
+    {
+      "sha": "7b27cd122954b70a0310903b0df746ecaf68872f",
+      "date": "2026-11-29T00:12:40Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[7Movies](https://7movies.ws/)**, [2](https://7movies.ac/), [3](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7domains.fans/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[7Movies](https://7movies.ws/)**, [2](https://7movies.ac/), [3](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7domains.fans/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
+        },
+        {
+          "link": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true,
+      "dateGroup": "today"
+    },
+    {
+      "sha": "0245ac6b308dabb2690fc3903991a4d68e320a12",
+      "date": "2026-11-28T23:29:47Z",
+      "message": "updated 6 pages",
+      "added": [
+        {
+          "link": "* ⭐ **[⁠ytm-rs](https://grapedjuice.github.io/ytm-rs/)** - YouTube Music Client / Windows, macOS, Linux / [GitHub](https://github.com/grapedjuice/ytm-rs)",
+          "source": "audio",
+          "type": "updated",
+          "relatedLink": "* [⁠ytm-rs](https://grapedjuice.github.io/ytm-rs/) - YouTube Music Client / Windows, macOS, Linux / [GitHub](https://github.com/grapedjuice/ytm-rs)"
+        },
+        {
+          "link": "* [EasyPeasy](https://easypeasymethod.org/), [2](https://gitlab.com/snuggy/easypeasy) / [Audiobook](https://youtu.be/ZktxO6adTnI) / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/easypeasy-critical.md) or [QuitPornEasily](https://quitporneasily.com/) - Painlessly Quit Pornography",
+          "source": "misc",
+          "type": "updated",
+          "relatedLink": "* [EasyPeasy](https://easypeasymethod.org/), [2](https://gitlab.com/snuggy/easypeasy) / [Audiobook](https://youtu.be/ZktxO6adTnI) or [QuitPornEasily](https://quitporneasily.com/) - Painlessly Quit Pornography"
+        },
+        {
+          "link": "* [Thoát Porn Luận](https://thu-tram.github.io/tpl/) - Porn Quitting Guide / EasyPeasy Translation / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/easypeasy-critical.md)",
+          "source": "non-english",
+          "type": "updated",
+          "relatedLink": "* [Thoát Porn Luận](https://thu-tram.github.io/tpl/) - Porn Quitting Guide / EasyPeasy Translation"
+        },
+        {
+          "link": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / Ad-Toggle"
+        },
+        {
+          "link": "* [ThugTV](https://thugtv.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [ThugTV](https://thugtv.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
+        },
+        {
+          "link": "* [StreamSports99](https://streamsports99.is) / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[StreamSports99](https://streamsports99.is)** / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)"
+        },
+        {
+          "link": "* [BINTV](https://www.bintv.cc/) / [Discord](https://discord.com/invite/fp3EQjFAJQ)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [BINTV](https://www.bintv.cc/) / [Discord](https://discord.com/invite/fp3EQjFAJQ)"
+        },
+        {
+          "link": "* [⁠VyseTV](https://vysetv.cc/) - Streaming App / [Discord](https://discord.gg/bbkVHRHnRk)",
+          "source": "video",
+          "type": "new"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [r/degoogle](https://www.reddit.com/r/degoogle) - Google App Alternatives",
+          "source": "privacy",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true,
+      "dateGroup": "yesterday"
+    },
     {
       "sha": "3ba45b759e0ee94b182a5e74377ebfd2bf3b4504",
       "date": "2026-11-28T06:41:28Z",
@@ -23,7 +369,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "450c6b3d27443b50b9714f4a7ed6bfd8438d5154",
@@ -311,7 +657,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "750586292483ee68234630d8b0b1f4fc0dc7cbf4",
@@ -333,7 +679,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "739c35d7c9d1cc6b89480d6768fbb89b00596991",
@@ -767,7 +1113,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "13755f6fd3cadfe724fc8a12d34c4a8a2e9e9d5a",
@@ -789,7 +1135,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "ce1694126b6b03a016700bdfaa261854d6450b32",
@@ -2828,7 +3174,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "dateGroup": "earlier"
     },
     {
       "sha": "ead96efadf3f6eaafff945adcc931d263a94ba05",
@@ -2850,7 +3196,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "dateGroup": "earlier"
     },
     {
       "sha": "991c9a0d248f8ab56e21601399c23335a061b6e6",
