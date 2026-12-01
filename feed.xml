@@ -5,9 +5,54 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 08:09:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:55:09 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/3f0a49f975090e23876683ee68a72043c74744a4</guid>
+      <link>https://github.com/fmhy/edit/commit/3f0a49f975090e23876683ee68a72043c74744a4</link>
+      <pubDate>Tue, 01 Dec 2026 00:15:01 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/3f0a49f975090e23876683ee68a72043c74744a4">3f0a49f9</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://popcornmovies.st/"><strong>PopcornMovies</strong></a> or <a href="https://bingebox.ac/">BingeBox</a> - 4K / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="https://popcornmovies.st/"><strong>PopcornMovies</strong></a> or <a href="https://bingebox.ac/">BingeBox</a> - 4K / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="https://popcornmovies.st/"><strong>PopcornMovies</strong></a> or <a href="https://bingebox.ac/">BingeBox</a> - 4K / External Subs / Ad-Toggle</li>
+<li>[video] ⭐ <a href="https://www.rivestream.app/"><strong>Rive</strong></a>, <a href="https://rivestream.st/">2</a>, <a href="https://rivestream.pro/">3</a>, <a href="https://rivestream.cz/">4</a> or <a href="https://watch.corsflix.net">CorsFlix</a>, <a href="https://watch.corsflix.dpdns.org">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/rivestream">Status</a> / <a href="https://discord.gg/6xJmJja8fV">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://www.rivestream.app/"><strong>Rive</strong></a>, <a href="https://rivestream.st/">2</a>, <a href="https://rivestream.pro/">3</a>, <a href="https://rivestream.cz/">4</a> or <a href="https://watch.corsflix.net">CorsFlix</a>, <a href="https://watch.corsflix.dpdns.org">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/rivestream">Status</a> / <a href="https://discord.gg/6xJmJja8fV">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://www.rivestream.app/"><strong>Rive</strong></a>, <a href="https://rivestream.st/">2</a>, <a href="https://rivestream.pro/">3</a>, <a href="https://rivestream.cz/">4</a> or <a href="https://watch.corsflix.net">CorsFlix</a>, <a href="https://watch.corsflix.dpdns.org">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/rivestream">Status</a> / <a href="https://discord.gg/6xJmJja8fV">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 7 updated, 6 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</guid>
+      <link>https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</link>
+      <pubDate>Mon, 30 Nov 2026 10:58:07 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf">b529e683</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[image-tools] <a href="https://o-dan.net/en/">O-DAN</a> or <a href="https://librestock.com/">LibreStock</a> - Stock Photo Search Engines</li>
+<li>[image-tools] <a href="https://downpic.cc">DownPic</a> - Paid Stock Photo Downloader</li>
+</ul>
+<h3>Updated Links (7)</h3>
+<ul>
+<li>[ai] ⭐ <a href="https://chat.z.ai/"><strong>⁠Z.ai</strong></a> - GLM 5.4 / GLM 5.3 Flash / Agent / Slides / Sign-Up / <a href="https://discord.gg/QR7SARHRxK">Discord</a> / <a href="https://github.com/zai-org">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://chat.z.ai/"><strong>⁠Z.ai</strong></a> - GLM 5.4 / GLM 5.3 Flash / Agent / Slides / Sign-Up / <a href="https://discord.gg/QR7SARHRxK">Discord</a> / <a href="https://github.com/zai-org">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://chat.z.ai/"><strong>⁠Z.ai</strong></a> - GLM 5.4 / GLM 5.3 Flash / Agent / Slides / Sign-Up / <a href="https://discord.gg/QR7SARHRxK">Discord</a> / <a href="https://github.com/zai-org">GitHub</a></li>
+<li>[ai] 🌐 <a href="https://countless.dev/"><strong>AI Price Compare</strong></a>, <a href="https://www.llm-prices.com/"><strong>LLM Pricing</strong></a> / <a href="https://github.com/simonw/llm-prices">GitHub</a>, <a href="https://models.dev/"><strong>Models.dev</strong></a> / <a href="https://github.com/anomalyco/models.dev">GitHub</a> / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelsdev.md">Note</a> or <a href="https://pricepertoken.com/"><strong>PricePerToken</strong></a> - AI / LLM API Price Comparisons<br/><strong>Before:</strong> 🌐 <a href="https://countless.dev/"><strong>AI Price Compare</strong></a>, <a href="https://www.llm-prices.com/"><strong>LLM Pricing</strong></a> / <a href="https://github.com/simonw/llm-prices">GitHub</a> or <a href="https://pricepertoken.com/"><strong>PricePerToken</strong></a> - AI / LLM API Price Comparisons<br/><strong>After:</strong> 🌐 <a href="https://countless.dev/"><strong>AI Price Compare</strong></a>, <a href="https://www.llm-prices.com/"><strong>LLM Pricing</strong></a> / <a href="https://github.com/simonw/llm-prices">GitHub</a>, <a href="https://models.dev/"><strong>Models.dev</strong></a> / <a href="https://github.com/anomalyco/models.dev">GitHub</a> / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelsdev.md">Note</a> or <a href="https://pricepertoken.com/"><strong>PricePerToken</strong></a> - AI / LLM API Price Comparisons</li>
+<li>[mobile] ⭐ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks"><strong>AdGuard Premium</strong></a> (search), <a href="https://rethinkdns.com/">Rethink DNS</a> / <a href="https://github.com/celzero/rethink-app">GitHub</a>, <a href="https://github.com/AhmetCanArslan/ShizuWall">ShizuWall</a>, <a href="https://www.netguard.me/">NetGuard</a> / <a href="https://github.com/M66B/NetGuard">GitHub</a>, <a href="https://github.com/ukanth/afwall/">AFWall+</a> (root) or <a href="https://github.com/StarGW-net/karma-firewall">Karma</a> - Firewalls<br/><strong>Before:</strong> ⭐ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks"><strong>AdGuard Premium</strong></a> (search), <a href="https://rethinkdns.com/">Rethink DNS</a> / <a href="https://github.com/celzero/rethink-app">GitHub</a>, <a href="https://github.com/AhmetCanArslan/ShizuWall">ShizuWall</a>, <a href="https://github.com/ukanth/afwall/">AFWall+</a> (root) or <a href="https://github.com/StarGW-net/karma-firewall">Karma</a> - Firewalls<br/><strong>After:</strong> ⭐ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks"><strong>AdGuard Premium</strong></a> (search), <a href="https://rethinkdns.com/">Rethink DNS</a> / <a href="https://github.com/celzero/rethink-app">GitHub</a>, <a href="https://github.com/AhmetCanArslan/ShizuWall">ShizuWall</a>, <a href="https://www.netguard.me/">NetGuard</a> / <a href="https://github.com/M66B/NetGuard">GitHub</a>, <a href="https://github.com/ukanth/afwall/">AFWall+</a> (root) or <a href="https://github.com/StarGW-net/karma-firewall">Karma</a> - Firewalls</li>
+<li>[reading] <a href="https://www.foxit.com/pdf-reader/">Foxit</a> - PDF Reader / All Platforms / <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/download#wiki_.25BA_software_sites">Features</a> (search) / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/foxit-critical.md">Warning</a><br/><strong>Before:</strong> <a href="https://www.foxit.com/pdf-reader/">Foxit</a> - PDF Reader / All Platforms / <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/download#wiki_.25BA_software_sites">Features</a>(search) / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/foxit-critical.md">Warning</a><br/><strong>After:</strong> <a href="https://www.foxit.com/pdf-reader/">Foxit</a> - PDF Reader / All Platforms / <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/download#wiki_.25BA_software_sites">Features</a> (search) / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/foxit-critical.md">Warning</a></li>
+<li>[video] 🌟 <a href="https://atlantic.bz/"><strong>Atlantic</strong></a> or <a href="https://fprime.at/">fprime</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.com/invite/rgrcFuRRS">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://atlantic.bz/"><strong>Atlantic</strong></a> or <a href="https://fprime.at/">fprime</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.com/invite/ekUMJ7WVnW">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://atlantic.bz/"><strong>Atlantic</strong></a> or <a href="https://fprime.at/">fprime</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.com/invite/rgrcFuRRS">Discord</a></li>
+<li>[video] ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a>, <a href="https://moanatv.live/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://moanatv.live/"><strong>moanatv.</strong></a>, <a href="https://lfmx.app/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a>, <a href="https://moanatv.live/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
+<li>[video] <a href="https://plyx.cc/">Plyx</a> - 1080p / Dual Audio / External Subs<br/><strong>Before:</strong> <a href="https://plyx.cc/">Plyx</a> - 1080p / Dual Audio / External Subs<br/><strong>After:</strong> <a href="https://plyx.cc/">Plyx</a> - 1080p / Dual Audio / External Subs</li>
+</ul>
+<h3>Removed Links (6)</h3>
+<ul>
+<li>[ai] <a href="https://models.dev/">Models.dev</a> - AI Model Database / Pricing / <a href="https://github.com/anomalyco/models.dev">GitHub</a></li>
+<li>[educational] <a href="https://www.lingotype.app/">⁠Lingotype</a> - Learn Languages via Typing</li>
+<li>[file-tools] <a href="https://www.filebot.net/">FileBot</a> - Media File Renaming</li>
+<li>[image-tools] ⭐ <a href="https://downloader.la/"><strong>Downloader.la</strong></a> or <a href="https://downpic.cc">DownPic</a> - Paid Stock Photo Downloaders</li>
+<li>[image-tools] ⭐ <a href="https://www.everypixel.com/"><strong>EveryPixel</strong></a>, <a href="https://o-dan.net/en/">O-DAN</a> or <a href="https://librestock.com/">LibreStock</a> - Stock Photo Search Engines</li>
+<li>[mobile] <a href="https://www.netguard.me/">NetGuard</a> - Block Internet Access Per App / <a href="https://github.com/M66B/NetGuard">GitHub</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>9 added, 35 updated, 10 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</guid>
@@ -151,47 +196,6 @@
 <li>[mobile] <a href="https://t.me/zarzelworkshop">zarzel&#x27;s workshop</a> - Tweaked Apps</li>
 <li>[privacy] <a href="https://github.com/lucahammer/tweetXer">tweetXer</a> - Delete X.com Posts</li>
 <li>[social-media-tools] <a href="https://tv.supa.sh/logs">⁠Twitch Logs</a> - Twitch Chat History / Logs</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>2 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/7b27cd122954b70a0310903b0df746ecaf68872f</guid>
-      <link>https://github.com/fmhy/edit/commit/7b27cd122954b70a0310903b0df746ecaf68872f</link>
-      <pubDate>Sun, 29 Nov 2026 00:12:40 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/7b27cd122954b70a0310903b0df746ecaf68872f">7b27cd12</a></p>
-<h3>Updated Links (2)</h3>
-<ul>
-<li>[video] 🌟 <a href="https://7movies.ws/"><strong>7Movies</strong></a>, <a href="https://7movies.ac/">2</a>, <a href="https://7shows.st/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7domains.fans/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a><br/><strong>Before:</strong> 🌟 <a href="https://7movies.ws/"><strong>7Movies</strong></a>, <a href="https://7movies.ac/">2</a>, <a href="https://7shows.st/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7domains.fans/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a><br/><strong>After:</strong> 🌟 <a href="https://7movies.ws/"><strong>7Movies</strong></a>, <a href="https://7movies.ac/">2</a>, <a href="https://7shows.st/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7domains.fans/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a></li>
-<li>[video] ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>2 added, 7 updated, 2 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12</guid>
-      <link>https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12</link>
-      <pubDate>Sat, 28 Nov 2026 23:29:47 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 6 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12">0245ac6b</a></p>
-<h3>Added Links (2)</h3>
-<ul>
-<li>[video] 🌟 <a href="https://cinejoy.pk/"><strong>Cinejoy</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
-<li>[video] <a href="https://vysetv.cc/">⁠VyseTV</a> - Streaming App / <a href="https://discord.gg/bbkVHRHnRk">Discord</a></li>
-</ul>
-<h3>Updated Links (7)</h3>
-<ul>
-<li>[audio] ⭐ <a href="https://grapedjuice.github.io/ytm-rs/"><strong>⁠ytm-rs</strong></a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a><br/><strong>Before:</strong> <a href="https://grapedjuice.github.io/ytm-rs/">⁠ytm-rs</a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://grapedjuice.github.io/ytm-rs/"><strong>⁠ytm-rs</strong></a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a></li>
-<li>[misc] <a href="https://easypeasymethod.org/">EasyPeasy</a>, <a href="https://gitlab.com/snuggy/easypeasy">2</a> / <a href="https://youtu.be/ZktxO6adTnI">Audiobook</a> / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/easypeasy-critical.md">Warning</a> or <a href="https://quitporneasily.com/">QuitPornEasily</a> - Painlessly Quit Pornography<br/><strong>Before:</strong> <a href="https://easypeasymethod.org/">EasyPeasy</a>, <a href="https://gitlab.com/snuggy/easypeasy">2</a> / <a href="https://youtu.be/ZktxO6adTnI">Audiobook</a> or <a href="https://quitporneasily.com/">QuitPornEasily</a> - Painlessly Quit Pornography<br/><strong>After:</strong> <a href="https://easypeasymethod.org/">EasyPeasy</a>, <a href="https://gitlab.com/snuggy/easypeasy">2</a> / <a href="https://youtu.be/ZktxO6adTnI">Audiobook</a> / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/easypeasy-critical.md">Warning</a> or <a href="https://quitporneasily.com/">QuitPornEasily</a> - Painlessly Quit Pornography</li>
-<li>[non-english] <a href="https://thu-tram.github.io/tpl/">Thoát Porn Luận</a> - Porn Quitting Guide / EasyPeasy Translation / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/easypeasy-critical.md">Warning</a><br/><strong>Before:</strong> <a href="https://thu-tram.github.io/tpl/">Thoát Porn Luận</a> - Porn Quitting Guide / EasyPeasy Translation<br/><strong>After:</strong> <a href="https://thu-tram.github.io/tpl/">Thoát Porn Luận</a> - Porn Quitting Guide / EasyPeasy Translation / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/easypeasy-critical.md">Warning</a></li>
-<li>[video] 🌟 <a href="https://vumeto.live/"><strong>Vumeto</strong></a> - 4K / Dual Audio / Ad-Toggle<br/><strong>Before:</strong> ⭐ <a href="https://vumeto.live/"><strong>Vumeto</strong></a> - 4K / Dual Audio / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="https://vumeto.live/"><strong>Vumeto</strong></a> - 4K / Dual Audio / Ad-Toggle</li>
-<li>[video] <a href="https://thugtv.st">ThugTV</a> - 4K / Dual Audio / Ad-Toggle / <a href="https://t.me/thugtvonline">Telegram</a> / <a href="https://discord.gg/kZWYkvuGhM">Discord</a><br/><strong>Before:</strong> <a href="https://thugtv.st">ThugTV</a> - 4K / Dual Audio / Ad-Toggle / <a href="https://t.me/thugtvonline">Telegram</a> / <a href="https://discord.gg/kZWYkvuGhM">Discord</a><br/><strong>After:</strong> <a href="https://thugtv.st">ThugTV</a> - 4K / Dual Audio / Ad-Toggle / <a href="https://t.me/thugtvonline">Telegram</a> / <a href="https://discord.gg/kZWYkvuGhM">Discord</a></li>
-<li>[video] <a href="https://streamsports99.is">StreamSports99</a> / <a href="https://streamsports99.website/">Mirrors</a> / <a href="https://streamsports99.is/vpns">Bypass Blocks</a> / <a href="https://discord.gg/sUwU528aRn">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://streamsports99.is"><strong>StreamSports99</strong></a> / <a href="https://streamsports99.website/">Mirrors</a> / <a href="https://streamsports99.is/vpns">Bypass Blocks</a> / <a href="https://discord.gg/sUwU528aRn">Discord</a><br/><strong>After:</strong> <a href="https://streamsports99.is">StreamSports99</a> / <a href="https://streamsports99.website/">Mirrors</a> / <a href="https://streamsports99.is/vpns">Bypass Blocks</a> / <a href="https://discord.gg/sUwU528aRn">Discord</a></li>
-<li>[video] <a href="https://www.bintv.cc/">BINTV</a> / <a href="https://discord.com/invite/fp3EQjFAJQ">Discord</a><br/><strong>Before:</strong> <a href="https://www.bintv.cc/">BINTV</a> / <a href="https://discord.com/invite/fp3EQjFAJQ">Discord</a><br/><strong>After:</strong> <a href="https://www.bintv.cc/">BINTV</a> / <a href="https://discord.com/invite/fp3EQjFAJQ">Discord</a></li>
-</ul>
-<h3>Removed Links (2)</h3>
-<ul>
-<li>[privacy] <a href="https://www.reddit.com/r/degoogle">r/degoogle</a> - Google App Alternatives</li>
-<li>[video] ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
 </ul>]]></description>
     </item>
   </channel>

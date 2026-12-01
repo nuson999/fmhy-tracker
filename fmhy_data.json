@@ -1,27 +1,119 @@
 {
-  "lastUpdated": "2026-11-30T08:09:16.930354Z",
-  "totalAdded": 46,
-  "totalRemoved": 10,
-  "totalNew": 9,
-  "totalUpdated": 37,
+  "lastUpdated": "2026-12-01T01:55:09.453220Z",
+  "totalAdded": 11,
+  "totalRemoved": 6,
+  "totalNew": 2,
+  "totalUpdated": 9,
   "totalCommits": 5,
   "commits": [
     {
-      "sha": "8dd33694b1ce4a4e570625f3d7e2abb36dd42fd7",
-      "date": "2026-11-30T00:12:55Z",
+      "sha": "b529e6833a69060f97c05bc89c6358d3783cc7bf",
+      "date": "2026-11-30T10:58:07Z",
+      "message": "updated 8 pages",
+      "added": [
+        {
+          "link": "* ⭐ **[⁠Z.ai](https://chat.z.ai/)** - GLM 5.4 / GLM 5.3 Flash / Agent / Slides / Sign-Up / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[⁠Z.ai](https://chat.z.ai/)** - GLM 5.4 / GLM 5.3 Flash / Agent / Slides / Sign-Up / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)"
+        },
+        {
+          "link": "* 🌐 **[AI Price Compare](https://countless.dev/)**, **[LLM Pricing](https://www.llm-prices.com/)** / [GitHub](https://github.com/simonw/llm-prices), **[Models.dev](https://models.dev/)** / [GitHub](https://github.com/anomalyco/models.dev) / [Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelsdev.md) or **[PricePerToken](https://pricepertoken.com/)** - AI / LLM API Price Comparisons",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* 🌐 **[AI Price Compare](https://countless.dev/)**, **[LLM Pricing](https://www.llm-prices.com/)** / [GitHub](https://github.com/simonw/llm-prices) or **[PricePerToken](https://pricepertoken.com/)** - AI / LLM API Price Comparisons"
+        },
+        {
+          "link": "* [O-DAN](https://o-dan.net/en/) or [LibreStock](https://librestock.com/) - Stock Photo Search Engines",
+          "source": "image-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [DownPic](https://downpic.cc) - Paid Stock Photo Downloader",
+          "source": "image-tools",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks)** (search), [Rethink DNS](https://rethinkdns.com/) / [GitHub](https://github.com/celzero/rethink-app), [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall), [NetGuard](https://www.netguard.me/) / [GitHub](https://github.com/M66B/NetGuard), [AFWall+](https://github.com/ukanth/afwall/) (root) or [Karma](https://github.com/StarGW-net/karma-firewall) - Firewalls",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks)** (search), [Rethink DNS](https://rethinkdns.com/) / [GitHub](https://github.com/celzero/rethink-app), [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall), [AFWall+](https://github.com/ukanth/afwall/) (root) or [Karma](https://github.com/StarGW-net/karma-firewall) - Firewalls"
+        },
+        {
+          "link": "* [Foxit](https://www.foxit.com/pdf-reader/) - PDF Reader / All Platforms / [Features](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/download#wiki_.25BA_software_sites) (search) / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/foxit-critical.md)",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* [Foxit](https://www.foxit.com/pdf-reader/) - PDF Reader / All Platforms / [Features](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/download#wiki_.25BA_software_sites)(search) / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/foxit-critical.md)"
+        },
+        {
+          "link": "* 🌟 **[Atlantic](https://atlantic.bz/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/rgrcFuRRS)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Atlantic](https://atlantic.bz/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/ekUMJ7WVnW)"
+        },
+        {
+          "link": "* ⭐ **[moanatv.](https://lfmx.app/)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[moanatv.](https://moanatv.live/)**, [2](https://lfmx.app/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+        },
+        {
+          "link": "* [Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [Models.dev](https://models.dev/) - AI Model Database / Pricing / [GitHub](https://github.com/anomalyco/models.dev)",
+          "source": "ai",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Lingotype](https://www.lingotype.app/) - Learn Languages via Typing",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [FileBot](https://www.filebot.net/) - Media File Renaming",
+          "source": "file-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[Downloader.la](https://downloader.la/)** or [DownPic](https://downpic.cc) - Paid Stock Photo Downloaders",
+          "source": "image-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[EveryPixel](https://www.everypixel.com/)**, [O-DAN](https://o-dan.net/en/) or [LibreStock](https://librestock.com/) - Stock Photo Search Engines",
+          "source": "image-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [NetGuard](https://www.netguard.me/) - Block Internet Access Per App / [GitHub](https://github.com/M66B/NetGuard)",
+          "source": "mobile",
+          "type": "removed"
+        }
+      ],
+      "isHistorical": false
+    },
+    {
+      "sha": "3f0a49f975090e23876683ee68a72043c74744a4",
+      "date": "2026-12-01T00:15:01Z",
       "message": "chore: rotate streaming aggregators (FIFO)",
       "added": [
         {
-          "link": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)",
+          "link": "* 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.ac/) - 4K / External Subs / Ad-Toggle",
           "source": "video",
           "type": "updated",
-          "relatedLink": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)"
+          "relatedLink": "* 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.ac/) - 4K / External Subs / Ad-Toggle"
         },
         {
-          "link": "* ⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)",
+          "link": "* ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream) / [Discord](https://discord.gg/6xJmJja8fV)",
           "source": "video",
           "type": "updated",
-          "relatedLink": "* ⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)"
+          "relatedLink": "* ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream) / [Discord](https://discord.gg/6xJmJja8fV)"
         }
       ],
       "removed": [],
@@ -340,7 +432,28 @@
           "type": "removed"
         }
       ],
-      "isHistorical": false
+      "isHistorical": true
+    },
+    {
+      "sha": "8dd33694b1ce4a4e570625f3d7e2abb36dd42fd7",
+      "date": "2026-11-30T00:12:55Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)"
+        },
+        {
+          "link": "* ⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)"
+        }
+      ],
+      "removed": [],
+      "isHistorical": true
     },
     {
       "sha": "f8402eeda94facfe9c5a20cbd64a1eca61992cb5",
@@ -591,101 +704,8 @@
         }
       ],
       "isHistorical": true
-    },
-    {
-      "sha": "7b27cd122954b70a0310903b0df746ecaf68872f",
-      "date": "2026-11-29T00:12:40Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[7Movies](https://7movies.ws/)**, [2](https://7movies.ac/), [3](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7domains.fans/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[7Movies](https://7movies.ws/)**, [2](https://7movies.ac/), [3](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7domains.fans/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
-        },
-        {
-          "link": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
-        }
-      ],
-      "removed": [],
-      "isHistorical": true
-    },
-    {
-      "sha": "0245ac6b308dabb2690fc3903991a4d68e320a12",
-      "date": "2026-11-28T23:29:47Z",
-      "message": "updated 6 pages",
-      "added": [
-        {
-          "link": "* ⭐ **[⁠ytm-rs](https://grapedjuice.github.io/ytm-rs/)** - YouTube Music Client / Windows, macOS, Linux / [GitHub](https://github.com/grapedjuice/ytm-rs)",
-          "source": "audio",
-          "type": "updated",
-          "relatedLink": "* [⁠ytm-rs](https://grapedjuice.github.io/ytm-rs/) - YouTube Music Client / Windows, macOS, Linux / [GitHub](https://github.com/grapedjuice/ytm-rs)"
-        },
-        {
-          "link": "* [EasyPeasy](https://easypeasymethod.org/), [2](https://gitlab.com/snuggy/easypeasy) / [Audiobook](https://youtu.be/ZktxO6adTnI) / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/easypeasy-critical.md) or [QuitPornEasily](https://quitporneasily.com/) - Painlessly Quit Pornography",
-          "source": "misc",
-          "type": "updated",
-          "relatedLink": "* [EasyPeasy](https://easypeasymethod.org/), [2](https://gitlab.com/snuggy/easypeasy) / [Audiobook](https://youtu.be/ZktxO6adTnI) or [QuitPornEasily](https://quitporneasily.com/) - Painlessly Quit Pornography"
-        },
-        {
-          "link": "* [Thoát Porn Luận](https://thu-tram.github.io/tpl/) - Porn Quitting Guide / EasyPeasy Translation / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/easypeasy-critical.md)",
-          "source": "non-english",
-          "type": "updated",
-          "relatedLink": "* [Thoát Porn Luận](https://thu-tram.github.io/tpl/) - Porn Quitting Guide / EasyPeasy Translation"
-        },
-        {
-          "link": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / Ad-Toggle"
-        },
-        {
-          "link": "* [ThugTV](https://thugtv.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [ThugTV](https://thugtv.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
-        },
-        {
-          "link": "* [StreamSports99](https://streamsports99.is) / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[StreamSports99](https://streamsports99.is)** / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)"
-        },
-        {
-          "link": "* [BINTV](https://www.bintv.cc/) / [Discord](https://discord.com/invite/fp3EQjFAJQ)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [BINTV](https://www.bintv.cc/) / [Discord](https://discord.com/invite/fp3EQjFAJQ)"
-        },
-        {
-          "link": "* [⁠VyseTV](https://vysetv.cc/) - Streaming App / [Discord](https://discord.gg/bbkVHRHnRk)",
-          "source": "video",
-          "type": "new"
-        }
-      ],
-      "removed": [
-        {
-          "link": "* [r/degoogle](https://www.reddit.com/r/degoogle) - Google App Alternatives",
-          "source": "privacy",
-          "type": "removed"
-        },
-        {
-          "link": "* ⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)",
-          "source": "video",
-          "type": "removed"
-        }
-      ],
-      "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "9999b47dc9508a7b9e770c93a56b11827dd25249"
+  "zeroChangeStreakThroughSha": "3f0a49f975090e23876683ee68a72043c74744a4"
 }
