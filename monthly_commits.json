@@ -1,8 +1,214 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-05T07:38:17.312399Z",
-  "totalCommits": 22,
+  "generatedAt": "2026-12-05T20:24:31.951344Z",
+  "totalCommits": 23,
   "commits": [
+    {
+      "sha": "80e5afb73a71e339b086bb2e099d72b73d247f2b",
+      "date": "2026-12-05T10:30:21Z",
+      "message": "updated 13 pages",
+      "added": [
+        {
+          "link": "* [⁠Z.ai](https://chat.z.ai/) - GLM 5.3 Flash / Agent / Slides / Sign-Up / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[⁠Z.ai](https://chat.z.ai/)** - GLM 5.3 Flash / Agent / Slides / Sign-Up / [Discord](https://discord.gg/QR7SARHRxK) / [GitHub](https://github.com/zai-org)"
+        },
+        {
+          "link": "* [Microsoft Copilot](https://copilot.microsoft.com) - MAI / Sign-Up / [Limits](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [Microsoft Copilot](https://copilot.microsoft.com) - Sign-Up / [Limits](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas)"
+        },
+        {
+          "link": "* ⭐ **[KoboldCpp](https://koboldcpp.net/)** - llama.cpp with API + GUI / [ROCm](https://github.com/YellowRoseCx/koboldcpp-rocm) / [Colab](https://colab.research.google.com/github/LostRuins/koboldcpp/blob/concedo/colab.ipynb) / [GitHub](https://github.com/LostRuins/koboldcpp)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** - llama.cpp with API + GUI / [ROCm](https://github.com/YellowRoseCx/koboldcpp-rocm) / [Colab](https://colab.research.google.com/github/LostRuins/koboldcpp/blob/concedo/colab.ipynb)"
+        },
+        {
+          "link": "* 🌐 **[Awesome CSS Frameworks](https://frontaid.ch/web/ui/libraries.html)** - CSS Frameworks Index / [GitHub](https://github.com/troxler/awesome-css-frameworks)",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* 🌐 **[Awesome CSS Frameworks](https://github.com/troxler/awesome-css-frameworks)** - CSS Frameworks Index"
+        },
+        {
+          "link": "* [Kener](https://kener.ing/) / [GitHub](https://github.com/rajnandan1/kener), [⁠Cachet](https://cachethq.io/) / [GitHub](https://github.com/cachethq/cachet) or [cState](https://cstate.uncascade.com/) / [GitHub](https://github.com/cstate/cstate) - Self-Hosted Status Pages",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* [Kener](https://kener.ing/) / [GitHub](https://github.com/rajnandan1/kener) or [cState](https://cstate.uncascade.com/) / [GitHub](https://github.com/cstate/cstate) - Self-Hosted Status Pages"
+        },
+        {
+          "link": "* [⁠Glottolog](https://glottolog.org/) - Global Language Catalogue, Map Coordinates, and more",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Omni](https://femurdesign.com/omni/) - Play and Learn About Musical Scales",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* 🌐 **[Awesome Research](https://tools.kausalflow.com/tools/)** / [GitHub](https://github.com/emptymalei/awesome-research), [Scolary](https://scolary.com/) or [KausalFlow](https://tools.kausalflow.com/) - Research Tool Indexes",
+          "source": "educational",
+          "type": "updated",
+          "relatedLink": "* 🌐 **[Awesome Research](https://github.com/emptymalei/awesome-research)**, [Scolary](https://scolary.com/) or [KausalFlow](https://tools.kausalflow.com/) - Research Tool Indexes"
+        },
+        {
+          "link": "* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) - File Manager",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) or [Quick Access Popup](https://www.quickaccesspopup.com/) - File Managers"
+        },
+        {
+          "link": "* [⁠MaraFile](https://marafile.cc/) - 1GB / 90 Days",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠MaraFile](https://marafile.cc/) - 1GB / Forever"
+        },
+        {
+          "link": "* [⁠ATM](https://atm.rip/) - 5GB / Forever",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠ATM](https://atm.rip/) - 10GB / Forever"
+        },
+        {
+          "link": "* [Imagenetz](https://www.imagenetz.de/?setLang=en) - 15GB / 30 Days After Last Download",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [Imagenetz](https://www.imagenetz.de/?setLang=en) - 5GB / 30 Days After Last Download"
+        },
+        {
+          "link": "* [⁠TheUserCloud](https://theuser.cloud/) - 10GB / 60 Days / Requires Signup",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠TheUserCloud](https://theuser.cloud/) - 10GB / 60 Days"
+        },
+        {
+          "link": "* [⁠Lufi](https://upload.disroot.org/), [2](https://upload.adminforge.de/) - 2GB / 90 Days",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠Lufi](https://upload.adminforge.de/), [2](https://upload.disroot.org/) - 2GB / 30 Days"
+        },
+        {
+          "link": "* [FileGo](https://filego.app/) - 2GB / 30 Days",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [FileGo](https://filego.app/) - 2GB / 30 Days / Requires Sign-Up"
+        },
+        {
+          "link": "* [⁠PrintedWaste](https://printedwaste.com/gfn) - GeForce NOW Queue Time Tracker",
+          "source": "gaming-tools",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[Thingiverse](https://www.thingiverse.com/)** or [Open3DLab](https://open3dlab.com/) - Share / Download 3D Models",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Thingiverse](https://www.thingiverse.com/)** - Share / Download 3D Models"
+        },
+        {
+          "link": "* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/) / [GLB / FBX Export](https://greasyfork.org/scripts/600578), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models) or [3dsky](https://3dsky.org/) - Download 3D Models",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models) or [3dsky](https://3dsky.org/) - Download 3D Models"
+        },
+        {
+          "link": "* [EduMail](https://edumailfree.com/), [Zenvex](https://zenvex.dev/) / [2](https://tempsmail.org/free-edu-mail) / [3](https://www.emailgenerator.org/) / [4](https://edumail.su/) / [5](https://run2mail.com/), [mtempmail](https://mtempmail.com/), [⁠Freetempmail](https://freetempmail.com/), [VanishInbox](https://vanishinbox.com/temp-edu-email), [⁠InstantEduMail](https://instantedumail.com/), [temp.tf](https://temp.tf/) or [etempmail](https://eTempMail.com/) - .Edu (pl) Addresses",
+          "source": "internet-tools",
+          "type": "updated",
+          "relatedLink": "* [EduMail](https://edumailfree.com/), [Zenvex](https://zenvex.dev/) / [2](https://tempsmail.org/free-edu-mail) / [3](https://www.emailgenerator.org/) / [4](https://edumail.su/) / [5](https://run2mail.com/), [mtempmail](https://mtempmail.com/), [⁠Freetempmail](https://freetempmail.com/), [VanishInbox](https://vanishinbox.com/temp-edu-email), [⁠InstantEduMail](https://instantedumail.com/) or [etempmail](https://eTempMail.com/) - .Edu (pl) Addresses"
+        },
+        {
+          "link": "* [⁠temp.tf](https://temp.tf/) - 3 Domains / Gmail / Outlook / Hotmail",
+          "source": "internet-tools",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[Kagi News](https://news.kagi.com/)** - Aggregator / Summaries / [GitHub](https://github.com/kagisearch/kite-public)",
+          "source": "misc",
+          "type": "updated",
+          "relatedLink": "* [Kagi News](https://news.kagi.com/) - Aggregator / Summaries / [GitHub](https://github.com/kagisearch/kite-public)"
+        },
+        {
+          "link": "* [Flash by Night](http://www.flashbynight.com/) - Toys / Games",
+          "source": "misc",
+          "type": "updated",
+          "relatedLink": "* [Flash by Night](http://www.flashbynight.com/) - Browser Game Aggregator"
+        },
+        {
+          "link": "* ⭐ **[⁠OpenTubeX](https://opentubex.org/)** / [GitHub](https://github.com/OpenTubeX/OpenTubeX), **[FreeTube](https://freetubeapp.io/)** / [GitHub](https://github.com/FreeTubeApp/FreeTube) or [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Desktop YouTube Apps",
+          "source": "social-media-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [BskyViewer](https://bskyviewer.app/) - ⁠Bluesky Viewer",
+          "source": "social-media-tools",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[Komorebi](https://lgug2z.github.io/komorebi/)** - Tiling Window Manager / [GitHub](https://github.com/LGUG2Z/komorebi)",
+          "source": "system-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Komorebi](https://github.com/LGUG2Z/komorebi)** - Tiling Window Manager"
+        },
+        {
+          "link": "* [Heartive](https://heartivewatch.pages.dev/) - 12 Sources / Popup + Redirect Free",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Heartive](https://heartivewatch.pages.dev/) - Movies / TV / Anime"
+        },
+        {
+          "link": "* 🌟 **[Miruro](https://miruro.cx)** or [AniVault](https://anivault.moe/) - Hard Subs / Soft Subs / Dub / Auto-Next / [Status](https://status.miruro.com/) / [Subreddit](https://www.reddit.com/r/miruro/) / [Discord](https://discord.com/invite/kuon)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Miruro](https://miruro.cx)** or [AniVault](https://anivault.tv/) - Hard Subs / Soft Subs / Dub / Auto-Next / [Status](https://status.miruro.com/) / [Subreddit](https://www.reddit.com/r/miruro/) / [Discord](https://discord.com/invite/kuon)"
+        },
+        {
+          "link": "* [⁠HinataTV](https://hinatatv.site/) - Sub / Auto-Next",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠bAnime](https://banime.top/) - Sub / Dub / Auto-Next / [Status](https://status.banime.top/) / [Discord](https://discord.gg/tJqRjg5WzH)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [⁠bAnime](https://banime.top/) - Sub / Dub / Auto-Next / [Status](https://status.banime.top/) / [Discord](https://discord.gg/tJqRjg5WzH)"
+        },
+        {
+          "link": "* [Reedstreams](https://reedstreams.pk/), [2](https://reedstreams.st/) - Stream Aggregator / [Mirrors](https://reedstreams.link/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Reedstreams](https://reedstreams.pk/), [2](https://reedstreams.st/) - Stream Aggregator / [Mirrors](https://reedstreams.link/)"
+        },
+        {
+          "link": "* [Heartive](https://heartivewatch.pages.dev/) - Movies / TV / Anime",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Heartive](https://heartivewatch.pages.dev/) - Movies / TV / Anime"
+        },
+        {
+          "link": "* [Video Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:gaoebxgop7j) or [1Tube](https://www.1tube.org/torrent) - Multi-Site Search",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Video Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:gaoebxgop7j) or [1Tube](https://www.1tube.org/torrent) - Multi-Site Search"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [⁠JuiceBox](https://box.juicey.dev/) - 15GB / 14 Days",
+          "source": "file-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[FreeTube](https://freetubeapp.io/)** / [GitHub](https://github.com/FreeTubeApp/FreeTube), [⁠OpenTubeX](https://opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX) or [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Desktop YouTube Apps",
+          "source": "social-media-tools",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true,
+      "dateGroup": "today"
+    },
     {
       "sha": "4270623ca78f9aa5df33da5cb46af7d284d82ae8",
       "date": "2026-12-05T03:46:37Z",
