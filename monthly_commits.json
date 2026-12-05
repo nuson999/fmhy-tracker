@@ -1,8 +1,48 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-04T20:45:38.103652Z",
-  "totalCommits": 19,
+  "generatedAt": "2026-12-05T07:38:17.312399Z",
+  "totalCommits": 22,
   "commits": [
+    {
+      "sha": "4270623ca78f9aa5df33da5cb46af7d284d82ae8",
+      "date": "2026-12-05T03:46:37Z",
+      "message": "style(theme): fix inline code contrast inside custom blocks (#7641)",
+      "added": [],
+      "removed": [],
+      "isMonthlyHistorical": true,
+      "dateGroup": "today"
+    },
+    {
+      "sha": "ffe397681915519aed8e3b35977668925d39fcd8",
+      "date": "2026-12-05T03:30:25Z",
+      "message": "style(theme): unify scrollbars, tooltip shadow, and note formatting (#7276)\n\n* style(theme): add glassy note tooltips and unify scrollbars\n\n* style: revert glassy tooltips, keep shadow, add Gecko scrollbars",
+      "added": [],
+      "removed": [],
+      "isMonthlyHistorical": true,
+      "dateGroup": "today"
+    },
+    {
+      "sha": "8dee2b041558b5eb64ca802d4d23d56a7e1e1b41",
+      "date": "2026-12-05T00:10:49Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[FlyStream](https://flystream.net/)**, [2](https://flystream.pk/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[FlyStream](https://flystream.net/)**, [2](https://flystream.pk/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
+        },
+        {
+          "link": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 1080p / Dual Audio / External Subs / Ad-Toggle / [Status](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 1080p / Dual Audio / External Subs / Ad-Toggle / [Status](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true,
+      "dateGroup": "today"
+    },
     {
       "sha": "520ae27ca137095cba7068c2c53824f1409e3110",
       "date": "2026-12-04T14:22:33Z",
@@ -17,7 +57,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36",
@@ -894,7 +934,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "8c11fc68565c706ca70866192254385c6e29d330",
@@ -916,7 +956,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "97e46770156a8d21a155bf9798ccf6379f34f717",
@@ -925,7 +965,7 @@
       "added": [],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "1461670f829fb7699d34a48c77b689abb008a5a6",
@@ -1119,7 +1159,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "4c3211b27bff2a296b98a1d9f787e69f2004288f",
@@ -1141,7 +1181,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "64b38a79370bf51abd90a19f9deb4ac98b939442",
@@ -1157,7 +1197,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "697eeb267bc67628649d57ac5cebe2abc3b59919",
@@ -1379,7 +1419,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "6ca94ea99ad7a777d54e7f28dcd07830c34c82b1",
@@ -1401,7 +1441,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be",
