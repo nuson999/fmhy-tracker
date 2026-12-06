@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 20:24:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:25:40 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/d659166313075f499c48cad282a2f0e342ad701d</guid>
+      <link>https://github.com/fmhy/edit/commit/d659166313075f499c48cad282a2f0e342ad701d</link>
+      <pubDate>Sun, 06 Dec 2026 00:12:03 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/d659166313075f499c48cad282a2f0e342ad701d">d6591663</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://cinelite.st/"><strong>CineLite</strong></a> - 4K / Dual Audio / Ad-Toggle / <a href="https://rentry.co/cinelite">Status</a> / <a href="https://discord.gg/x8EZ4mpdCA">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://cinelite.st/"><strong>CineLite</strong></a> - 4K / Dual Audio / Ad-Toggle / <a href="https://rentry.co/cinelite">Status</a> / <a href="https://discord.gg/x8EZ4mpdCA">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://cinelite.st/"><strong>CineLite</strong></a> - 4K / Dual Audio / Ad-Toggle / <a href="https://rentry.co/cinelite">Status</a> / <a href="https://discord.gg/x8EZ4mpdCA">Discord</a></li>
+<li>[video] ⭐ <a href="https://dulo.mov/"><strong>dulo</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/kSsqjhE2Sp">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://dulo.mov/"><strong>dulo</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/kSsqjhE2Sp">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://dulo.mov/"><strong>dulo</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/kSsqjhE2Sp">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>7 added, 25 updated, 2 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</guid>
@@ -92,18 +105,6 @@
 <ul>
 <li>[video] 🌟 <a href="https://flystream.net/"><strong>FlyStream</strong></a>, <a href="https://flystream.pk/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://www.reddit.com/r/FlyStream/">Subreddit</a> / <a href="https://discord.gg/flystream">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://flystream.net/"><strong>FlyStream</strong></a>, <a href="https://flystream.pk/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://www.reddit.com/r/FlyStream/">Subreddit</a> / <a href="https://discord.gg/flystream">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://flystream.net/"><strong>FlyStream</strong></a>, <a href="https://flystream.pk/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://www.reddit.com/r/FlyStream/">Subreddit</a> / <a href="https://discord.gg/flystream">Discord</a></li>
 <li>[video] ⭐ <a href="https://ghostflix.st/"><strong>Ghostflix</strong></a>, <a href="https://redflix.st/">2</a>, <a href="https://redflix.ac/">3</a> - 1080p / Dual Audio / External Subs / Ad-Toggle / <a href="https://redflix.fans/">Status</a> / <a href="https://discord.gg/wp5SkSWHW5">Invite</a> / <a href="https://t.me/multichannelofficial">Telegram</a><br/><strong>Before:</strong> ⭐ <a href="https://ghostflix.st/"><strong>Ghostflix</strong></a>, <a href="https://redflix.st/">2</a>, <a href="https://redflix.ac/">3</a> - 1080p / Dual Audio / External Subs / Ad-Toggle / <a href="https://redflix.fans/">Status</a> / <a href="https://discord.gg/wp5SkSWHW5">Invite</a> / <a href="https://t.me/multichannelofficial">Telegram</a><br/><strong>After:</strong> ⭐ <a href="https://ghostflix.st/"><strong>Ghostflix</strong></a>, <a href="https://redflix.st/">2</a>, <a href="https://redflix.ac/">3</a> - 1080p / Dual Audio / External Subs / Ad-Toggle / <a href="https://redflix.fans/">Status</a> / <a href="https://discord.gg/wp5SkSWHW5">Invite</a> / <a href="https://t.me/multichannelofficial">Telegram</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/520ae27ca137095cba7068c2c53824f1409e3110</guid>
-      <link>https://github.com/fmhy/edit/commit/520ae27ca137095cba7068c2c53824f1409e3110</link>
-      <pubDate>Fri, 04 Dec 2026 14:22:33 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> small fix</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/520ae27ca137095cba7068c2c53824f1409e3110">520ae27c</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[video] ⭐ <a href="http://1waves.gd/"><strong>1Waves</strong></a>, <a href="http://1flow.st">1Flow</a> or <a href="https://www.1tube.org/">1Tube</a> - 8 Sources / Popup + Redirect Free / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md">4K Note</a><br/><strong>Before:</strong> ⭐ <a href="http://1waves.gd/"><strong>1Waves</strong></a>, <a href="https://www.1flex.org/">1Flex</a> or <a href="https://www.1tube.org/">1Tube</a> - 8 Sources / Popup + Redirect Free / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md">4K Note</a><br/><strong>After:</strong> ⭐ <a href="http://1waves.gd/"><strong>1Waves</strong></a>, <a href="http://1flow.st">1Flow</a> or <a href="https://www.1tube.org/">1Tube</a> - 8 Sources / Popup + Redirect Free / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md">4K Note</a></li>
 </ul>]]></description>
     </item>
   </channel>

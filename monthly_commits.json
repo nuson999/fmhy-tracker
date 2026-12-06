@@ -1,8 +1,30 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-05T20:24:31.951344Z",
-  "totalCommits": 23,
+  "generatedAt": "2026-12-06T07:25:43.173359Z",
+  "totalCommits": 24,
   "commits": [
+    {
+      "sha": "d659166313075f499c48cad282a2f0e342ad701d",
+      "date": "2026-12-06T00:12:03Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)"
+        },
+        {
+          "link": "* ⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true,
+      "dateGroup": "today"
+    },
     {
       "sha": "80e5afb73a71e339b086bb2e099d72b73d247f2b",
       "date": "2026-12-05T10:30:21Z",
@@ -207,7 +229,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "4270623ca78f9aa5df33da5cb46af7d284d82ae8",
@@ -216,7 +238,7 @@
       "added": [],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "ffe397681915519aed8e3b35977668925d39fcd8",
@@ -225,7 +247,7 @@
       "added": [],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "8dee2b041558b5eb64ca802d4d23d56a7e1e1b41",
@@ -247,7 +269,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "520ae27ca137095cba7068c2c53824f1409e3110",
@@ -263,7 +285,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36",
@@ -1140,7 +1162,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "8c11fc68565c706ca70866192254385c6e29d330",
@@ -1162,7 +1184,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "97e46770156a8d21a155bf9798ccf6379f34f717",
@@ -1171,7 +1193,7 @@
       "added": [],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "1461670f829fb7699d34a48c77b689abb008a5a6",
