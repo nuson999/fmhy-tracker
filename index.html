@@ -324,13 +324,21 @@
     <script src="static/dist/app.c7c2faeb13c6237e.js" defer></script>
     <script id="fmhy-data" type="application/json">
       {
-  "lastUpdated": "2026-12-07T03:58:29.700198Z",
+  "lastUpdated": "2026-12-07T07:59:27.072370Z",
   "totalAdded": 0,
   "totalRemoved": 0,
   "totalNew": 0,
   "totalUpdated": 0,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "5c635d0585b0e1666e7426eaed5a0414064b2a6d",
+      "date": "2026-12-07T04:17:01Z",
+      "message": "fix(search): keep search box above blurred backdrop on macOS Chromium (#7619)\n\n* fix(search): keep search box above blurred backdrop on macOS Chromium\n\nmacOS Chromium composites the backdrop-filter layer above .shell when\nboth stay at z-index: auto, so the search input renders blurred. Pin\n.backdrop to z-index 0 and .shell to z-index 1. The blur is unchanged.\n\nAlso key the Monolith theme block to html[data-theme='monolith']. The\ntheme is applied as a data attribute, so html.monolith never matched\nand its backdrop override was dead.\n\n* fix(search): drop the extra Monolith selector comment\n\nLeave the existing theme comment as it was. The z-index note stays\nbecause it records the macOS Chromium compositing reason.\n\nCo-authored-by: Salvador A. Sánchez Campos \u003cSalvadorSC@users.noreply.github.com\u003e\n\n* fix(search): leave the Monolith selector unchanged\n\nThe html.monolith block is intentional. Restore it and keep the\nsearch-box stacking fix.\n\nCo-authored-by: Salvador A. Sánchez Campos \u003cSalvadorSC@users.noreply.github.com\u003e\n\n---------\n\nCo-authored-by: Cursor Agent \u003ccursoragent@cursor.com\u003e\nCo-authored-by: Salvador A. Sánchez Campos \u003cSalvadorSC@users.noreply.github.com\u003e",
+      "added": [],
+      "removed": [],
+      "isHistorical": false
+    },
     {
       "sha": "ec49d2164b414bb6f98d54e41b81a39fd5e19009",
       "date": "2026-12-07T00:11:56Z",
@@ -956,20 +964,12 @@
         }
       ],
       "isHistorical": true
-    },
-    {
-      "sha": "4270623ca78f9aa5df33da5cb46af7d284d82ae8",
-      "date": "2026-12-05T03:46:37Z",
-      "message": "style(theme): fix inline code contrast inside custom blocks (#7641)",
-      "added": [],
-      "removed": [],
-      "isHistorical": true
     }
   ],
-  "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "ec49d2164b414bb6f98d54e41b81a39fd5e19009",
+  "zeroChangeStreak": 1,
+  "zeroChangeStreakThroughSha": "5c635d0585b0e1666e7426eaed5a0414064b2a6d",
   "archiveMonth": "2026-12",
-  "buildTime": "2026-12-07T03:58:29.707680+00:00"
+  "buildTime": "2026-12-07T07:59:29.402743+00:00"
 }
     </script>
     <script>

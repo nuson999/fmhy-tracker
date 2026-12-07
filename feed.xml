@@ -5,9 +5,47 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 03:58:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:59:27 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>No changes</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5c635d0585b0e1666e7426eaed5a0414064b2a6d</guid>
+      <link>https://github.com/fmhy/edit/commit/5c635d0585b0e1666e7426eaed5a0414064b2a6d</link>
+      <pubDate>Mon, 07 Dec 2026 04:17:01 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> fix(search): keep search box above blurred backdrop on macOS Chromium (#7619)
+
+* fix(search): keep search box above blurred backdrop on macOS Chromium
+
+macOS Chromium composites the backdrop-filter layer above .shell when
+both stay at z-index: auto, so the search input renders blurred. Pin
+.backdrop to z-index 0 and .shell to z-index 1. The blur is unchanged.
+
+Also key the Monolith theme block to html[data-theme=&#x27;monolith&#x27;]. The
+theme is applied as a data attribute, so html.monolith never matched
+and its backdrop override was dead.
+
+* fix(search): drop the extra Monolith selector comment
+
+Leave the existing theme comment as it was. The z-index note stays
+because it records the macOS Chromium compositing reason.
+
+Co-authored-by: Salvador A. Sánchez Campos &lt;SalvadorSC@users.noreply.github.com&gt;
+
+* fix(search): leave the Monolith selector unchanged
+
+The html.monolith block is intentional. Restore it and keep the
+search-box stacking fix.
+
+Co-authored-by: Salvador A. Sánchez Campos &lt;SalvadorSC@users.noreply.github.com&gt;
+
+---------
+
+Co-authored-by: Cursor Agent &lt;cursoragent@cursor.com&gt;
+Co-authored-by: Salvador A. Sánchez Campos &lt;SalvadorSC@users.noreply.github.com&gt;</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5c635d0585b0e1666e7426eaed5a0414064b2a6d">5c635d05</a></p>
+<p>No link changes in this commit.</p>]]></description>
+    </item>
     <item>
       <title>2 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ec49d2164b414bb6f98d54e41b81a39fd5e19009</guid>
@@ -168,15 +206,6 @@
 <li>[file-tools] <a href="https://box.juicey.dev/">⁠JuiceBox</a> - 15GB / 14 Days</li>
 <li>[social-media-tools] ⭐ <a href="https://freetubeapp.io/"><strong>FreeTube</strong></a> / <a href="https://github.com/FreeTubeApp/FreeTube">GitHub</a>, <a href="https://opentubex.org/">⁠OpenTubeX</a> / <a href="https://github.com/OpenTubeX/OpenTubeX">GitHub</a> or <a href="https://github.com/Flow-Tube/Flow-Desktop">Flow Desktop</a> - Desktop YouTube Apps</li>
 </ul>]]></description>
-    </item>
-    <item>
-      <title>No changes</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/4270623ca78f9aa5df33da5cb46af7d284d82ae8</guid>
-      <link>https://github.com/fmhy/edit/commit/4270623ca78f9aa5df33da5cb46af7d284d82ae8</link>
-      <pubDate>Sat, 05 Dec 2026 03:46:37 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> style(theme): fix inline code contrast inside custom blocks (#7641)</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/4270623ca78f9aa5df33da5cb46af7d284d82ae8">4270623c</a></p>
-<p>No link changes in this commit.</p>]]></description>
     </item>
   </channel>
 </rss>
