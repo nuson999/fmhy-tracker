@@ -1,8 +1,30 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-06T20:26:56.252014Z",
-  "totalCommits": 25,
+  "generatedAt": "2026-12-07T03:55:29.077226Z",
+  "totalCommits": 26,
   "commits": [
+    {
+      "sha": "ec49d2164b414bb6f98d54e41b81a39fd5e19009",
+      "date": "2026-12-07T00:11:56Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
+        },
+        {
+          "link": "* ⭐ **[Spacedom](https://spacedom.live/)** - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Spacedom](https://spacedom.live/)** - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true,
+      "dateGroup": "today"
+    },
     {
       "sha": "0f25e604d04991b85455265312b7de0c5ed616ff",
       "date": "2026-12-06T10:07:27Z",
@@ -381,7 +403,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "d659166313075f499c48cad282a2f0e342ad701d",
@@ -403,7 +425,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "dateGroup": "yesterday"
     },
     {
       "sha": "80e5afb73a71e339b086bb2e099d72b73d247f2b",
@@ -609,7 +631,7 @@
         }
       ],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "4270623ca78f9aa5df33da5cb46af7d284d82ae8",
@@ -618,7 +640,7 @@
       "added": [],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "ffe397681915519aed8e3b35977668925d39fcd8",
@@ -627,7 +649,7 @@
       "added": [],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "8dee2b041558b5eb64ca802d4d23d56a7e1e1b41",
@@ -649,7 +671,7 @@
       ],
       "removed": [],
       "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "dateGroup": "thisWeek"
     },
     {
       "sha": "520ae27ca137095cba7068c2c53824f1409e3110",

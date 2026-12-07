@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 20:26:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:55:26 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ec49d2164b414bb6f98d54e41b81a39fd5e19009</guid>
+      <link>https://github.com/fmhy/edit/commit/ec49d2164b414bb6f98d54e41b81a39fd5e19009</link>
+      <pubDate>Mon, 07 Dec 2026 00:11:56 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ec49d2164b414bb6f98d54e41b81a39fd5e19009">ec49d216</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://vivarium.st/"><strong>Vivarium</strong></a>, <a href="https://vivarium.cx/">2</a> or <a href="https://sinya.st/">Sinya</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/pxVxUdFxj5">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://vivarium.st/"><strong>Vivarium</strong></a>, <a href="https://vivarium.cx/">2</a> or <a href="https://sinya.st/">Sinya</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/pxVxUdFxj5">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://vivarium.st/"><strong>Vivarium</strong></a>, <a href="https://vivarium.cx/">2</a> or <a href="https://sinya.st/">Sinya</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/pxVxUdFxj5">Discord</a></li>
+<li>[video] ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>25 added, 34 updated, 8 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</guid>
@@ -163,19 +176,6 @@
       <pubDate>Sat, 05 Dec 2026 03:46:37 GMT</pubDate>
       <description><![CDATA[<p><strong>Commit:</strong> style(theme): fix inline code contrast inside custom blocks (#7641)</p>
 <p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/4270623ca78f9aa5df33da5cb46af7d284d82ae8">4270623c</a></p>
-<p>No link changes in this commit.</p>]]></description>
-    </item>
-    <item>
-      <title>No changes</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ffe397681915519aed8e3b35977668925d39fcd8</guid>
-      <link>https://github.com/fmhy/edit/commit/ffe397681915519aed8e3b35977668925d39fcd8</link>
-      <pubDate>Sat, 05 Dec 2026 03:30:25 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> style(theme): unify scrollbars, tooltip shadow, and note formatting (#7276)
-
-* style(theme): add glassy note tooltips and unify scrollbars
-
-* style: revert glassy tooltips, keep shadow, add Gecko scrollbars</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ffe397681915519aed8e3b35977668925d39fcd8">ffe39768</a></p>
 <p>No link changes in this commit.</p>]]></description>
     </item>
   </channel>
