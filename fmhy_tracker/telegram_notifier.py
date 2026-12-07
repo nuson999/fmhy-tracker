@@ -5,7 +5,8 @@ Secrets rule: the bot token and chat ID come only from the environment
 hard-code them, log them, or let an exception message carry the request URL,
 which contains the token. Without both values the notifier skips quietly.
 
-Messages never include the dashboard URL (owner's choice).
+Messages never include the dashboard URL (owner's choice). Each entry carries
+one URL, its main link; other links in the line appear as plain labels.
 """
 
 from __future__ import annotations
@@ -134,23 +135,33 @@ def collect_starred_link_changes(data: dict[str, Any]) -> list[dict[str, str]]:
     return changes
 
 
+MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+
+
 def parse_markdown_link(markdown_link: str) -> dict[str, str]:
-    """Extract the display name, main URL and description from one FMHY line."""
+    """Extract the display name, main URL and description from one FMHY line.
+
+    Only the main (first) link keeps its URL. Every other link in the line,
+    such as mirrors, GitHub or Discord, is reduced to its label (owner's
+    choice: one URL per entry). A bold plain-text name such as
+    `**Electron Tools** - [App Store](...)` names the entry instead of the
+    first link's label.
+    """
     text = re.sub(r"^\*\s*", "", markdown_link.strip())
     text = re.sub(rf"^(?:{'|'.join(STAR_TOKENS)})\s*", "", text)
+    bold_name = re.match(r"\*\*([^*\[\]]+)\*\*", text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"\1", text)
 
-    match = re.search(r"\[([^\]]+)\]\(([^)]+)\)", text)
+    match = MARKDOWN_LINK.search(text)
     if not match:
         return {"name": text, "url": "", "description": ""}
 
-    description = text[match.end() :].strip()
-    if description.startswith("-"):
-        description = description[1:].strip()
-    description = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"\1 (\2)", description)
+    description = MARKDOWN_LINK.sub(r"\1", text[match.end() :].strip())
+    description = re.sub(r"^[-/,]\s*", "", description)
     description = " ".join(description.split()).replace(" /", " |")
+    name = bold_name.group(1) if bold_name else match.group(1)
     return {
-        "name": match.group(1).strip(),
+        "name": name.strip(),
         "url": match.group(2).strip(),
         "description": description,
     }

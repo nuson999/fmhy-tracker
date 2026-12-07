@@ -127,7 +127,8 @@ python main.py --no-rss
 After each scheduled run publishes, the workflow sends one Telegram message listing the starred
 links (⭐ or 🌟) that this run's new commits added, updated or removed. An update counts when the line
 is starred before or after the change, and the message notes links that gained or lost their star and
-the previous URL when it changed. Commits shown only to fill the dashboard are ignored, so nothing is
+the previous URL when it changed. Each entry carries only its main URL; other links on the line
+(mirrors, GitHub, Discord and the like) appear as plain labels. Commits shown only to fill the dashboard are ignored, so nothing is
 sent when a run finds no new starred changes.
 
 Setup:

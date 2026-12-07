@@ -274,6 +274,71 @@ def test_updated_message_shows_star_changes_and_old_url():
     assert "Plain" not in message
 
 
+# Real updated lines from fmhy_data.json (2026-12) with several secondary links.
+WAY2MOVIES = (
+    "* ⭐ **[Way2Movies](https://beta.way2movies.live/)**, [2](https://way2movies.live/), "
+    "[3](httpsld.way2movies.vip), [4](httpsway2movies.vip) - 4K / Dual Audio / "
+    "External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / "
+    "[Discord](https://discord.gg/mH4zsaAmv7)"
+)
+ELECTRON_TOOLS = (
+    "* ⭐ **Electron Tools** - [App Store](https://www.electronjs.org/) / "
+    "[Debugger](https://github.com/pd4d10/debugtron) / "
+    "[Builder](https://www.electron.build/)"
+)
+PIHOLE_TOOLS = (
+    "* ⭐ **Pi-Hole Tools** - [Filters](https://github.com/zachlagden/Pi-hole-Optimized-Blocklists)"
+    " / [DNS Resolver](https://www.nlnetlabs.nl/projects/unbound/) / "
+    "[Tray App](https://github.com/PinchToDebug/Pihole-Tray/) / "
+    "[Android Server](https://github.com/DesktopECHO/Pi-hole-for-Android) (root) / "
+    "Windows, Android"
+)
+
+
+def test_only_the_main_link_keeps_its_url():
+    # Owner's choice: mirrors, Telegram, Discord etc. become plain labels.
+    assert tn.parse_markdown_link(WAY2MOVIES) == {
+        "name": "Way2Movies",
+        "url": "https://beta.way2movies.live/",
+        "description": "2, 3, 4 - 4K | Dual Audio | External Subs | Ad-Toggle"
+        " | Telegram | Discord",
+    }
+    assert tn.parse_markdown_link(PIHOLE_TOOLS)["description"] == (
+        "DNS Resolver | Tray App | Android Server (root) | Windows, Android"
+    )
+
+
+def test_bold_plain_name_names_the_entry():
+    assert tn.parse_markdown_link(ELECTRON_TOOLS) == {
+        "name": "Electron Tools",
+        "url": "https://www.electronjs.org/",
+        "description": "Debugger | Builder",
+    }
+    assert tn.parse_markdown_link(PIHOLE_TOOLS)["name"] == "Pi-Hole Tools"
+
+
+def test_message_has_one_url_per_entry():
+    data = {
+        "commits": [
+            {
+                "isHistorical": False,
+                "added": [
+                    {"link": line, "source": "video", "type": "new"}
+                    for line in (WAY2MOVIES, ELECTRON_TOOLS, PIHOLE_TOOLS, WINDHAWK)
+                ],
+            }
+        ]
+    }
+    message = tn.format_notification_message(tn.collect_starred_link_changes(data))
+    urls = [word for word in message.split() if "://" in word]
+    assert urls == [
+        "https://beta.way2movies.live/",
+        "https://www.electronjs.org/",
+        "https://github.com/zachlagden/Pi-hole-Optimized-Blocklists",
+        "https://windhawk.net/",
+    ]
+
+
 def test_test_message_requires_secrets_and_sends():
     with pytest.raises(tn.TelegramError, match="not set"):
         tn.send_test_message("", "42", FakeSession())
