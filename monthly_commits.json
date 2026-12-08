@@ -1,8 +1,106 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-08T01:55:41.001324Z",
-  "totalCommits": 32,
+  "generatedAt": "2026-12-08T08:59:47.879032Z",
+  "totalCommits": 33,
   "commits": [
+    {
+      "sha": "5f82d9e7751622f834a89fa35d0b0559db18b925",
+      "date": "2026-12-08T07:35:15Z",
+      "message": "updated 7 pages",
+      "added": [
+        {
+          "link": "* [Caddy](https://caddyserver.com/) / [GitHub](https://github.com/caddyserver/caddy), [⁠Static Web Server](https://static-web-server.net/) / [Discord](https://discord.com/invite/VWvtZeWAA7) / [GitHub](https://github.com/static-web-server/static-web-server) or [Nginx](https://nginx.org/) / [GitHub](https://github.com/nginx/nginx) - Web Servers",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* [Caddy](https://caddyserver.com/) / [GitHub](https://github.com/caddyserver/caddy) or [Nginx](https://nginx.org/) / [GitHub](https://github.com/nginx/nginx) - Web Servers"
+        },
+        {
+          "link": "* ⭐ **[PaintingTube](https://painting.tube)**, [MarcoBucci](https://www.youtube.com/@marcobucci), [Alphonso Dunn](https://www.youtube.com/c/ALPHONSODUNN/videos?view=0&sort=p&flow=grid), [Feng Zhu FZD](https://www.youtube.com/user/FZDSCHOOL/videos), [⁠Ctrl+Paint](https://www.ctrlpaint.com/), [Art Fundamentals](https://www.youtube.com/playlist?list=PLVgLT-e3jXPDgeED0pD0BPq8kY1VAZAGa) or [Circle Line Art](https://www.youtube.com/user/circlelinemedia/videos) - Art Video Tutorials",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* [Lychee](https://lycheeorg.dev/) / Docker / [GitHub](https://github.com/LycheeOrg/Lychee)",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* [Lychee](https://lycheeorg.github.io/) / Docker"
+        },
+        {
+          "link": "* [⁠pspkg](https://pspkg.com/) - PS3, PS4, & PS5 ROMs",
+          "source": "non-english",
+          "type": "new"
+        },
+        {
+          "link": "* [WeLib](https://welib.gl/) - Anna's Archive Mirror / [Unofficial](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/welib-note.md)",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* [WeLib](https://welib.gl/) - Anna's Archive Mirror / Account Required for Downloads / [Unofficial](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/welib-note.md)"
+        },
+        {
+          "link": "* ↪️ **[Visual Novel Resources](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/game-tools#wiki_.25B7_visual_novel_tools)**",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* ↪️ **[Visual Novel Resources](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/game-tools#wiki_.25B7_visual_novel_tools)**"
+        },
+        {
+          "link": "* [⁠Wish4Book](https://wish4book.net/)",
+          "source": "reading",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[MPV](https://mpv.io/)** / [Frontend](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / Windows, macOS, Linux / [GitHub](https://github.com/mpv-player/mpv)",
+          "source": "video-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[MPV](https://mpv.io/)** / [Frontend](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / Windows, macOS, Linux  / [GitHub](https://github.com/mpv-player/mpv)"
+        },
+        {
+          "link": "* 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7domains.fans/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[7Movies](https://7movies.ws/)**, [2](https://7movies.ac/), [3](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7domains.fans/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
+        },
+        {
+          "link": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 1080p / Dual Audio / External Subs / Ad-Toggle / [Status](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)"
+        },
+        {
+          "link": "* [NetPlay](https://netplayz.icu/) or [Cinelove](https://cinelove.top/) - 1080p / External Subs / [Discord](https://discord.gg/NCH4rzxJ36)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [NetPlay](https://netplayz.icu/) or [Cinelove](https://cinelove.live/) - 1080p / External Subs / [Discord](https://discord.gg/NCH4rzxJ36)"
+        },
+        {
+          "link": "* [KOIanime](https://koianime.lol/) - Sub / Dub / Auto-Next",
+          "source": "video",
+          "type": "new"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [MarcoBucci](https://www.youtube.com/@marcobucci), [Alphonso Dunn](https://www.youtube.com/c/ALPHONSODUNN/videos?view=0&sort=p&flow=grid), [Feng Zhu FZD](https://www.youtube.com/user/FZDSCHOOL/videos), [⁠Ctrl+Paint](https://www.ctrlpaint.com/), [Art Fundamentals](https://www.youtube.com/playlist?list=PLVgLT-e3jXPDgeED0pD0BPq8kY1VAZAGa) or [Circle Line Art](https://www.youtube.com/user/circlelinemedia/videos) - Art Video Tutorials",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [All About Movies](https://allaboutmovies.pages.dev/) - 1080p",
+          "source": "video",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠CMVTV](https://cmvwd.lovable.app/) / [Telegram](https://t.me/cricketmemesverse)",
+          "source": "video",
+          "type": "removed"
+        },
+        {
+          "link": "* [FOOTReplays](https://www.footreplays.com/) - Football Replays",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "f4a3a67888afe9fe5e27a690ff6de8a1787b3ebb",
       "date": "2026-12-08T00:10:42Z",
@@ -22,8 +120,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "today"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "7d2c71076235330300f6a146e82c1e14b35c9dad",
@@ -61,8 +158,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "8cee465a3b52854f15a64bf86103ea3f580d93a4",
@@ -101,8 +197,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "77faab9eef5f66663ae7c9d6ebb16193d9a99997",
@@ -195,8 +290,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "f3542c547a146a17689cd5bcfcf12b0308fad190",
@@ -657,8 +751,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "5c635d0585b0e1666e7426eaed5a0414064b2a6d",
@@ -666,8 +759,7 @@
       "message": "fix(search): keep search box above blurred backdrop on macOS Chromium (#7619)\n\n* fix(search): keep search box above blurred backdrop on macOS Chromium\n\nmacOS Chromium composites the backdrop-filter layer above .shell when\nboth stay at z-index: auto, so the search input renders blurred. Pin\n.backdrop to z-index 0 and .shell to z-index 1. The blur is unchanged.\n\nAlso key the Monolith theme block to html[data-theme='monolith']. The\ntheme is applied as a data attribute, so html.monolith never matched\nand its backdrop override was dead.\n\n* fix(search): drop the extra Monolith selector comment\n\nLeave the existing theme comment as it was. The z-index note stays\nbecause it records the macOS Chromium compositing reason.\n\nCo-authored-by: Salvador A. Sánchez Campos <SalvadorSC@users.noreply.github.com>\n\n* fix(search): leave the Monolith selector unchanged\n\nThe html.monolith block is intentional. Restore it and keep the\nsearch-box stacking fix.\n\nCo-authored-by: Salvador A. Sánchez Campos <SalvadorSC@users.noreply.github.com>\n\n---------\n\nCo-authored-by: Cursor Agent <cursoragent@cursor.com>\nCo-authored-by: Salvador A. Sánchez Campos <SalvadorSC@users.noreply.github.com>",
       "added": [],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "ec49d2164b414bb6f98d54e41b81a39fd5e19009",
@@ -688,8 +780,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "yesterday"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "0f25e604d04991b85455265312b7de0c5ed616ff",
@@ -1068,8 +1159,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "d659166313075f499c48cad282a2f0e342ad701d",
@@ -1090,8 +1180,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "80e5afb73a71e339b086bb2e099d72b73d247f2b",
@@ -1296,8 +1385,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "4270623ca78f9aa5df33da5cb46af7d284d82ae8",
@@ -1305,8 +1393,7 @@
       "message": "style(theme): fix inline code contrast inside custom blocks (#7641)",
       "added": [],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "ffe397681915519aed8e3b35977668925d39fcd8",
@@ -1314,8 +1401,7 @@
       "message": "style(theme): unify scrollbars, tooltip shadow, and note formatting (#7276)\n\n* style(theme): add glassy note tooltips and unify scrollbars\n\n* style: revert glassy tooltips, keep shadow, add Gecko scrollbars",
       "added": [],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "8dee2b041558b5eb64ca802d4d23d56a7e1e1b41",
@@ -1336,8 +1422,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "520ae27ca137095cba7068c2c53824f1409e3110",
@@ -1352,8 +1437,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36",
@@ -2229,8 +2313,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "8c11fc68565c706ca70866192254385c6e29d330",
@@ -2251,8 +2334,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "97e46770156a8d21a155bf9798ccf6379f34f717",
@@ -2260,8 +2342,7 @@
       "message": "Automatically build preview site for PRs (#7365)\n\n* ci: add PR preview build and deploy workflows\n\n* use labeler instead and refine the labeler workflow\n\n* Fix preview eligibility and isolate build concurrency",
       "added": [],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "1461670f829fb7699d34a48c77b689abb008a5a6",
@@ -2454,8 +2535,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "4c3211b27bff2a296b98a1d9f787e69f2004288f",
@@ -2476,8 +2556,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "64b38a79370bf51abd90a19f9deb4ac98b939442",
@@ -2492,8 +2571,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "697eeb267bc67628649d57ac5cebe2abc3b59919",
@@ -2714,8 +2792,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "6ca94ea99ad7a777d54e7f28dcd07830c34c82b1",
@@ -2736,8 +2813,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be",
@@ -3077,8 +3153,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "aaa11a11fa3a866dddebf3b5c96dbd2f9a7b44ea",
@@ -3129,8 +3204,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "49c674bd0b9c92fbecfa29c9e3301c1af46fde07",
@@ -3151,8 +3225,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "da8947a91296b0c3ca9f29cd11894b234de87d39",
@@ -3167,8 +3240,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "157ebec57299ae789fdce5869605e3bdaa9a3561",
@@ -3291,8 +3363,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "f8f053446acec25f2cb0f09a468239eeaff9b8a5",
@@ -3313,8 +3384,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "dcd139c20ffa449a9730597eae04062485d010c3",
@@ -3347,8 +3417,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "77ccc0926970062d09c8c258a6d7c3da632fd80d",
@@ -3489,8 +3558,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "6974b665c3b7dfc8f4260ab4145f43334320d11c",
@@ -3745,8 +3813,7 @@
           "type": "removed"
         }
       ],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     },
     {
       "sha": "3f0a49f975090e23876683ee68a72043c74744a4",
@@ -3767,8 +3834,7 @@
         }
       ],
       "removed": [],
-      "isMonthlyHistorical": true,
-      "dateGroup": "thisWeek"
+      "isMonthlyHistorical": true
     }
   ]
 }
