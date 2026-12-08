@@ -1637,6 +1637,8 @@ mark {
 .footer {
   text-align: center;
   padding: var(--md-spacing-3);
+  /* Keep the last line clear of the fixed back-to-top button (44px + its offset). */
+  padding-bottom: calc(44px + 2 * var(--md-spacing-3));
   margin-top: var(--md-spacing-4);
   color: var(--md-text-secondary);
   font-size: 0.875rem;

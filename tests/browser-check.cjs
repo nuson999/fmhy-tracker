@@ -191,6 +191,19 @@ async function verify(page, output) {
       assert.equal(await page.evaluate(() => document.activeElement.id), 'category-select');
       await resetFilters(page);
     }
+    // Scrolled to the end, the fixed back-to-top button must not cover footer text.
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await page.waitForFunction(() => document.getElementById('back-to-top').classList.contains('visible'));
+    await page.waitForTimeout(300);
+    const footerOverlap = await page.evaluate(() => {
+      const button = document.getElementById('back-to-top').getBoundingClientRect();
+      const range = document.createRange();
+      range.selectNodeContents(document.querySelector('.footer'));
+      return [...range.getClientRects()].filter(r => r.width && r.left < button.right && r.right > button.left
+        && r.top < button.bottom && r.bottom > button.top).length;
+    });
+    assert.equal(footerOverlap, 0, `back-to-top covers footer text at ${width}`);
+    await page.evaluate(() => window.scrollTo(0, 0));
     await page.screenshot({ path: path.join(output, `after-${width}.png`) });
   }
   await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
