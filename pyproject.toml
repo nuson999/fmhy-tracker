@@ -7,7 +7,7 @@ name = "fmhy-tracker"
 version = "1.0.0"
 description = "Track FMHY repository changes and publish dashboard/RSS updates."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [{ name = "FMHY Tracker Contributors" }]
 dependencies = ["requests>=2.25.1", "rjsmin>=1.2.3", "rcssmin>=1.1.2"]
@@ -28,7 +28,7 @@ include = ["fmhy_tracker*"]
 
 [tool.ruff]
 line-length = 88
-target-version = "py310"
+target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E9", "F63", "F7", "F82"]
