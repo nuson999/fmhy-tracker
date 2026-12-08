@@ -203,6 +203,23 @@ async function verify(page, output) {
         && r.top < button.bottom && r.bottom > button.top).length;
     });
     assert.equal(footerOverlap, 0, `back-to-top covers footer text at ${width}`);
+    // Between the last result and the footer's own top line, at most one divider is drawn:
+    // the pagination once stacked its borders on the commit's and boxed an empty band.
+    const dividersBelowResults = await page.evaluate(() => {
+      const rows = document.querySelectorAll('.link');
+      const top = rows[rows.length - 1].getBoundingClientRect().bottom;
+      const bottom = document.querySelector('.footer').getBoundingClientRect().top;
+      const lines = [];
+      for (const el of document.querySelectorAll('.commits, .commits *')) {
+        if (el.closest('.link, .page-navigation, .page-numbers, .page-jump')) continue;
+        const box = el.getBoundingClientRect();
+        const style = getComputedStyle(el);
+        if (parseFloat(style.borderTopWidth) && box.top >= top && box.top <= bottom) lines.push(Math.round(box.top));
+        if (parseFloat(style.borderBottomWidth) && box.bottom >= top && box.bottom <= bottom) lines.push(Math.round(box.bottom));
+      }
+      return lines;
+    });
+    assert.ok(dividersBelowResults.length <= 1, `stacked dividers below the results at ${width}: ${dividersBelowResults}`);
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.screenshot({ path: path.join(output, `after-${width}.png`) });
   }

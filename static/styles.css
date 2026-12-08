@@ -1448,7 +1448,7 @@ mark {
   gap: 12px;
   margin: 0;
   padding: 12px 0;
-  border-block: 1px solid var(--md-divider);
+  /* No borders: the last commit's divider sits above and the footer's below. */
 }
 
 .page-navigation,
