@@ -782,6 +782,23 @@ class TestMonthlyBackfill:
                 str(output_file), "2026-11", [], datetime.now(timezone.utc), 0
             )
 
+    def test_monthly_data_drops_stored_date_groups(self, tmp_path):
+        """The dashboard groups by date itself; a stored group goes stale."""
+        tracker = FMHYTracker()
+        output_file = tmp_path / "monthly_commits.json"
+        commits = [
+            {"sha": "a", "date": "2026-12-01T00:00:00Z", "dateGroup": "today"},
+            {"sha": "b", "date": "2026-12-02T00:00:00Z"},
+        ]
+
+        tracker._write_monthly_data(
+            str(output_file), "2026-12", commits, datetime.now(timezone.utc), 1
+        )
+
+        saved = json.loads(output_file.read_text(encoding="utf-8"))
+        assert [c["sha"] for c in saved["commits"]] == ["b", "a"]
+        assert all("dateGroup" not in c for c in saved["commits"])
+
     def test_monthly_replace_failure_preserves_existing_file(self, tmp_path):
         tracker = FMHYTracker()
         output_file = tmp_path / "monthly_commits.json"

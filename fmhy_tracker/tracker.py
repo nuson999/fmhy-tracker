@@ -572,39 +572,6 @@ class FMHYTracker:
             if commit.get("date", "").startswith(month_prefix)
         ]
 
-    def _get_date_group(self, date_string: str) -> str:
-        """Determine the date group for a commit.
-
-        Args:
-            date_string: ISO format date string
-
-        Returns:
-            Date group: "today", "yesterday", "thisWeek", or "earlier"
-        """
-        try:
-            commit_date = datetime.fromisoformat(date_string.replace("Z", "+00:00"))
-            now = (
-                datetime.now(commit_date.tzinfo)
-                if commit_date.tzinfo
-                else datetime.now(timezone.utc).replace(tzinfo=None)
-            )
-
-            # Get start of today
-            today_start = now.replace(hour=0, minute=0, second=0, microsecond=0)
-            yesterday_start = today_start - timedelta(days=1)
-            week_start = today_start - timedelta(days=7)
-
-            if commit_date >= today_start:
-                return "today"
-            elif commit_date >= yesterday_start:
-                return "yesterday"
-            elif commit_date >= week_start:
-                return "thisWeek"
-            else:
-                return "earlier"
-        except Exception:
-            return "earlier"
-
     def generate_monthly_data(self, output_file: str = None) -> None:
         """Incrementally update monthly commits JSON file.
 
@@ -639,11 +606,10 @@ class FMHYTracker:
         for commit in current_commits:
             sha = commit.get("sha")
             if sha and sha not in existing_shas:
-                # Mark as monthly historical and add dateGroup
+                # Mark as monthly historical
                 commit_copy = commit.copy()
                 commit_copy["isMonthlyHistorical"] = True
                 commit_copy.pop("isHistorical", None)  # Remove if present
-                commit_copy["dateGroup"] = self._get_date_group(commit.get("date", ""))
                 existing_commits.append(commit_copy)
                 existing_shas.add(sha)
                 new_count += 1
@@ -734,7 +700,6 @@ class FMHYTracker:
                 "added": added,
                 "removed": removed,
                 "isMonthlyHistorical": True,
-                "dateGroup": self._get_date_group(commit_date),
             }
 
             existing_commits.append(commit_data)
@@ -766,10 +731,12 @@ class FMHYTracker:
         now: datetime,
         new_count: int,
     ) -> None:
-        """Recompute date groups, sort newest-first, and persist monthly data."""
-        # Update dateGroup for all commits (in case time has passed)
+        """Sort newest-first and persist monthly data.
+
+        Date grouping is done in the browser; a stored group goes stale between runs.
+        """
         for commit in commits:
-            commit["dateGroup"] = self._get_date_group(commit.get("date", ""))
+            commit.pop("dateGroup", None)
 
         sorted_commits = sorted(commits, key=lambda c: c.get("date", ""), reverse=True)
 
