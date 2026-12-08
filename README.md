@@ -107,7 +107,8 @@ The tracker automatically generates an RSS 2.0 feed at `feed.xml`.
 **Subscribing to the feed:**
 
 - Feed URL: `https://fmhy-tracker.pages.dev/feed.xml`
-- The feed is updated every 6 hours automatically
+- The feed is updated up to 4 times a day automatically (GitHub delays and sometimes skips
+  scheduled runs, so expect one or two updates on busy days)
 - Each RSS item represents one commit with all its changes
 
 **Using the feed:**
@@ -157,7 +158,9 @@ fails if the secrets are missing or Telegram rejects the request
 
 ## GitHub Actions
 
-This repository includes a GitHub Actions workflow that runs every 6 hours to monitor for changes. To use it:
+This repository includes a GitHub Actions workflow, scheduled every 6 hours, that monitors for changes.
+GitHub runs scheduled workflows on a best-effort basis: runs often start hours late or are skipped.
+To use it:
 
 1. Fork this repository
 2. Enable GitHub Actions in your fork
