@@ -1,11 +1,32 @@
 {
-  "lastUpdated": "2026-12-08T18:13:04.887284Z",
-  "totalAdded": 0,
+  "lastUpdated": "2026-12-09T03:43:42.605196Z",
+  "totalAdded": 2,
   "totalRemoved": 0,
   "totalNew": 0,
-  "totalUpdated": 0,
+  "totalUpdated": 2,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "898916de8f18355f3ae3a0fd577970c813816bfa",
+      "date": "2026-12-09T00:10:36Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)"
+        }
+      ],
+      "removed": [],
+      "isHistorical": false
+    },
     {
       "sha": "5f82d9e7751622f834a89fa35d0b0559db18b925",
       "date": "2026-12-08T07:35:15Z",
@@ -201,101 +222,8 @@
       ],
       "removed": [],
       "isHistorical": true
-    },
-    {
-      "sha": "77faab9eef5f66663ae7c9d6ebb16193d9a99997",
-      "date": "2026-12-07T14:49:06Z",
-      "message": "add platform labels to video players (#7589)\n\nCo-authored-by: nbats <44333466+nbats@users.noreply.github.com>",
-      "added": [
-        {
-          "link": "* ⭐ **[MPV](https://mpv.io/)** / Windows, macOS, Linux / [Frontend](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / [GitHub](https://github.com/mpv-player/mpv)",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[MPV](https://mpv.io/)** - Video Player / [Improved UI](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / [GitHub](https://github.com/mpv-player/mpv)"
-        },
-        {
-          "link": "* ⭐ **[MPC-HC](https://github.com/clsid2/mpc-hc/)** or [MPC-BE](https://sourceforge.net/projects/mpcbe/) / Windows / [YT-DL Support](https://www.free-codecs.com/guides/how_to_stream_videos_with_mpc-hc.htm) / [OpenSubtitles Bypass](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mp-opensubs.md) / [GitHub](https://github.com/Aleksoid1978/MPC-BE)",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[MPC-HC](https://github.com/clsid2/mpc-hc/)** or [MPC-BE](https://sourceforge.net/projects/mpcbe/) / [GitHub](https://github.com/Aleksoid1978/MPC-BE) - Video Player / [YT-DL Support](https://www.free-codecs.com/guides/how_to_stream_videos_with_mpc-hc.htm) / [OpenSubtitles Bypass](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mp-opensubs.md)"
-        },
-        {
-          "link": "* ⭐ **[MPC-QT](https://mpc-qt.github.io/)** - MPC UI w/ MPV Internal Player / Easy Setup / Windows, macOS, Linux / [GitHub](https://github.com/mpc-qt/mpc-qt)",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[MPC-QT](https://mpc-qt.github.io/)** - Video Player / MPC UI w/ MPV Internal Player / Easy Setup / [GitHub](https://github.com/mpc-qt/mpc-qt)"
-        },
-        {
-          "link": "* ⭐ **[VLC](https://nightlies.videolan.org/)**, [2](https://www.videolan.org/) / Windows, macOS, Linux / Use Nightly for Correct Colors / [GitHub](https://github.com/videolan/vlc)",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[VLC](https://nightlies.videolan.org/)**, [2](https://www.videolan.org/) - Video Player / Use Nightly for Correct Colors / [GitHub](https://github.com/videolan/vlc)"
-        },
-        {
-          "link": "* ⭐ **[FastStream](https://faststream.online/)** - Fragmentation Streaming Extension / Web / [Firefox Note](https://github.com/Andrews54757/FastStream?tab=readme-ov-file#notice-for-firefox-extension-store-users) / [GitHub](https://github.com/Andrews54757/FastStream/)",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[FastStream](https://faststream.online/)** - Fragmentation Streaming Extension / [Firefox Note](https://github.com/Andrews54757/FastStream?tab=readme-ov-file#notice-for-firefox-extension-store-users) / [GitHub](https://github.com/Andrews54757/FastStream/)"
-        },
-        {
-          "link": "* ⭐ **[OpenVideo](https://openvideofs.github.io)** or [Stream-Bypass](https://github.com/ByteDream/stream-bypass) - Use Streaming Sites in Ad-Free Player with Subs, Speed Control & More / Web",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[OpenVideo](https://openvideofs.github.io)** or [Stream-Bypass](https://github.com/ByteDream/stream-bypass) - Use Streaming Sites in Ad-Free Player with Subs, Speed Control & More"
-        },
-        {
-          "link": "* [PotPlayer](https://potplayer.tv/) / Windows / [Twitch Addon](https://github.com/TwitchPotPlayer/TwitchPotPlayer) / [YouTube Addon](https://chromewebstore.google.com/detail/potplayer-youtube-shortcu/cfdpeaefecdlkdlgdpjjllmhlnckcodp)",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* [PotPlayer](https://potplayer.tv/) - Video Player / [Twitch Addon](https://github.com/TwitchPotPlayer/TwitchPotPlayer) / [YouTube Addon](https://chromewebstore.google.com/detail/potplayer-youtube-shortcu/cfdpeaefecdlkdlgdpjjllmhlnckcodp)"
-        },
-        {
-          "link": "* [Screenbox](https://github.com/huynhsontung/Screenbox) / Windows",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* [Screenbox](https://github.com/huynhsontung/Screenbox) - Video Player"
-        },
-        {
-          "link": "* [ImPlay](https://github.com/tsl0922/ImPlay) / Windows, macOS, Linux",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* [ImPlay](https://github.com/tsl0922/ImPlay) - Video Player"
-        },
-        {
-          "link": "* [SMPlayer](https://www.smplayer.info/), [2](https://sourceforge.net/projects/smplayer/) / Windows, Linux / [SMTube](https://www.smtube.org/) / [GitHub](https://github.com/smplayer-dev/smplayer)",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* [SMPlayer](https://www.smplayer.info/), [2](https://sourceforge.net/projects/smplayer/) - Video Player / [SMTube](https://www.smtube.org/) / [GitHub](https://github.com/smplayer-dev/smplayer)"
-        },
-        {
-          "link": "* [uView](https://www.idruf.com/) / Windows",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* [uView](https://www.idruf.com/) - Video Player"
-        },
-        {
-          "link": "* [Flyleaf](https://github.com/SuRGeoNix/Flyleaf) / Windows",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* [Flyleaf](https://github.com/SuRGeoNix/Flyleaf) - Video Player"
-        },
-        {
-          "link": "* [KikoPlay](https://kikoplay.fun/) / Windows, macOS, Linux",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* [KikoPlay](https://kikoplay.fun/) - Video Player"
-        },
-        {
-          "link": "* [MovieTools](https://movietools.info/) - Video Loops",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* [MovieTools](https://movietools.info/) - Video Loops"
-        }
-      ],
-      "removed": [],
-      "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "5f82d9e7751622f834a89fa35d0b0559db18b925"
+  "zeroChangeStreakThroughSha": "898916de8f18355f3ae3a0fd577970c813816bfa"
 }
