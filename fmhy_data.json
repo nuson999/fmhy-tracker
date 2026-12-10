@@ -1,85 +1,30 @@
 {
-  "lastUpdated": "2026-12-09T20:47:45.576707Z",
-  "totalAdded": 58,
-  "totalRemoved": 11,
-  "totalNew": 21,
-  "totalUpdated": 37,
+  "lastUpdated": "2026-12-10T14:23:45.277046Z",
+  "totalAdded": 2,
+  "totalRemoved": 0,
+  "totalNew": 0,
+  "totalUpdated": 2,
   "totalCommits": 5,
   "commits": [
     {
-      "sha": "d0bcd49fafe9a4638f87bc265cf87325de570c1f",
-      "date": "2026-12-09T04:41:45Z",
-      "message": "updated 8 pages",
+      "sha": "c13f92af814b735d4400e907083d78008254f6aa",
+      "date": "2026-12-10T00:13:12Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
       "added": [
         {
-          "link": "* ⭐ **[Google Flow](https://flow.google.com/)** - Nano Banana 3 / Nano Banana 2.1 / 20+ Per Day (Varies) / Nano Banana 2 Lite / Unlimited / Google Login / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Google Flow](https://flow.google.com/)** - Nano Banana Pro / 20+ Per Day (Varies) / Nano Banana 2 / Unlimited / Google Login / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)"
-        },
-        {
-          "link": "* ⭐ **[Gemini](https://gemini.google.com/)** - Nano Banana 3 / 30 Per Day / Google Login / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Add Features](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Gemini](https://gemini.google.com/)** - Nano Banana 2 / 20 Per Day / Google Login / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Add Features](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)"
-        },
-        {
-          "link": "* [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Banana 3 / Editing+ Generating / Google Login / [Discord](https://discord.com/invite/gemini)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Banana 2 Lite / Editing / Google Login / [Discord](https://discord.com/invite/gemini)"
-        },
-        {
-          "link": "* ⭐ **[⁠Fluxer](https://fluxer.app/)** - Communication Platform / Discord Alt / All Platforms / [Servers](https://fluxerservers.com/) / [Bots](https://fluxbase.dev/) / [Servers / Bots](https://fluxerlist.com/) / [Tools / Resources](https://awesome-fluxer.com/), [2](https://github.com/awesome-fluxer/awesome-fluxer/) / Windows, macOS, Linux, Web / [GitHub](https://github.com/fluxerapp/fluxer)",
-          "source": "internet-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[⁠Fluxer](https://fluxer.app/)** - Communication Platform / Discord Alt / [Servers](https://fluxerservers.com/) / [Bots](https://fluxbase.dev/) / [Servers / Bots](https://fluxerlist.com/) / [Tools / Resources](https://awesome-fluxer.com/), [2](https://github.com/awesome-fluxer/awesome-fluxer/) / Windows, macOS, Linux, Web / [GitHub](https://github.com/fluxerapp/fluxer)"
-        },
-        {
-          "link": "* [TorrentCheap](https://torrentcheap.com/) - 100GB",
-          "source": "torrenting",
-          "type": "updated",
-          "relatedLink": "* [TorrentCheap](https://torrentcheap.com/) - Unlimited"
-        },
-        {
-          "link": "* ⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)",
+          "link": "* 🌟 **[Movy](https://www.movy.sx/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle",
           "source": "video",
           "type": "updated",
-          "relatedLink": "* ⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+          "relatedLink": "* 🌟 **[Movy](https://www.movy.sx/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)"
         }
       ],
-      "removed": [
-        {
-          "link": "* [BilibiliSponsorBlock](https://www.bsbsb.top/) - Skip Sponsored Bilibili Ads / [Safari](https://github.com/ZaeXT/BilibiliSponsorBlock) / [GitHub](https://github.com/hanydd/BilibiliSponsorBlock)",
-          "source": "privacy",
-          "type": "removed"
-        },
-        {
-          "link": "* [BilibiliSponsorBlock](https://www.bsbsb.top/) - Skip Sponsored Bilibili Ads / [GitHub](https://github.com/hanydd/BilibiliSponsorBlock)",
-          "source": "social-media-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* ⭐ **[DramaHQ](https://dramahq.tv/)** - TV / Movies / [Discord](https://discord.gg/VF9kejyxgY)",
-          "source": "video",
-          "type": "removed"
-        },
-        {
-          "link": "* ⭐ **[StreamSports99](https://streamsports99.is/live-tv)** - TV / Sports / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)",
-          "source": "video",
-          "type": "removed"
-        },
-        {
-          "link": "* ⭐ **[SportsBite TV](https://sportsbite.org/channels)**, [2](https://sportsbite.org/channels) - TV / Sports / [Telegram](https://t.me/+Zo7CoigxqRczMjRk) / [Discord](https://discord.gg/Qg7uRXWAhU)",
-          "source": "video",
-          "type": "removed"
-        },
-        {
-          "link": "* ⭐ **[Acer Movies](https://rentry.co/FMHYB64#acer)** - Movies / TV / Anime / 4K / HEVC / [Discord](https://discord.com/invite/hpkMqrwRCE)",
-          "source": "video",
-          "type": "removed"
-        }
-      ],
+      "removed": [],
       "isHistorical": false
     },
     {
@@ -406,7 +351,83 @@
           "type": "removed"
         }
       ],
-      "isHistorical": false
+      "isHistorical": true
+    },
+    {
+      "sha": "d0bcd49fafe9a4638f87bc265cf87325de570c1f",
+      "date": "2026-12-09T04:41:45Z",
+      "message": "updated 8 pages",
+      "added": [
+        {
+          "link": "* ⭐ **[Google Flow](https://flow.google.com/)** - Nano Banana 3 / Nano Banana 2.1 / 20+ Per Day (Varies) / Nano Banana 2 Lite / Unlimited / Google Login / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Google Flow](https://flow.google.com/)** - Nano Banana Pro / 20+ Per Day (Varies) / Nano Banana 2 / Unlimited / Google Login / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)"
+        },
+        {
+          "link": "* ⭐ **[Gemini](https://gemini.google.com/)** - Nano Banana 3 / 30 Per Day / Google Login / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Add Features](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Gemini](https://gemini.google.com/)** - Nano Banana 2 / 20 Per Day / Google Login / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Add Features](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)"
+        },
+        {
+          "link": "* [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Banana 3 / Editing+ Generating / Google Login / [Discord](https://discord.com/invite/gemini)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Banana 2 Lite / Editing / Google Login / [Discord](https://discord.com/invite/gemini)"
+        },
+        {
+          "link": "* ⭐ **[⁠Fluxer](https://fluxer.app/)** - Communication Platform / Discord Alt / All Platforms / [Servers](https://fluxerservers.com/) / [Bots](https://fluxbase.dev/) / [Servers / Bots](https://fluxerlist.com/) / [Tools / Resources](https://awesome-fluxer.com/), [2](https://github.com/awesome-fluxer/awesome-fluxer/) / Windows, macOS, Linux, Web / [GitHub](https://github.com/fluxerapp/fluxer)",
+          "source": "internet-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[⁠Fluxer](https://fluxer.app/)** - Communication Platform / Discord Alt / [Servers](https://fluxerservers.com/) / [Bots](https://fluxbase.dev/) / [Servers / Bots](https://fluxerlist.com/) / [Tools / Resources](https://awesome-fluxer.com/), [2](https://github.com/awesome-fluxer/awesome-fluxer/) / Windows, macOS, Linux, Web / [GitHub](https://github.com/fluxerapp/fluxer)"
+        },
+        {
+          "link": "* [TorrentCheap](https://torrentcheap.com/) - 100GB",
+          "source": "torrenting",
+          "type": "updated",
+          "relatedLink": "* [TorrentCheap](https://torrentcheap.com/) - Unlimited"
+        },
+        {
+          "link": "* ⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [BilibiliSponsorBlock](https://www.bsbsb.top/) - Skip Sponsored Bilibili Ads / [Safari](https://github.com/ZaeXT/BilibiliSponsorBlock) / [GitHub](https://github.com/hanydd/BilibiliSponsorBlock)",
+          "source": "privacy",
+          "type": "removed"
+        },
+        {
+          "link": "* [BilibiliSponsorBlock](https://www.bsbsb.top/) - Skip Sponsored Bilibili Ads / [GitHub](https://github.com/hanydd/BilibiliSponsorBlock)",
+          "source": "social-media-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[DramaHQ](https://dramahq.tv/)** - TV / Movies / [Discord](https://discord.gg/VF9kejyxgY)",
+          "source": "video",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[StreamSports99](https://streamsports99.is/live-tv)** - TV / Sports / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)",
+          "source": "video",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[SportsBite TV](https://sportsbite.org/channels)**, [2](https://sportsbite.org/channels) - TV / Sports / [Telegram](https://t.me/+Zo7CoigxqRczMjRk) / [Discord](https://discord.gg/Qg7uRXWAhU)",
+          "source": "video",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[Acer Movies](https://rentry.co/FMHYB64#acer)** - Movies / TV / Anime / 4K / HEVC / [Discord](https://discord.com/invite/hpkMqrwRCE)",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isHistorical": true
     },
     {
       "sha": "898916de8f18355f3ae3a0fd577970c813816bfa",
@@ -526,29 +547,8 @@
         }
       ],
       "isHistorical": true
-    },
-    {
-      "sha": "f4a3a67888afe9fe5e27a690ff6de8a1787b3ebb",
-      "date": "2026-12-08T00:10:42Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-        },
-        {
-          "link": "* ⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
-        }
-      ],
-      "removed": [],
-      "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "30817f120eeeda8ba509293cf2d17a828ef9dd32"
+  "zeroChangeStreakThroughSha": "c13f92af814b735d4400e907083d78008254f6aa"
 }

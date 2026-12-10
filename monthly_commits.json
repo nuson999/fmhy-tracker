@@ -1,8 +1,29 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-09T20:47:48.451669Z",
-  "totalCommits": 36,
+  "generatedAt": "2026-12-10T14:23:48.158343Z",
+  "totalCommits": 37,
   "commits": [
+    {
+      "sha": "c13f92af814b735d4400e907083d78008254f6aa",
+      "date": "2026-12-10T00:13:12Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Movy](https://www.movy.sx/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Movy](https://www.movy.sx/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "30817f120eeeda8ba509293cf2d17a828ef9dd32",
       "date": "2026-12-09T14:13:21Z",
