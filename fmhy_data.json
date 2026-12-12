@@ -1,259 +1,552 @@
 {
-  "lastUpdated": "2026-12-11T09:11:49.517529Z",
-  "totalAdded": 36,
-  "totalRemoved": 17,
-  "totalNew": 13,
-  "totalUpdated": 23,
+  "lastUpdated": "2026-12-12T05:49:45.529768Z",
+  "totalAdded": 70,
+  "totalRemoved": 20,
+  "totalNew": 27,
+  "totalUpdated": 43,
   "totalCommits": 5,
   "commits": [
     {
-      "sha": "c5b3faaaf74f39eb3b537865cf3eb9181051b65f",
-      "date": "2026-12-10T15:39:30Z",
-      "message": "updated 13 pages",
+      "sha": "dff3c68abb22742d5f47366b85d2082692fad7f8",
+      "date": "2026-12-11T16:44:47Z",
+      "message": "updated 20 pages",
       "added": [
         {
-          "link": "* [AIFreeVideo](https://aifreevideo.com/) - Unlimited / MiniMax Video-01 / 4 Daily / Sign-Up",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* [AIFreeVideo](https://aifreevideo.com/) - Unlimited / MiniMax Video-01 / Sign-Up"
-        },
-        {
-          "link": "* [Dreamina ](https://dreamina.capcut.com/ai-tool/home?type=image) - Seedream 5.0 Flash / Seedream 5.0 Lite / 120 Credits Per Day",
+          "link": "* [Intelligence](https://intelligence.ai/) - Multiple Models / Video Editing / Random Models / Reset Limits / w/ Temp Mail / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)",
           "source": "ai",
           "type": "new"
         },
         {
-          "link": "* ⭐ **[Nicotine+](https://nicotine-plus.org/)** / [GitHub](https://github.com/nicotine-plus/nicotine-plus) or [Soulseek](https://slsknet.org/) - P2P Audio Sharing Networks / [Stats](https://github.com/mrusse/Slsk-Upload-Stats-Tracker) / [Server App](https://github.com/slskd/slskd) / [Batch](https://github.com/fiso64/sldl)",
+          "link": "* [Intelligence](https://intelligence.ai/) - Multiple Generators / Editing / Sign-Up / Random Models / Reset Limits / w/ Temp Mail / [Discord](https://discord.com/invite/Bw9Ajcb3pR)",
+          "source": "ai",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠MooshieUI](https://mooshieui.com/)",
+          "source": "ai",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠am-hook](https://music.ak1ra.de5.net/) - Browser Music / Apple Music / ALAC / Atmos / [Telegram](https://t.me/apple_music_alac) / [GitHub](https://github.com/itouakirai/am-hook)",
           "source": "audio",
           "type": "updated",
-          "relatedLink": "* ⭐ **[Nicotine+](https://nicotine-plus.org/)** or [Soulseek](https://www.slsknet.org) - File Sharing App"
+          "relatedLink": "* [⁠am-hook](https://music.ak1ra.de5.net/) - Browser Music / [GitHub](https://github.com/itouakirai/am-hook)"
         },
         {
-          "link": "* [DownThemAll](https://github.com/downthemall/downthemall) - Download Management Extension / [Firefox](https://addons.mozilla.org/addon/downthemall/) / [Chrome](https://chrome.google.com/webstore/detail/downthemall/nljkibfhlpcnanjgbnlnbjecgicbjkge)",
-          "source": "file-tools",
+          "link": "* ⭐ **[Reaper](https://www.reaper.fm/)** / [Tips](https://www.reapertips.com/) / [Resources](https://www.realinks.net/) / [Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/reaper-note.md)",
+          "source": "audio",
           "type": "updated",
-          "relatedLink": "* [DownThemAll](https://www.downthemall.org/) - Download Management Extension / [Firefox](https://addons.mozilla.org/addon/downthemall/) / [Chrome](https://chrome.google.com/webstore/detail/downthemall/nljkibfhlpcnanjgbnlnbjecgicbjkge) / [GitHub](https://github.com/downthemall/downthemall)"
+          "relatedLink": "* ⭐ **[Reaper](https://www.reaper.fm/)** / [Tips](https://www.reapertips.com/) / [Resources](https://www.realinks.net/) / [Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/reaper-note.md)**"
         },
         {
-          "link": "* ⭐ **[BentoPDF](https://bentopdf.com/)** or [File PDF](https://filepdf.net/) - Client-Sid / [Discord](https://discord.gg/Bgq3Ay3f2w) / [GitHub](https://github.com/alam00000/bentopdf)",
-          "source": "file-tools",
+          "link": "* **Android: [Morphe](https://wispydocs.pages.dev/morphe-obtainium/) (YTM Patch) / [⁠ArchiveTune](https://archivetune.miuka.moe/) / [Mornye](https://mornye.com/)**",
+          "source": "beginners-guide",
           "type": "updated",
-          "relatedLink": "* ⭐ **[BentoPDF](https://bentopdf.com/)** or [File PDF](https://filepdf.net/) - Client-Side / [GitHub](https://github.com/alam00000/bentopdf)"
+          "relatedLink": "* **Android: [Morphe](https://wispydocs.pages.dev/morphe-piko-obtainium/) (YTM Patch) / [⁠ArchiveTune](https://archivetune.miuka.moe/) / [Mornye](https://mornye.com/)**"
         },
         {
-          "link": "* IPFS Tools - [Resources](https://awesome.ipfs.tech/), [2](https://github.com/ipfs/awesome-ipfs) / [Extension](https://github.com/ipfs/ipfs-companion) / [Desktop](https://github.com/ipfs/ipfs-desktop)",
-          "source": "file-tools",
-          "type": "updated",
-          "relatedLink": "* IPFS Tools - [Resources](https://awesome.ipfs.tech/), [2](https://github.com/ipfs/awesome-ipfs) / [Extension](https://github.com/ipfs/ipfs-companion) / [Desktop](https://github.com/ipfs/ipfs-desktop) / [IPFS Cluster](https://ipfscluster.io/)"
-        },
-        {
-          "link": "* [LAN Play Status](http://www.lan-play.com/) or [Switch-LAN-Play](https://github.com/spacemeowx2/switch-lan-play) / [Discord](https://discord.gg/PUEmfV4) - Switch Multiplayer Servers",
-          "source": "gaming-tools",
+          "link": "* [⁠Fancy Badges](https://jmcrafter26.github.io/badges/) - Custom GitHub Badges / [GitHub](https://github.com/JMcrafter26/badges)",
+          "source": "developer-tools",
           "type": "new"
         },
         {
-          "link": "* ⭐ **[Rose](https://github.com/Alban1911/Rose)** - LoL Skin Manager / Unlocker / [Dependencies](https://github.com/LeagueToolkit/ltk-manager/releases) / [Discord](https://discord.com/invite/roseskins)",
-          "source": "gaming-tools",
+          "link": "* [LemmaSoft](https://lemmasoft.renai.us/) - Visual Novel Game Development / [Discord](https://discord.gg/6ckxWYm)",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* [LemmaSoft](https://lemmasoft.renai.us/) - Visual Novel Games / [Discord](https://discord.gg/6ckxWYm)"
+        },
+        {
+          "link": "* [Intelligence](https://intelligence.ai/) - Multiple Models / No Direct Mode / Reset Limits / w Temp Mail / [Discord](https://discord.com/invite/Bw9Ajcb3pR)",
+          "source": "developer-tools",
           "type": "new"
         },
         {
-          "link": "* ⭐ **[Sakura Shop](https://sakurashop.st/)** - ROMs / Switch",
-          "source": "gaming",
+          "link": "* [Vvveb](https://www.vvveb.com/), [Google Sites](https://sites.google.com/) or [Odoo](https://www.odoo.com/app/website) - Drag & Drop Website Builders",
+          "source": "developer-tools",
           "type": "updated",
-          "relatedLink": "* [Sakura Shop](https://sakurashop.st/) - ROMs / Switch"
+          "relatedLink": "* [Vvveb](https://www.vvveb.com/), [Universe](https://onuniverse.com/), [Google Sites](https://sites.google.com/) or [Odoo](https://www.odoo.com/app/website) - Drag & Drop Website Builders"
         },
         {
-          "link": "* ⭐ **[CryptSetup](https://gitlab.com/cryptsetup/cryptsetup)**, [gocryptfs](https://nuetzlich.net/gocryptfs) / [GitHub](https://github.com/rfjakob/gocryptfs) or [Tomb](https://dyne.org/software/tomb/) / [GitHub](https://github.com/dyne/tomb) - File Encryption",
-          "source": "linux-macos",
+          "link": "* ⭐ **[censys](https://platform.censys.io/home)**, [⁠ICANN Lookup](https://lookup.icann.org/), [wtfis](https://github.com/pirxthepilot/wtfis), [whois_](https://whois.b1s4.xyz/) / [GitHub](https://github.com/b1s4/whois), [RDAP](https://client.rdap.org/), [digger.tools](https://digger.tools/) / [GitHub](https://github.com/wotschofsky/domain-digger), [LinkScope](https://accentusoft.com/), [DNSlytics](https://dnslytics.com/), [WhoisRequest](https://whoisrequest.com/), [⁠W.is](https://w.is/) or [Whois Lookup](https://whois.domaintools.com/) - Domain Info / Whois Search",
+          "source": "developer-tools",
           "type": "updated",
-          "relatedLink": "* ⭐ **[CryptSetup](https://gitlab.com/cryptsetup/cryptsetup)**, [gocryptfs](https://nuetzlich.net/gocryptfs) / [GitHub](https://github.com/rfjakob/gocryptfs) or [Tomb](https://dyne.org/software/tomb/) - File Encryption"
+          "relatedLink": "* ⭐ **[censys](https://platform.censys.io/home)**, [⁠ICANN Lookup](https://lookup.icann.org/), [wtfis](https://github.com/pirxthepilot/wtfis), [whois_](https://whois.b1s4.xyz/) / [GitHub](https://github.com/b1s4/whois), [RDAP](https://client.rdap.org/), [digger.tools](https://digger.tools/), [LinkScope](https://accentusoft.com/), [DNSlytics](https://dnslytics.com/), [WhoisRequest](https://whoisrequest.com/), [⁠W.is](https://w.is/) or [Whois Lookup](https://whois.domaintools.com/) - Domain Info / Whois Search"
         },
         {
-          "link": "* ⭐ **[Nicotine+](https://nicotine-plus.org/)** / [GitHub](https://github.com/nicotine-plus/nicotine-plus) or [Soulseek](https://www.slsknet.org) - File Sharing App",
-          "source": "linux-macos",
+          "link": "* [SuperTokens](https://supertokens.com/) or [⁠Better Auth](https://better-auth.com/) - User Authentication",
+          "source": "developer-tools",
           "type": "updated",
-          "relatedLink": "* ⭐ **[Nicotine+](https://nicotine-plus.org/)** or [Soulseek](https://www.slsknet.org) - File Sharing App"
+          "relatedLink": "* [SuperTokens](https://supertokens.com/), [⁠Better Auth](https://better-auth.com/) or [Lucia](https://lucia-auth.com/) - User Authentication"
         },
         {
-          "link": "* ⭐ **[⁠OpenTubeX](https://opentubex.org/)** / [Fluxer](https://fluxer.opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX), [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) or [FreeTube](https://freetubeapp.io/) / [GitHub](https://github.com/FreeTubeApp/FreeTube) - Desktop YouTube Apps",
-          "source": "social-media-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[⁠OpenTubeX](https://opentubex.org/)** / [Fluxer](https://fluxer.opentubex.org/) / [GitHub](https://github.com/OpenTubeX/OpenTubeX), **[FreeTube](https://freetubeapp.io/)** / [GitHub](https://github.com/FreeTubeApp/FreeTube) or [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - Desktop YouTube Apps"
-        },
-        {
-          "link": "* ⭐ **[Grayjay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guide](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)",
-          "source": "social-media-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[GrayJay](https://grayjay.app/)** - YouTube, Twitch, Rumble, etc. / [Guide](https://youtu.be/EnZrv37u66c) / [Plugins](https://plugins.grayjay.app/) / [Add Platforms](https://grayjay-sources.github.io/), [2](https://github.com/grayjay-sources/grayjay-sources.github.io), [3](https://gitlab.futo.org/videostreaming/plugins) / [GitLab](https://gitlab.futo.org/videostreaming/grayjay)"
-        },
-        {
-          "link": "* ⭐ **[AdGuard Extra](https://github.com/AdguardTeam/AdGuardExtra)** - Twitch Adblocker / Userscript Works Best",
-          "source": "social-media-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[AdGuard Extra](https://github.com/AdguardTeam/AdGuardExtra)** - Twitch Adblocker / Userscript Works Best"
-        },
-        {
-          "link": "* [⁠Facebook Without Account](https://facebookwithoutaccount.com/) - Facebook Viewer",
-          "source": "social-media-tools",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[EinzzTools](https://einzzcookie.org/)** - TikTok User Lookup/Archive/Monitor / Link Tracker / Comment & Video Downloader & more / [Telegram](https://t.me/s/einzztools)",
-          "source": "social-media-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[EinzzTools](https://einzzcookie.org/)** - TikTok User Lookup/Archive/Monitor / Link Tracker / Comment & Video Downloader & more / [Telegram](https://t.me/einzztools)"
-        },
-        {
-          "link": "* Nekogram - Got caught [logging peoples phone numbers](https://x.com/sotanews/status/2039652946233688273) via a hidden backdoor to one of their own bots",
-          "source": "unsafe",
-          "type": "updated",
-          "relatedLink": "* Nekogram - Got caught [logging peoples phone numbers](https://thebadinteger.github.io/nekogram-phone-exfiltration/) / [2](https://x.com/sotanews/status/2039652946233688273) via a hidden backdoor to one of their own bots"
-        },
-        {
-          "link": "* ⭐ **[Waifu2x GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)**, [⁠TheAnimeScripter](https://tas.nevermindnilas.dev/) / [GitHub](https://github.com/NevermindNilas/TheAnimeScripter), [Video2x](https://github.com/k4yt3x/video2x), [Warlock-Studio](https://github.com/Ivan-Ayub97/Warlock-Studio), [Lossless Scaling](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/games/#wiki_.25BA_download_games) (search) or [Dandere2x](https://github.com/akai-katto/dandere2x) - Video Upscaling",
-          "source": "video-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Waifu2x GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)**, [⁠TheAnimeScripter](https://github.com/NevermindNilas/TheAnimeScripter), [Video2x](https://github.com/k4yt3x/video2x), [Warlock-Studio](https://github.com/Ivan-Ayub97/Warlock-Studio), [Lossless Scaling](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/games/#wiki_.25BA_download_games) (search) or [Dandere2x](https://github.com/akai-katto/dandere2x) - Video Upscaling"
-        },
-        {
-          "link": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)"
-        },
-        {
-          "link": "* [watched](https://watched.cx/) - 4K / Dual Audio / External Subs / Popup + Redirect Free",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [watched](https://watched.cx/) - 4K / Dual Audio / External Subs / Popup + Redirect Free"
-        },
-        {
-          "link": "* [Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/29H2dUCS8)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/29H2dUCS8)"
-        },
-        {
-          "link": "* [Tonitrus](https://tonitrus.online/), [2](https://tonitrus.live/), [3](https://tonitrus.stream/) - 4K / Popup + Redirect Free / External Subs  / [Status](https://tonitrus.online/status) / [Mirrors](https://tonitrus.site/) / [Telegram](https://t.me/tonitrus_updates)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [Tonitrus](https://tonitrus.online/) - 1080p / Popup + Redirect Free"
-        },
-        {
-          "link": "* [NUUH](https://nuuh.lat/) - 4K / Dual Audio / Popup + Redirect Free",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [Reelby](https://reelby.st/) - 4K / External Subs / Popup + Redirect Free",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [FlixHeaven](https://flixheaven.com/) - 1080p / Dual Audio / Ad-Toggle",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [DramaHQ](https://dramahq.tv/) - TV / Movies / [Discord](https://discord.gg/VF9kejyxgY)",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [OnDemand](https://ondemand.st/livetv), [2](https://www.90minutes.pro/) - TV / Sports / [Discord](https://discord.gg/YhXCDd865K)",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [OnDemand](https://ondemand.st/), [2](https://www.90minutes.pro/) - TV / Sports / [Discord](https://discord.gg/YhXCDd865K)",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [Live24](https://livelive24.com/), [2](https://livelive24.st/)",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [StreamEast](https://streameast.ga/), [2](https://streameast.ph/), [3](https://www.streameast.cf/), [4](https://www.streameast.ch/), [5](https://v2.streameast.ga/), [6](https://www.streameast.fi/) / [Status](https://status.streamea.st/) / [Mirrors](https://v5.gostreameast.link/) / [Telegram](https://t.me/streameastmirror)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [StreamEast](https://streameast.ga/), [2](https://streameast.ph/), [3](https://www.streameast.cf/), [4](https://www.streameast.ch/), [5](https://v2.streameast.ga/), [6](https://www.streameast.fi/) / [Status](https://status.streamea.st/) / [Mirrors](https://v5.gostreameast.link/) / [Telegram](https://t.me/streameastmirror)"
-        }
-      ],
-      "removed": [
-        {
-          "link": "* [⁠Ecosia AI](https://www.ecosia.org/ai-chat) - Flux.2 Dev / Unlimited",
-          "source": "ai",
-          "type": "removed"
-        },
-        {
-          "link": "* 🌐 **[Free-Courses-For-Everyone](https://github.com/MasterBrian99/Free-Courses-For-Everyone)** - Course Site Index",
+          "link": "* ↪️ **[General Torrent Sites](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent)**",
           "source": "educational",
-          "type": "removed"
+          "type": "new"
         },
         {
           "link": "* ⭐ **[Course Busters](https://www.cbusters.com/home)** - Course Busters Access / Telegram Required",
           "source": "educational",
-          "type": "removed"
+          "type": "new"
         },
         {
-          "link": "* [BetterSteamTools](https://github.com/madoiscool/BetterSteamTools) - Steam Game + DLC Unlocker",
+          "link": "* [⁠NextGenU](https://nextgenu.org/) - Health Science Courses",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* [XDM](https://xtremedownloadmanager.com/) / Windows, macOS, Linux / [GitHub](https://github.com/subhra74/xdm)",
+          "source": "file-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Creamacrypt](https://creamacrypt.vip/) or [⁠Pearcrypt](https://pearcrypt.lol/) / [Discord](https://discord.com/invite/QrrryWKA6X) - File Link Containers",
+          "source": "file-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [Wiki.gg](https://wiki.gg/wikis/) / [Redirector](https://support.wiki.gg/wiki/Redirect_to_wiki.gg) or [⁠Check The Wiki](https://checkthe.wiki/) - Game Wikis",
           "source": "gaming-tools",
-          "type": "removed"
+          "type": "updated",
+          "relatedLink": "* [Wiki.gg](https://wiki.gg/wikis/) - Game Wikis / [Redirector](https://support.wiki.gg/wiki/Redirect_to_wiki.gg)"
         },
         {
-          "link": "* [⁠Nextendo Network](https://www.nextendo.network/) / [Discord](https://discord.gg/XPfeCMwnzQ) / [GitHub](https://github.com/NextendoNetwork), [LAN Play Status](http://www.lan-play.com/) or [Switch-LAN-Play](https://github.com/spacemeowx2/switch-lan-play) / [Discord](https://discord.gg/PUEmfV4) - Switch Multiplayer Servers",
+          "link": "* [LeviLauncher](https://levimc.org/LeviLauncher/) / [Mods](https://discord.gg/v5R5P4vRZk), [2](https://discord.gg/VqQaC8vWz8) / [GitHub](https://github.com/LiteLDev/LeviLauncher) or [Bedrock Launcher](https://bedrocklauncher.github.io/) / [GitHub](https://github.com/BedrockLauncher/BedrockLauncher) - Bedrock Launchers / [Guides](https://mcdoc.site/) / Windows",
           "source": "gaming-tools",
-          "type": "removed"
+          "type": "updated",
+          "relatedLink": "* [LeviLauncher](https://docs.levimc.org/LeviLauncher/) / [Mods](https://discord.gg/v5R5P4vRZk), [2](https://discord.gg/VqQaC8vWz8) / [GitHub](https://github.com/LiteLDev/LeviLauncher) or [Bedrock Launcher](https://bedrocklauncher.github.io/) / [GitHub](https://github.com/BedrockLauncher/BedrockLauncher) - Bedrock Launchers / [Guides](https://mcdoc.site/) / Windows"
         },
         {
-          "link": "* [CGPerec](https://t.me/cgperec)",
+          "link": "* ⭐ **[Rose](https://github.com/Alban1911/Rose)** - LoL Skin Manager / Unlocker / [Discord](https://discord.com/invite/roseskins)",
+          "source": "gaming-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Rose](https://github.com/Alban1911/Rose)** - LoL Skin Manager / Unlocker / [Dependencies](https://github.com/LeagueToolkit/ltk-manager/releases) / [Discord](https://discord.com/invite/roseskins)"
+        },
+        {
+          "link": "* [⁠RoAvatar](https://roavatar.net/) - Roblox Avatar Editor",
+          "source": "gaming-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [GetDeviantArt](https://getdeviantart.com/) - DeviantArt Downloader",
           "source": "image-tools",
-          "type": "removed"
+          "type": "new"
         },
         {
-          "link": "* [Carrot2](https://search.carrot2.org/#/web)",
-          "source": "internet-tools",
-          "type": "removed"
+          "link": "* [DeviantArt](https://www.deviantart.com/) - Online Art Gallery / Fanart / [Downloader](https://getdeviantart.com/)",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* [DeviantArt](https://www.deviantart.com/) - Online Art Gallery / Fanart"
         },
         {
-          "link": "* [⁠Pinterest Power Menu](https://github.com/Angel2mp3/Pinterest-Power-Menu) - Pinterest Improvement Script",
-          "source": "internet-tools",
-          "type": "removed"
+          "link": "* [Photofield](https://photofield.dev/) - Self-host / [GitHub](https://github.com/SmilyOrg/photofield)",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* [Photofield](https://github.com/SmilyOrg/photofield) - Self-host"
         },
         {
-          "link": "* [⁠Pinterest Power Menu](https://github.com/Angel2mp3/Pinterest-Power-Menu) - Pinterest Improvement Script",
+          "link": "* [⁠Nexus Launcher](https://github.com/domsvoboda/nexus-launcher) - Microsoft Store Game Launcher / [Compability](https://github.com/domsvoboda/nexus-launcher/wiki/Compatibility) / [Discord](https://discord.gg/uu8ZfxFhm4)",
+          "source": "linux-macos",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Kiri](https://github.com/SeniorMatt/kiri) - Scrollable Tiling Window Manager",
+          "source": "linux-macos",
+          "type": "new"
+        },
+        {
+          "link": "* [Our World of Text](https://ourworldoftext.com/), [TextWall](https://tw.2s4.me/) or [YourWorldOfText](https://www.yourworldoftext.com/) - Infinite Community Text Grid",
+          "source": "misc",
+          "type": "updated",
+          "relatedLink": "* [Our World of Text](https://ourworldoftext.com/), [TextWall](https://tw.2s4.me/) or [OurWorldOfText](https://www.yourworldoftext.com/) - Infinite Community Text Grid"
+        },
+        {
+          "link": "* ⭐ **[ApkVision](https://apkvision.org/)** / [Request](https://apkvision.org/request/) / [Telegram](https://t.me/apkvision) or [APKBomb](https://www.apkbomb.com/)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* [APKVision](https://apkvision.org/) / [Request](https://apkvision.org/request/) / [Telegram](https://t.me/apkvision) or [APKBomb](https://www.apkbomb.com/)"
+        },
+        {
+          "link": "* [Beeswax](https://beeswax.getflourish.org/) - App Blocker / [Source Code](https://code.getflourish.org/) / [GitHub](https://github.com/flourish-today/beeswax)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* [Beeswax](https://beeswax.getflourish.org/) - App Blocker / [GitHub](https://github.com/flourish-today/beeswax)"
+        },
+        {
+          "link": "* [⁠Tessera](https://github.com/daryan044/tessera-linux) - Debian-Based",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* [MJ PDF](https://github.com/mudlej/mj_pdf) - PDF Reader",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* [MJ PDF](https://github.com/mudlej/mj_pdf) - PDF Reader"
+        },
+        {
+          "link": "* [⁠Rifty IPA Library](https://t.me/riftysipalibrary) - Tweaked Apps",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* [subsunacs](https://subsunacs.net/) or [subs.sab.bz](http://subs.sab.bz/) - Subtitles",
+          "source": "non-english",
+          "type": "new"
+        },
+        {
+          "link": "* [Diziyou](https://www.diziyou.love/) - TV / Sub / Dub / 1080p",
+          "source": "non-english",
+          "type": "updated",
+          "relatedLink": "* [Diziyou](https://www.diziyou.one/) - TV / Sub / Dub / 1080p"
+        },
+        {
+          "link": "* ⭐ **[CreepJS](https://abrahamjuliot.github.io/creepjs)**, [TZP](https://arkenfox.github.io/TZP/tzp.html), [Cover Your Tracks](https://coveryourtracks.eff.org/), [⁠DeviceInfo](https://www.deviceinfo.me/) or  - Tracking / Fingerprinting Tests",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[CreepJS](https://abrahamjuliot.github.io/creepjs)**, [webkay](https://webkay.robinlinus.com/), [browserrecon](https://www.computec.ch/projekte/browserrecon/?s=scan), [TZP](https://arkenfox.github.io/TZP/tzp.html), [Cover Your Tracks](https://coveryourtracks.eff.org/), [⁠DeviceInfo](https://www.deviceinfo.me/) or [⁠BrowserScan](https://www.browserscan.net/) - Tracking / Fingerprinting Tests"
+        },
+        {
+          "link": "* [⁠BrowserScan](https://www.browserscan.net/) or [BrowserLeaks](https://browserleaks.com/) - Browser Privacy Tests",
+          "source": "privacy",
+          "type": "new"
+        },
+        {
+          "link": "* [Do I leak?](https://www.top10vpn.com/tools/do-i-leak/) or [IPLeak.net](https://ipleak.net) - IP Leak Tests",
+          "source": "privacy",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Disable JavaScript](https://disable-javascript.org/) - JavaScript Disabling Guide / Can Break Sites / Whitelisting Required",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [⁠Disable JavaScript](https://disable-javascript.org/) - JavaScript Disabling Guide / Can Break Sites / Whitelisting Required"
+        },
+        {
+          "link": "* ⭐ **[NovelPhoenix](https://novelphoenix.com/)** - Online Reading",
+          "source": "reading",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[⁠English Trunk](https://t.me/trunkietrunk)** - Telegram",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* [⁠English Trunk](https://t.me/trunkietrunk) - Telegram"
+        },
+        {
+          "link": "* ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://manga.st/), [3](https://mangadot.st/), [4](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)"
+        },
+        {
+          "link": "* [⁠Holodex](https://holodex.net/) - VTuber Stream Tracker + Multi-View Player",
           "source": "social-media-tools",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[Nitter](https://tw1tter.com/)** / [Redirector](https://xnotme.com/) / [Instances](https://codeberg.org/shitter/shitter/wiki/Instances) / [2](https://status.d420.de/) / [.onion](http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/), [⁠Fastside](https://fastside.link/shitter/), [⁠Twitee](https://twitee.co/), [⁠sotwe](https://www.sotwe.com/), [twstalker](https://twstalker.com/) or [x⁠TwitterViewer](https://xtwitterviewer.com/) - X.com Frontends / Viewers",
+          "source": "social-media-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Nitter](https://tw1tter.com/)** / [Redirector](https://xnotme.com/) / [Instances](https://codeberg.org/shitter/shitter/wiki/Instances) / [2](https://status.d420.de/) / [.onion](http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/), [⁠Twitee](https://twitee.co/), [⁠sotwe](https://www.sotwe.com/), [twstalker](https://twstalker.com/) or [x⁠TwitterViewer](https://xtwitterviewer.com/) - X.com Frontends / Viewers"
+        },
+        {
+          "link": "* [⁠ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) - Win 10 Style Customization App for Windows 11",
+          "source": "system-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) - Win 10 Style Customization App for Win 11"
+        },
+        {
+          "link": "* [⁠WacOS](https://gitlab.com/renzyx/WacOS) - macOS Shell for Windows 11",
+          "source": "system-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [Morsecode World](https://morsecode.world/), [⁠Morse Code Translator](http://translatorcodemorse.com/) or [The Morse Lab](https://themorselab.com/) - Morse Code Translators",
+          "source": "text-tools",
+          "type": "updated",
+          "relatedLink": "* [Morsecode World](https://morsecode.world/) or [The Morse Lab](https://themorselab.com/) - Morse Code Translation Tools"
+        },
+        {
+          "link": "* [Ciphey](https://github.com/bee-san/Ciphey) - Automated Decryption Tool / Windows, macOS, Linux",
+          "source": "text-tools",
+          "type": "updated",
+          "relatedLink": "* [Ciphey](https://github.com/Ciphey/Ciphey) - Automated Decryption Tool / Windows, macOS, Linux"
+        },
+        {
+          "link": "* [⁠Textria](https://textria.ru/en/app/) - Local / Cloud Saves",
+          "source": "text-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Unblast](https://unblast.com/fonts/)",
+          "source": "text-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [ThugTV](https://thugtv.cc) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [ThugTV](https://thugtv.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
+        },
+        {
+          "link": "* [HydraHD](https://hydrahd.app/), [2](https://hydrahd.com/) - 13 Sources / [Status](https://hydrahd.info/) / [Telegram](https://t.me/HDHYDRAHD)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [HydraHD](https://hydrahd.gd/), [2](https://hydrahd.com/) - 13 Sources / [Status](https://hydrahd.info/) / [Telegram](https://t.me/HDHYDRAHD)"
+        },
+        {
+          "link": "* [Tap4Sport](https://tap4sport.st/) / [Status](http://tap4sport.link/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Tap4Sport](https://tap4sport.st/), [2](https://tap4sport.pw/) / [Status](http://tap4sport.link/)"
+        },
+        {
+          "link": "* [FSL](https://freestreams-live1k.pk/) / [Discord](https://discord.gg/eXXJzDPchU)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [FSL](https://freestreams-live1j.pk/) / [Discord](https://discord.gg/eXXJzDPchU)"
+        },
+        {
+          "link": "* [CricHD](https://crichd.es/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [CricHD](https://crichd.at/)"
+        },
+        {
+          "link": "* [F1 Live](https://flive.st/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [F1 Live](https://flive.cc.cd/) - Motorsports Replays"
+        },
+        {
+          "link": "* [⁠FCTV33](https://www.fctv33go.quest/) / [Telegram](https://t.me/madplay77_b)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [⁠FCTV33](https://www.fctv33go.skin/) / [Telegram](https://t.me/madplay77_b)"
+        },
+        {
+          "link": "* [FreeF1](https://www.freef1.online/) - Motorsports / [Discord](https://discord.com/invite/KYXHCAzhN4)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [FreeF1](https://freef1-live.vercel.app/) - Motorsports Replays"
+        },
+        {
+          "link": "* [FreeF1](https://www.freef1.online/) - Motorsports Replays",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [FreeF1](https://freef1-live.vercel.app/) - Motorsports Replays"
+        },
+        {
+          "link": "* [F1 Live](https://flive.st/) - Motorsports Replays",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [F1 Live](https://flive.cc.cd/) - Motorsports Replays"
+        },
+        {
+          "link": "* [Atlantic](https://atlantic.bz/android) - Streaming App / [Discord](https://discord.gg/rgrcFuRRS)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Atlantic](https://atlantic.bz/android) -"
+        },
+        {
+          "link": "* ⭐ **[IMDb](https://www.imdb.com/)** - Movie / TV Database / Ratings / Reviews / [Advanced Search](https://www.imdb.com/search/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[IMDb](https://www.imdb.com/)** - Movie / TV Database / Ratings / Reviews / [Advanced Search](https://www.imdb.com/search/) / [Frontend](https://libremdb.iket.me/)"
+        },
+        {
+          "link": "* [⁠Movieclip](https://movieclip.co.uk/) - Movies / TV Database",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Holodex](https://holodex.net/) - VTuber Stream Tracker + Multi-View Player",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [Episode Calendar](https://episodecalendar.com/), [⁠Movieclip](https://movieclip.co.uk/) or [Next Episode](https://next-episode.net/) - TV Schedules / [Torrent Links](https://greasyfork.org/en/scripts/27367)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Episode Calendar](https://episodecalendar.com/) or [Next Episode](https://next-episode.net/) - TV Schedules / [Torrent Links](https://greasyfork.org/en/scripts/27367)"
+        },
+        {
+          "link": "* [TrailerPunk](https://trailerpunk.com/) or [⁠Movieclip](https://movieclip.co.uk/) - Newest Movie Trailers",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [TrailerPunk](https://trailerpunk.com/) - Newest Movie Trailers"
+        },
+        {
+          "link": "* [Upcoming Anime Dubs](https://myanimelist.net/forum/?topicid=1692966) or [⁠DubMorrow](https://dubmorrow.com/) or [Dub Schedule](https://teamup.com/ksdhpfjcouprnauwda) - Anime Dub Release Trackers",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Upcoming Anime Dubs](https://myanimelist.net/forum/?topicid=1692966) or [Dub Schedule](https://teamup.com/ksdhpfjcouprnauwda) - Anime Dub Release Trackers"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [Design Arena](https://www.designarena.ai/) - Multiple Models / Video Editing / Random Models / Reset Limits / w/ Temp Mail / [X](https://x.com/designarena) / [Discord](https://discord.com/invite/Bw9Ajcb3pR)",
+          "source": "ai",
           "type": "removed"
         },
         {
-          "link": "* [driftly](https://driftly.live/) - 4K / Pop up + Redirect Free",
+          "link": "* [Design Arena](https://www.designarena.ai/) - Multiple Generators / Editing / Sign-Up / Random Models / Reset Limits / w/ Temp Mail / [Discord](https://discord.com/invite/Bw9Ajcb3pR)",
+          "source": "ai",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠PFlix Music](https://pflix.net/music) - Browser Music",
+          "source": "audio",
+          "type": "removed"
+        },
+        {
+          "link": "* [For the Badge](https://forthebadge.com/) or [⁠Fancy Badges](https://jmcrafter26.github.io/badges/) / [GitHub](https://github.com/JMcrafter26/badges) - Custom GitHub Badges",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [Design Arena](https://www.designarena.ai/) - Multiple Models / No Direct Mode / Reset Limits / w Temp Mail / [Discord](https://discord.com/invite/Bw9Ajcb3pR)",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Val Town](https://www.val.town/) - Serverless Scripting and Sharing",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Pearcrypt](https://pearcrypt.lol/) - File Link Containers / [Discord](https://discord.com/invite/QrrryWKA6X)",
+          "source": "file-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠VidhyaGen](https://vidhyagen.com/) - Image / PDF / Text",
+          "source": "misc",
+          "type": "removed"
+        },
+        {
+          "link": "* [MajorGeeks Tools](https://tools.majorgeeks.com/) - Social Media / Text / Image / Code",
+          "source": "misc",
+          "type": "removed"
+        },
+        {
+          "link": "* [Useless Certifications](https://uselesscertifications.com/) - Useless Certifications",
+          "source": "misc",
+          "type": "removed"
+        },
+        {
+          "link": "* [CineHD](https://cinehd.dev/) - Movies / TV / Anime / Drama / Live TV",
+          "source": "mobile",
+          "type": "removed"
+        },
+        {
+          "link": "* [YavkA](https://yavka.net/), [subsunacs](https://subsunacs.net/) or [subs.sab.bz](http://subs.sab.bz/) - Subtitles",
+          "source": "non-english",
+          "type": "removed"
+        },
+        {
+          "link": "* [BrowserLeaks](https://browserleaks.com/), [Do I leak?](https://www.top10vpn.com/tools/do-i-leak/) or [IPLeak.net](https://ipleak.net) - IP Leak Tests",
+          "source": "privacy",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠eLibrary](https://elibrary.dev/) - Classics",
+          "source": "reading",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[⁠NovelFire](https://novelfire.net/)** or [NovelPhoenix](https://novelphoenix.com/) - Online Reading",
+          "source": "reading",
+          "type": "removed"
+        },
+        {
+          "link": "* [PFlix](https://pflix.net/) - 1080p / Popup + Redirect Free",
           "source": "video",
           "type": "removed"
         },
         {
-          "link": "* [Vidbox](https://vidbox.wtf/), [2](https://cinehd.vc/) - 46 Sources / Popup + Redirect Free / [Status](https://vidbox.website/) / [Discord](https://discord.gg/VGQKGPM9Ej)",
+          "link": "* [Warflix](https://warflix.im/) - 29 Sources / [Mirrors](https://warflix.cv/) / [Telegram](https://t.me/addlist/khVpZrgJToIxNTJl) / [Discord](https://discord.gg/qc4jksxk7a)",
           "source": "video",
           "type": "removed"
         },
         {
-          "link": "* [DamiTV](https://damitv.st/livetv) or [OnDemand](https://ondemand.st/), [2](https://www.90minutes.pro/) - TV / Sports / [Discord](https://discord.gg/YhXCDd865K)",
+          "link": "* [Vidbox](https://vidbox.wtf/asian-drama) - TV / Movies / [Discord](https://discord.gg/VGQKGPM9Ej)",
           "source": "video",
           "type": "removed"
         },
         {
-          "link": "* [DamiTV](https://damitv.st/livetv) or [OnDemand](https://ondemand.st/), [2](https://www.90minutes.pro/) / [Discord](https://discord.gg/YhXCDd865K)",
+          "link": "* [⁠PFlix Live](https://pflix.net/live) - TV / Sports",
           "source": "video",
           "type": "removed"
         },
         {
-          "link": "* ⭐ **[Release Group Qualities](https://docs.google.com/spreadsheets/u/0/d/1xz5zqrBumfMtLGA4VMt1VtOyh-47HDTv_swIYktX6AQ/htmlview)** - Movie / TV Release Group Quality Indexes",
+          "link": "* [HdMoviesHub](https://hdmovieshub.fyi/) - Movies / TV / 4K / HEVC",
           "source": "video",
           "type": "removed"
         }
       ],
       "isHistorical": false
+    },
+    {
+      "sha": "b01db9d4d57951f77d3218c9423c671c633e3878",
+      "date": "2026-12-11T18:23:58Z",
+      "message": "updated 2 pages",
+      "added": [
+        {
+          "link": "* [AIFreeVideo](https://aifreevideo.com/) - MiniMax Video-01 / 4 Daily / Sign-Up",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [AIFreeVideo](https://aifreevideo.com/) - Unlimited / MiniMax Video-01 / 4 Daily / Sign-Up"
+        },
+        {
+          "link": "* [Watched](https://watched.cx/live) - TV / Sports / Signup Required",
+          "source": "video",
+          "type": "new"
+        }
+      ],
+      "removed": [],
+      "isHistorical": false
+    },
+    {
+      "sha": "7df493979db569cf922a648fa391942acc0210a6",
+      "date": "2026-12-12T00:12:53Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.info/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.info/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
+        },
+        {
+          "link": "* ⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle"
+        }
+      ],
+      "removed": [],
+      "isHistorical": false
+    },
+    {
+      "sha": "07b5186742f4766e7d3443c46165e7e1852b716f",
+      "date": "2026-12-11T00:13:25Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)"
+        }
+      ],
+      "removed": [],
+      "isHistorical": true
     },
     {
       "sha": "c5465ad3c14b92af6eb5936fa949f2dffacaf3ee",
@@ -300,377 +593,9 @@
           "type": "removed"
         }
       ],
-      "isHistorical": false
-    },
-    {
-      "sha": "07b5186742f4766e7d3443c46165e7e1852b716f",
-      "date": "2026-12-11T00:13:25Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
-        },
-        {
-          "link": "* ⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)"
-        }
-      ],
-      "removed": [],
-      "isHistorical": false
-    },
-    {
-      "sha": "c13f92af814b735d4400e907083d78008254f6aa",
-      "date": "2026-12-10T00:13:12Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[Movy](https://www.movy.sx/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[Movy](https://www.movy.sx/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle"
-        },
-        {
-          "link": "* ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)"
-        }
-      ],
-      "removed": [],
-      "isHistorical": true
-    },
-    {
-      "sha": "30817f120eeeda8ba509293cf2d17a828ef9dd32",
-      "date": "2026-12-09T14:13:21Z",
-      "message": "updated 15 pages",
-      "added": [
-        {
-          "link": "* ⭐ **[Google Flow](https://flow.google.com/)** - Nano Banana 3 / 20+ Per Day (Varies) / Nano Banana 2.1 / Nano Banana 2 Lite / Unlimited / Google Login / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Google Flow](https://flow.google.com/)** - Nano Banana 3 / Nano Banana 2.1 / 20+ Per Day (Varies) / Nano Banana 2 Lite / Unlimited / Google Login / [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.whisk) / [iOS](https://apps.apple.com/us/app/google-flow/id6751294549) / [Discord](https://discord.com/invite/googlelabs) / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574)"
-        },
-        {
-          "link": "* ⭐ **[Google AI Mode](https://google.com/aimode)** - Nano Banana 3 / 30 Per Day / Editing+ Generating / Google Login / [Discord](https://discord.com/invite/googlelabs)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* [Google AI Mode](https://google.com/aimode) / [Discord](https://discord.com/invite/googlelabs) - Nano Banana 2 Lite / 20 Per Day / Google Login"
-        },
-        {
-          "link": "* ⭐ **[Gemini](https://gemini.google.com/)** - Nano Banana 3 / 20+  Per Day / Google Login / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Add Features](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Gemini](https://gemini.google.com/)** - Nano Banana 3 / 30 Per Day / Google Login / [Remove Watermarks](https://geminiwatermarkremover.io/), [2](https://addons.mozilla.org/firefox/addon/gemini-watermark-remover-free/), [3](https://greasyfork.org/en/scripts/559574) / [Add Features](https://github.com/Nagi-ovo/voyager) / [Discord](https://discord.com/invite/gemini)"
-        },
-        {
-          "link": "* [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Banana 2 Lite / Editing+ Generating / Google Login / [Discord](https://discord.com/invite/gemini)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* [Google AI Studio](https://aistudio.google.com/generate-image) - Nano Banana 3 / Editing+ Generating / Google Login / [Discord](https://discord.com/invite/gemini)"
-        },
-        {
-          "link": "* 🌐 **[⁠Awesome GPT Image](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)**, [Awesome Nano Banana Pro Prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) or [⁠AgentCraft](https://agentcraft.dev/en/prompts/image/) - Image Prompt Indexes",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* 🌐 **[⁠Awesome GPT Image](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)**, [Awesome Nano Banana Pro Prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) - Image Prompt Indexes"
-        },
-        {
-          "link": "* [⁠ytm-player](https://github.com/peternaame-boop/ytm-player) - YouTube Music TUI",
-          "source": "audio",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠am-hook](https://music.ak1ra.de5.net/) - Browser Music / [GitHub](https://github.com/itouakirai/am-hook)",
-          "source": "audio",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[Drone Zone](https://somafm.com/player/#/now-playing/dronezone)** or **[Ambient Sleeping Pill](https://ambientsleepingpill.com/)** - Ambient Radio / Sleep / Relaxation",
-          "source": "audio",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Drone Zone](https://somafm.com/player/#/now-playing/dronezone)**, **[NTS Slow Focus](https://www.nts.live/infinite-mixtapes/slow-focus)**, **[Music For Programming](https://musicforprogramming.net/latest/)** or [Ambient Sleeping Pill](https://ambientsleepingpill.com/) - Ambient Music Stations / Playlists"
-        },
-        {
-          "link": "* ⭐ **[NTS Slow Focus](https://www.nts.live/infinite-mixtapes/slow-focus)** or **[Music For Programming](https://musicforprogramming.net/latest/)** - Ambient / Concentration Mixes",
-          "source": "audio",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[⁠Radiocove](https://xacnio.github.io/radiocove/)** or [QMPlay2](https://github.com/zaps166/QMPlay2) - Desktop Radio Clients",
-          "source": "audio",
-          "type": "updated",
-          "relatedLink": "* [⁠Radiocove](https://xacnio.github.io/radiocove/) or [QMPlay2](https://github.com/zaps166/QMPlay2) - Desktop Radio Clients"
-        },
-        {
-          "link": "* [⁠loudl](https://loudl.top/) - Tidal / Bandcamp / SoundCloud",
-          "source": "audio",
-          "type": "updated",
-          "relatedLink": "* [⁠loudl](https://loudl.top/) - Tidal / Bandcamp / SoundCloud"
-        },
-        {
-          "link": "* [⁠ZSL](https://zdyw.org.zm/) - Zambian Sign Language Dictionary",
-          "source": "educational",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠MSLD](https://msld.manadmw.org/) - Malawian Sign Language Dictionary",
-          "source": "educational",
-          "type": "updated",
-          "relatedLink": "* [⁠MSLD](https://msld.manadmw.org/) - Malawian Sign Language Dictionary"
-        },
-        {
-          "link": "* [SteamWorkshop.site](https://steamworkshop.site/) / Web",
-          "source": "gaming-tools",
-          "type": "updated",
-          "relatedLink": "* [SteamWorkshop.site](https://steamworkshop.site/) - Web-Based"
-        },
-        {
-          "link": "* [Workshop Relay](https://workshop.insane.software/) / Web",
-          "source": "gaming-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [Steamworkshop.download](http://steamworkshop.download/) / Web",
-          "source": "gaming-tools",
-          "type": "updated",
-          "relatedLink": "* [Steamworkshop.download](http://steamworkshop.download/) - Web-Based"
-        },
-        {
-          "link": "* [Skymods](https://catalogue.smods.ru) / Web",
-          "source": "gaming-tools",
-          "type": "updated",
-          "relatedLink": "* [Skymods](https://catalogue.smods.ru) - Web-Based"
-        },
-        {
-          "link": "* [steamworkshopdownloader](https://github.com/shadoxxhd/steamworkshopdownloader)",
-          "source": "gaming-tools",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[Hacks.Guide](https://hacks.guide/)** / [2](https://wiki.hacks.guide/), **[CFW Guide](https://cfw.guide/)**, [ConsoleMods.org](https://consolemods.org/) / [Discord](https://discord.gg/x5vEnkR4C8), [Digiex](https://digiex.net/forums/), [Homebrew Guides](https://rentry.co/Guides), [⁠Modded Warfare](https://youtube.com/@moddedwarfare) or [Gamebrew](https://www.gamebrew.org/) - Homebrew Guides",
-          "source": "gaming-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Hacks.Guide](https://hacks.guide/)** / [2](https://wiki.hacks.guide/), **[CFW Guide](https://cfw.guide/)**, [ConsoleMods.org](https://consolemods.org/) / [Discord](https://discord.gg/x5vEnkR4C8), [Digiex](https://digiex.net/forums/), [Homebrew Guides](https://rentry.co/Guides) or [Gamebrew](https://www.gamebrew.org/) - Homebrew Guides"
-        },
-        {
-          "link": "* ⭐ **[Vita Hacks Guide](https://vita.hacks.guide/)** - Vita Homebrew Guide",
-          "source": "gaming-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Vita Hacks Guide](https://vita.hacks.guide/)** - Vita Homebrew Guide"
-        },
-        {
-          "link": "* ⭐ **[RoValra](https://rovalra.com/)** / [Discord](https://discord.gg/aw6rEnFSjV) / [GitHub](https://github.com/NotValra/RoValra), [RoLocate](https://oqarshi.github.io/Invite/rolocate/) / [GitHub](https://github.com/Oqarshi/RoLocate), [BTRoblox](https://github.com/AntiBoomz/BTRoblox) or [RoGold](https://rogold.live/free) / [Discord](https://discord.com/invite/XMHn9zV3UA) - Enhance Roblox Website / Add Features / Extensions",
-          "source": "gaming-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[RoValra](https://rovalra.com/)** / [Discord](https://discord.gg/aw6rEnFSjV) / [GitHub](https://github.com/NotValra/RoValra), [RoLocate](https://oqarshi.github.io/Invite/rolocate/) / [GitHub](https://github.com/Oqarshi/RoLocate), [BTRoblox](https://github.com/AntiBoomz/BTRoblox), [RoGold](https://rogold.live/free) / [Discord](https://discord.com/invite/XMHn9zV3UA) or [RoPro](https://ropro.io/) / [Discord](https://discord.com/invite/8JXKupGY89) - Enhance Roblox Website / Add Features / Extensions"
-        },
-        {
-          "link": "* [⁠Ghost Releases](https://ghostreleases.com/) - Download",
-          "source": "gaming",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠pspkg](https://pspkg.com/) - ROMs / PS3 / PS4 / PS5 / Use Adblock / **Avoid PC Games**",
-          "source": "gaming",
-          "type": "updated",
-          "relatedLink": "* [⁠pspkg](https://pspkg.com/) - PS3, PS4, & PS5 ROMs"
-        },
-        {
-          "link": "* [⁠BEN3](https://github.com/PramaLLC/BEN3) - Background Remover",
-          "source": "image-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [Download all Images](https://webextension.org/listing/save-images.html) / [GitHub](https://github.com/belaviyo/save-images/)",
-          "source": "image-tools",
-          "type": "updated",
-          "relatedLink": "* [Download all Images](https://webextension.org/listing/save-images.html) / [GitHub](https://github.com/belaviyo/save-images/)"
-        },
-        {
-          "link": "* [Cute Save Button](https://github.com/Dezaimasu/cute-button) / [Changing the Save Icon](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cute-save-button-icon.md)",
-          "source": "image-tools",
-          "type": "updated",
-          "relatedLink": "* [Cute Save Button](https://github.com/Dezaimasu/cute-button) / [Changing the Save Icon](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cute-save-button-icon.md)"
-        },
-        {
-          "link": "* [svgexport](https://svgexport.io/)",
-          "source": "image-tools",
-          "type": "updated",
-          "relatedLink": "* [svgexport](https://svgexport.io/)"
-        },
-        {
-          "link": "* [SVG Gobbler](https://github.com/rossmoody/svg-gobbler)",
-          "source": "image-tools",
-          "type": "updated",
-          "relatedLink": "* [SVG Gobbler](https://github.com/rossmoody/svg-gobbler)"
-        },
-        {
-          "link": "* [Image Picka](https://github.com/eight04/image-picka)",
-          "source": "image-tools",
-          "type": "updated",
-          "relatedLink": "* [Image Picka](https://github.com/eight04/image-picka)"
-        },
-        {
-          "link": "* [⁠Image Downloader](https://github.com/PactInteractive/image-downloader)",
-          "source": "image-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠hop](https://github.com/Arjun-Ingole/hop) - Dual-Booting Tool",
-          "source": "linux-macos",
-          "type": "new"
-        },
-        {
-          "link": "* [Tracee](https://aquasecurity.github.io/tracee/latest) - Runtime Security and Forensics / [GitHub](https://github.com/aquasecurity/tracee)",
-          "source": "linux-macos",
-          "type": "updated",
-          "relatedLink": "* [Tracee](https://aquasecurity.github.io/tracee/latest) - Runtime Security and Forensics"
-        },
-        {
-          "link": "* [Howdy](https://github.com/boltgolt/howdy) or [⁠Gaze](https://gaze.gundulabs.com/) / [GitHub](https://github.com/GunduLabs/gaze) - Linux Facial Authentication",
-          "source": "linux-macos",
-          "type": "updated",
-          "relatedLink": "* [Howdy](https://github.com/boltgolt/howdy) or [⁠Gaze](https://github.com/GunduLabs/gaze) - Linux Facial Authentication"
-        },
-        {
-          "link": "* [⁠Bistro](https://bistro.ar0.eu/) - Turn Spare PC into Home Server",
-          "source": "linux-macos",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Bistro](https://bistro.ar0.eu/) - Turn Raspberry Pi into Home Server",
-          "source": "linux-macos",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**, **[Shizuku](https://shizuku.rikka.app/)** / [GitHub](https://github.com/RikkaApps/Shizuku), [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) or [Dhizuku](https://github.com/iamr0s/Dhizuku) - Let Apps Use System API / [Shizuku Apps](https://github.com/timschneeb/awesome-shizuku)",
-          "source": "mobile",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Shizuku Fork](https://github.com/thedjchi/Shizuku)**, **[Shizuku](https://shizuku.rikka.app/)** / [GitHub](https://github.com/RikkaApps/Shizuku) or [Dhizuku](https://github.com/iamr0s/Dhizuku) - Let Apps Use System API / [Shizuku Apps](https://github.com/timschneeb/awesome-shizuku)"
-        },
-        {
-          "link": "* ⭐ **[PairVPN Hotspot](https://pairvpn.com/hotspot)**, [Tether](https://github.com/viktor-svirsky/tether) or [⁠Ferry](https://github.com/c12n/ferry) - Create Mobile Hotspots",
-          "source": "mobile",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[PairVPN Hotspot](https://pairvpn.com/hotspot)** or [⁠Ferry](https://github.com/c12n/ferry) - Create Mobile Hotspots"
-        },
-        {
-          "link": "* [⁠Husk](https://github.com/Leviidev/Husk) - Run Android Apps on iOS",
-          "source": "mobile",
-          "type": "updated",
-          "relatedLink": "* [⁠Husk](https://github.com/Leviidev/Husk) - Run Android APKs on iOS"
-        },
-        {
-          "link": "* [⁠Andarium](https://andarium.net/) - Run Android & Linux Apps on iOS / [GitHub](https://github.com/imxieyi/Kernarium)",
-          "source": "mobile",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Vyla iGo](https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone), [2](https://vyla.qzz.io) - Movies / TV / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)",
-          "source": "mobile",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠PanDownloader](https://pandownloader.com/) - File Downloader / Baidu Netdisk / Quark Drive / CSDN",
-          "source": "non-english",
-          "type": "new"
-        },
-        {
-          "link": "* [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Movies / TV / Anime",
-          "source": "non-english",
-          "type": "new"
-        },
-        {
-          "link": "* [Miaw Sports](https://miaw.ltd/) - Live TV / Sports",
-          "source": "non-english",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Calciogratis](https://calciogratis.live/) - Live TV / Sports",
-          "source": "non-english",
-          "type": "new"
-        },
-        {
-          "link": "* [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List), [⁠f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers), [⁠Serus](https://www.serus.ai/) or [⁠Data Broker Watch](https://databrokerswatch.org/) - Data Broker Removal & Opt-Out Methods",
-          "source": "privacy",
-          "type": "updated",
-          "relatedLink": "* [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List), [⁠Serus](https://www.serus.ai/) or [⁠Data Broker Watch](https://databrokerswatch.org/) - Data Broker Removal & Opt-Out Methods"
-        },
-        {
-          "link": "* ⭐ **[Brave Search](https://search.brave.com/)** - Independent / Supports DDG Bangs / [No-AI Search](https://noai.search.brave.com/) / [.onion](https://search.brave4u7jddbv7cyviptqjc7jusxh72uik7zt6adtckl5f4nwy2v72qd.onion/)",
-          "source": "privacy",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Brave Search](https://search.brave.com/)** - Independent / Supports DDG Bangs / [.onion](https://search.brave4u7jddbv7cyviptqjc7jusxh72uik7zt6adtckl5f4nwy2v72qd.onion/)"
-        },
-        {
-          "link": "* ⭐ **[⁠Comix](https://comix.li/)**, [2](https://comix.st/), [3](https://comix.ws/) / [Mirrors](https://mycomix.info/) / [Discord](https://discord.com/invite/kZgWWHUj22)",
-          "source": "reading",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[⁠Comix](https://comix.to/)**, [2](https://comix.ws/) / [Discord](https://discord.com/invite/kZgWWHUj22)"
-        },
-        {
-          "link": "* [⁠NeoHtop](https://abdenasser.github.io/neohtop/), [NeoHtop-cli](https://github.com/Abdenasser/neohtop-cli), [Argus](https://argustask.com/en/) / [Telegram](https://t.me/argustask) / [GitHub](https://github.com/Ray-lea/Argus), [Task Manager DeLuxe](https://www.mitec.cz/wp/tmx/), [⁠AppControl](https://www.appcontrol.com/) / [Discord](https://discord.gg/txdQZtW8AV) or [System Informer](https://systeminformer.io/) / [GitHub](https://github.com/winsiderss/systeminformer/) - Task Manager",
-          "source": "system-tools",
-          "type": "updated",
-          "relatedLink": "* [⁠NeoHtop](https://abdenasser.github.io/neohtop/) or [NeoHtop-cli](https://github.com/Abdenasser/neohtop-cli) - Task Manager Alt / Windows, macOS, Linux"
-        },
-        {
-          "link": "* [⁠hop](https://github.com/Arjun-Ingole/hop) - Dual-Booting Tool",
-          "source": "system-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [BTDigg](https://btdig.com/) - DHT-Based",
-          "source": "torrenting",
-          "type": "updated",
-          "relatedLink": "* [BTDigg](https://btdig.com/)"
-        },
-        {
-          "link": "* [Trove Search](https://trovesearch.org/) - DHT-Based",
-          "source": "torrenting",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Full90](https://full90.org/)",
-          "source": "video",
-          "type": "new"
-        }
-      ],
-      "removed": [
-        {
-          "link": "* [Steam Workshop Downloader](https://github.com/shadoxxhd/steamworkshopdownloader)",
-          "source": "gaming-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* [Task Manager DeLuxe](https://www.mitec.cz/wp/tmx/), [⁠AppControl](https://www.appcontrol.com/) / [Discord](https://discord.gg/txdQZtW8AV) or [System Informer](https://systeminformer.io/) / [GitHub](https://github.com/winsiderss/systeminformer/) - Task Manager Alts / Windows",
-          "source": "system-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* [pst.moe](https://pst.moe/) - Multi-Syntax",
-          "source": "text-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* [Live24](https://livelive24.com/), [2](https://livelive24.st/) - TV / Sports",
-          "source": "video",
-          "type": "removed"
-        },
-        {
-          "link": "* [Vadapav](https://rentry.co/FMHYB64#vadapav) - Movies / TV / 4K / HEVC",
-          "source": "video",
-          "type": "removed"
-        }
-      ],
       "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "07b5186742f4766e7d3443c46165e7e1852b716f"
+  "zeroChangeStreakThroughSha": "7df493979db569cf922a648fa391942acc0210a6"
 }
