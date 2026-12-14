@@ -1,8 +1,29 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-13T13:20:13.144323Z",
-  "totalCommits": 49,
+  "generatedAt": "2026-12-14T07:48:31.640912Z",
+  "totalCommits": 50,
   "commits": [
+    {
+      "sha": "a40cd4726620a3d9e5c36fec58e949e6da2c3af9",
+      "date": "2026-12-14T00:13:49Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "e5ce8bd6bcae2009440aa6c438b63edb37c79d7b",
       "date": "2026-12-13T09:09:45Z",

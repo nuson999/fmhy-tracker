@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 13:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:48:29 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/a40cd4726620a3d9e5c36fec58e949e6da2c3af9</guid>
+      <link>https://github.com/fmhy/edit/commit/a40cd4726620a3d9e5c36fec58e949e6da2c3af9</link>
+      <pubDate>Mon, 14 Dec 2026 00:13:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/a40cd4726620a3d9e5c36fec58e949e6da2c3af9">a40cd472</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://popcornmovies.st/"><strong>PopcornMovies</strong></a> or <a href="https://bingebox.st/">BingeBox</a> - 4K / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="https://popcornmovies.st/"><strong>PopcornMovies</strong></a> or <a href="https://bingebox.st/">BingeBox</a> - 4K / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="https://popcornmovies.st/"><strong>PopcornMovies</strong></a> or <a href="https://bingebox.st/">BingeBox</a> - 4K / External Subs / Ad-Toggle</li>
+<li>[video] ⭐ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks"><strong>P-Stream Forks</strong></a> - 4K / Dual Audio / External Subs<br/><strong>Before:</strong> ⭐ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks"><strong>P-Stream Forks</strong></a> - 4K / Dual Audio / External Subs<br/><strong>After:</strong> ⭐ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks"><strong>P-Stream Forks</strong></a> - 4K / Dual Audio / External Subs</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>2 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/e5ce8bd6bcae2009440aa6c438b63edb37c79d7b</guid>
@@ -94,30 +107,6 @@
 <ul>
 <li>[video] 🌟 <a href="https://catflix.mov/"><strong>Catflix</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/mSKTq4FnC">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://catflix.mov/"><strong>Catflix</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/mSKTq4FnC">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://catflix.mov/"><strong>Catflix</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/mSKTq4FnC">Discord</a></li>
 <li>[video] ⭐ <a href="https://www.rivestream.app/"><strong>Rive</strong></a>, <a href="https://rivestream.st/">2</a>, <a href="https://rivestream.pro/">3</a>, <a href="https://rivestream.cz/">4</a> or <a href="https://watch.corsflix.net">CorsFlix</a>, <a href="https://watch.corsflix.dpdns.org">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/rivestream">Status</a><br/><strong>Before:</strong> ⭐ <a href="https://www.rivestream.app/"><strong>Rive</strong></a>, <a href="https://rivestream.st/">2</a>, <a href="https://rivestream.pro/">3</a>, <a href="https://rivestream.cz/">4</a> or <a href="https://watch.corsflix.net">CorsFlix</a>, <a href="https://watch.corsflix.dpdns.org">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/rivestream">Status</a><br/><strong>After:</strong> ⭐ <a href="https://www.rivestream.app/"><strong>Rive</strong></a>, <a href="https://rivestream.st/">2</a>, <a href="https://rivestream.pro/">3</a>, <a href="https://rivestream.cz/">4</a> or <a href="https://watch.corsflix.net">CorsFlix</a>, <a href="https://watch.corsflix.dpdns.org">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/rivestream">Status</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>8 updated, 2 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831</guid>
-      <link>https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831</link>
-      <pubDate>Sat, 12 Dec 2026 08:33:33 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 5 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831">9e3df527</a></p>
-<h3>Updated Links (8)</h3>
-<ul>
-<li>[linux-macos] <a href="https://opendisplay.app/">OpenDisplay</a> / <a href="https://github.com/peetzweg/opendisplay">GitHub</a> or <a href="https://bettercast.online/">⁠BetterCast</a> - Use iOS Device as Secondary macOS Monitor<br/><strong>Before:</strong> <a href="https://opendisplay.app/">OpenDisplay</a> - Use iOS Device as Secondary macOS Monitor / <a href="https://github.com/peetzweg/opendisplay">GitHub</a><br/><strong>After:</strong> <a href="https://opendisplay.app/">OpenDisplay</a> / <a href="https://github.com/peetzweg/opendisplay">GitHub</a> or <a href="https://bettercast.online/">⁠BetterCast</a> - Use iOS Device as Secondary macOS Monitor</li>
-<li>[privacy] ⭐ <a href="https://www.virustotal.com/"><strong>VirusTotal</strong></a> - Online File Scanner / <a href="https://clarasguide.valeena.workers.dev/Guides/vtguide/">Scan Results Guide</a> / <a href="https://github.com/VirusTotal/vt-cli">CLI</a> / <a href="https://github.com/SamuelTulach/VirusTotalUploader">Uploader</a><br/><strong>Before:</strong> ⭐ <a href="https://www.virustotal.com/"><strong>VirusTotal</strong></a> - Online File Scanner / <a href="https://clarasguide.valeena.workers.dev/Guides/vtguide/">Scan Results Guide</a> / <a href="https://github.com/VirusTotal/vt-cli">CLI</a> / <a href="https://github.com/SamuelTulach/VirusTotalUploader">Uploader</a> / <a href="https://www.virustotal.com/old-browsers/">Lite Version</a><br/><strong>After:</strong> ⭐ <a href="https://www.virustotal.com/"><strong>VirusTotal</strong></a> - Online File Scanner / <a href="https://clarasguide.valeena.workers.dev/Guides/vtguide/">Scan Results Guide</a> / <a href="https://github.com/VirusTotal/vt-cli">CLI</a> / <a href="https://github.com/SamuelTulach/VirusTotalUploader">Uploader</a></li>
-<li>[privacy] <a href="https://support.mozilla.org/en-US/kb/built-in-vpn">Firefox VPN</a> - Free / 50GB Monthly / <a href="https://github.com/Vauth/FoxyVPN">Android</a><br/><strong>Before:</strong> <a href="https://support.mozilla.org/en-US/kb/built-in-vpn">Firefox VPN</a> - Free / 50GB Monthly<br/><strong>After:</strong> <a href="https://support.mozilla.org/en-US/kb/built-in-vpn">Firefox VPN</a> - Free / 50GB Monthly / <a href="https://github.com/Vauth/FoxyVPN">Android</a></li>
-<li>[reading] ⭐ <a href="https://wuxia.click/"><strong>WuxiaClick</strong></a> - Online Reading / <a href="https://discord.gg/GjQjZvpTNF">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://wuxia.click/"><strong>WuxiaClick</strong></a> - Online Reading<br/><strong>After:</strong> ⭐ <a href="https://wuxia.click/"><strong>WuxiaClick</strong></a> - Online Reading / <a href="https://discord.gg/GjQjZvpTNF">Discord</a></li>
-<li>[reading] <a href="https://cyrisia.com/">⁠Cyrisia</a> - Online Reading / <a href="https://discord.gg/D658v592RV">Discord</a><br/><strong>Before:</strong> <a href="https://cyrisia.com/">⁠Cyrisia</a> - Online Reading<br/><strong>After:</strong> <a href="https://cyrisia.com/">⁠Cyrisia</a> - Online Reading / <a href="https://discord.gg/D658v592RV">Discord</a></li>
-<li>[reading] <a href="https://wuxiaworld.site/">Wuxia World</a> - Online Reading / <a href="https://discord.gg/kAg83YMJYN">Discord</a><br/><strong>Before:</strong> <a href="https://wuxiaworld.site/">Wuxia World</a> - Online Reading<br/><strong>After:</strong> <a href="https://wuxiaworld.site/">Wuxia World</a> - Online Reading / <a href="https://discord.gg/kAg83YMJYN">Discord</a></li>
-<li>[reading] <a href="https://www.wuxiaworld.com/">WuxiaWorld.com</a> - Online Reading / <a href="https://discord.gg/wuxiaworld">Discord</a><br/><strong>Before:</strong> <a href="https://www.wuxiaworld.com/">WuxiaWorld.com</a> - Online Reading<br/><strong>After:</strong> <a href="https://www.wuxiaworld.com/">WuxiaWorld.com</a> - Online Reading / <a href="https://discord.gg/wuxiaworld">Discord</a></li>
-<li>[reading] <a href="https://mapple.fun/audiobooks">Mapple</a> / <a href="https://t.me/mapple_tv">Telegram</a><br/><strong>Before:</strong> <a href="https://mapple.fun/audiobooks">Mapple</a><br/><strong>After:</strong> <a href="https://mapple.fun/audiobooks">Mapple</a> / <a href="https://t.me/mapple_tv">Telegram</a></li>
-</ul>
-<h3>Removed Links (2)</h3>
-<ul>
-<li>[mobile] <a href="https://leeapk.com/">⁠LeeAPK</a></li>
-<li>[social-media-tools] <a href="https://facebookwithoutaccount.com/">⁠Facebook Without Account</a> - Facebook Viewer</li>
 </ul>]]></description>
     </item>
   </channel>
