@@ -1,11 +1,225 @@
 {
-  "lastUpdated": "2026-12-18T05:13:19.993463Z",
-  "totalAdded": 2,
-  "totalRemoved": 0,
-  "totalNew": 0,
-  "totalUpdated": 2,
+  "lastUpdated": "2026-12-18T12:36:39.380914Z",
+  "totalAdded": 28,
+  "totalRemoved": 8,
+  "totalNew": 4,
+  "totalUpdated": 24,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "1562f5ef617bbdeaa5566e6826dbc1cef1181472",
+      "date": "2026-12-18T06:59:55Z",
+      "message": "updated 14 pages",
+      "added": [
+        {
+          "link": "* [⁠Lumo](https://lumo.proton.me/) - GLM 5.3 Flash (20 Daily) / Apertus 1.5 70B / Sign-Up / [Reasoning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/better-reasoning.md)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [⁠Lumo](https://lumo.proton.me/) - GLM 5.3 (Max, 20 Daily) / Qwen3.5 122B A10B (Lite, 100 Daily) / Sign-Up / [Reasoning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/better-reasoning.md)"
+        },
+        {
+          "link": "* ⭐ **[⁠cyan-dl](https://cyan-dl.pages.dev/)** - Amazon Music / FLAC / Atmos / 360RA / OPUS",
+          "source": "audio",
+          "type": "updated",
+          "relatedLink": "* [⁠cyan-dl](https://cyan-dl.pages.dev/) - Amazon Music / FLAC / Atmos / 360RA / OPUS"
+        },
+        {
+          "link": "* ⭐ **[New-Team](https://new-team.org/)** - MP3 / FLAC / Requires Sign-Up",
+          "source": "audio",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[New-Team](https://new-team.org/)** - MP3 / FLAC"
+        },
+        {
+          "link": "* [BlackTorrent](https://blacktorrent.ru/) or [iPlayMetal](https://metal.iplay.ro/) - Metal / MP3 / FLAC / Requires Sign-Up",
+          "source": "audio",
+          "type": "updated",
+          "relatedLink": "* [BlackTorrent](https://blacktorrent.ru/) or [iPlayMetal](https://metal.iplay.ro/) - Metal / MP3 / FLAC"
+        },
+        {
+          "link": "* [Eternal Terminal](https://eternalterminal.dev/), [⁠ZeeTerm](https://zeeterm.app/) or [Termius](https://termius.com/) - SSH Clients / Servers",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* [Eternal Terminal](https://eternalterminal.dev/) or [Termius](https://termius.com/) - SSH Clients / Servers"
+        },
+        {
+          "link": "* ⭐ **[OpenCode](https://opencode.ai/)** - Coding AI / V4.1 Flash 1214 Free / GLM-5.3-Flash / MiMo-V2.6-Flash / [Config Manager](https://opencode-studio.micr.dev/) / [Discord](https://discord.com/invite/opencode) / [GitHub](https://github.com/anomalyco/opencode)",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[OpenCode](https://opencode.ai/)** - Coding AI / DeepSeek V4.1 Flash / GLM-5.3-Flash / MiMo-V2.6-Flash / [Config Manager](https://opencode-studio.micr.dev/) / [Discord](https://discord.com/invite/opencode) / [GitHub](https://github.com/anomalyco/opencode)"
+        },
+        {
+          "link": "* [⁠Kryoto Desktop](https://kryo.to/desktop) - Game Launcher / Downloader / Achievements / Windows, Linux / [Fluxer](https://fluxer.gg/vTuvmq9o) / [Subreddit](https://www.reddit.com/r/kryoto/) / [GitHub](https://github.com/kyrotooooo/kryoto-desktop)",
+          "source": "gaming-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠Kryoto Desktop](https://kryo.to/desktop) - Game Launcher / Downloader / Achievements / Windows, Linux / [Subreddit](https://www.reddit.com/r/kryoto/) / [Discord](https://discord.com/invite/Q2S8hRzrep) / [GitHub](https://github.com/kyrotooooo/kryoto-desktop)"
+        },
+        {
+          "link": "* ⭐ **[⁠Kryoto](https://kryo.to/)** - Download / Pre-Installed / [Launcher](https://kryo.to/desktop) / [Fluxer](https://fluxer.gg/vTuvmq9o) / [Subreddit](https://www.reddit.com/r/kryoto/)",
+          "source": "gaming",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[⁠Kryoto](https://kryo.to/)** - Download / Pre-Installed / [Launcher](https://kryo.to/desktop) / [Subreddit](https://www.reddit.com/r/kryoto/) / [Discord](https://discord.com/invite/Q2S8hRzrep)"
+        },
+        {
+          "link": "* [Three.js Examples](https://threejs.cc/en/) - Three.js Game Library",
+          "source": "gaming",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠LocalSR](https://localsr.com/) - Image Upscaling / All Platforms / [GitHub](https://github.com/HerRei/local-upscale)",
+          "source": "image-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [PhotoPrism](https://www.photoprism.app/) / Docker / [GitHub](https://github.com/photoprism/photoprism)",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* [PhotoPrism](https://github.com/photoprism/photoprism) / Docker"
+        },
+        {
+          "link": "* [Read Aloud](https://readaloud.app/) - Text to Speech / [Discord](https://readaloudai.com/discord) / [GitHub](https://github.com/Read-Aloud/read-aloud)",
+          "source": "internet-tools",
+          "type": "updated",
+          "relatedLink": "* [Read Aloud](https://readaloud.app/) - Text to Speech / [Discord](https://readaloudai.com/discord) / [GitHub](https://github.com/ken107/read-aloud)"
+        },
+        {
+          "link": "* ↪️ **[Linux Audio Editors](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_audio_editors_.2F_daws)**",
+          "source": "linux-macos",
+          "type": "updated",
+          "relatedLink": "* ↪️ **[Linux Audio Editors](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_audio_editors)**"
+        },
+        {
+          "link": "* [Akregator](https://apps.kde.org/akregator/), [NewsBoat](https://newsboat.org/) / [GitHub](https://github.com/newsboat/newsboat), [NewsFlash](https://gitlab.com/news-flash/news_flash_gtk), [Photon](https://git.sr.ht/~ghost08/photon) or [gorss](https://github.com/Lallassu/gorss) - RSS Readers",
+          "source": "linux-macos",
+          "type": "updated",
+          "relatedLink": "* [Akregator](https://apps.kde.org/akregator/), [NewsBoat](https://newsboat.org/), [NewsFlash](https://gitlab.com/news-flash/news_flash_gtk), [Photon](https://git.sr.ht/~ghost08/photon) or [gorss](https://github.com/Lallassu/gorss) - RSS Readers"
+        },
+        {
+          "link": "* [KGet](https://apps.kde.org/kget/), [⁠Surge](https://surgedm.github.io/) / [GitHub](https://github.com/SurgeDM/Surge) or [GabutDM](https://github.com/gabutakut/gabutdm) - Download Managers",
+          "source": "linux-macos",
+          "type": "updated",
+          "relatedLink": "* [KGet](https://apps.kde.org/kget/), [⁠Surge](https://github.com/SurgeDM/Surge) or [GabutDM](https://github.com/gabutakut/gabutdm) - Download Managers"
+        },
+        {
+          "link": "* [browsh](https://www.brow.sh/) - Text-Based Browser / [GitHub](https://github.com/browsh-org/browsh)",
+          "source": "linux-macos",
+          "type": "updated",
+          "relatedLink": "* [browsh](https://www.brow.sh/) - Text-Based Browser"
+        },
+        {
+          "link": "* [mx moment](https://mx-moment.xyz/) - Encrypted Chat Client / [GitLab](https://gitlab.com/mx-moment/moment)",
+          "source": "linux-macos",
+          "type": "updated",
+          "relatedLink": "* [mx moment](https://mx-moment.xyz/) - Encrypted Chat Client"
+        },
+        {
+          "link": "* ↪️ **[Mac Audio Editors](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_audio_editors_.2F_daws)**",
+          "source": "linux-macos",
+          "type": "updated",
+          "relatedLink": "* ↪️ **[Mac Audio Editors](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_audio_editors)**"
+        },
+        {
+          "link": "* [ReadWise](https://play.google.com/store/apps/details?id=com.bookwise)- Ebook Reader",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[⁠Vyla Go](https://vyla.cc/products/go)**, [2](https://vyla.qzz.io) - Movies / TV / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* [⁠Vyla Go](https://vyla.cc/products/go), [2](https://vyla.qzz.io) - Movies / TV / Anime / [Subreddit](https://www.reddit.com/r/Vyla/) / [Discord](http://discord.gg/5eqRhKeywG) / [GitLab](https://gitlab.com/vyla-entertainment/home)"
+        },
+        {
+          "link": "* [⁠NexSideloading](https://sideloading.net/guides/nexstore-free-cert/) - iOS Sideloading Tools / [Web + Free Cert](https://sideloading.net/guides/web-free-cert/)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* [⁠NexSideloading](https://sideloading.net/) - iOS Sideloading Tools"
+        },
+        {
+          "link": "* [NovelRaven](https://novelraven.com/) - Online Reading",
+          "source": "reading",
+          "type": "new"
+        },
+        {
+          "link": "* [Dialect](https://github.com/dialect-app/dialect) - Translator / Linux",
+          "source": "text-tools",
+          "type": "updated",
+          "relatedLink": "* [Dialect](https://github.com/dialect-app/dialect) - Translator"
+        },
+        {
+          "link": "* ⭐ **[Spacedom](https://spacedom.live/)**, [2](https//grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Spacedom](https://spacedom.live/)** - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+        },
+        {
+          "link": "* ⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 1080p / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* [Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/29H2dUCS8)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/29H2dUCS8)"
+        },
+        {
+          "link": "* [frameXTV](https://framextv.fun/), [2](https://framextv.xyz/) [3](https://framextv.tech/) [4](https://framextv.cc/) - 4K / External Subs / [Discord](https://discord.gg/vPCHZ6PgRX)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [frameXTV](https://framextv.fun/) - 4K / External Subs / [Discord](https://discord.gg/vPCHZ6PgRX)"
+        },
+        {
+          "link": "* ⭐ **[TungTube](https://media.tung.download/)** or [Kinora](https://kinora.lol/)- 4K / Dual Audio / Pop up + Redirect Free",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[TungTube](https://media.tung.download/)** - 4K / Dual Audio / Pop up + Redirect Free"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [GPT4All](https://www.nomic.ai/gpt4all) - Self-Hosted / [Discord](https://discord.com/invite/myY5YDR8z8) / [GitHub](https://github.com/nomic-ai/gpt4all)",
+          "source": "ai",
+          "type": "removed"
+        },
+        {
+          "link": "* [Arena](https://arena.ai/video) - 2 Daily / Sign-Up / Random Models / End-Watermark / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)",
+          "source": "ai",
+          "type": "removed"
+        },
+        {
+          "link": "* [openlua.cloud](https://openlua.cloud/) - Steam Multi-Tool",
+          "source": "gaming-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [openlua.cloud](https://openlua.cloud/) - Steam Game Unlocker w/ Multitool + DLC Unlocker",
+          "source": "gaming-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[HDFull](https://dominioshdfull.com/)** - Movies / TV / Anime / 1080p / Signup Required / Castilian / Latino",
+          "source": "non-english",
+          "type": "removed"
+        },
+        {
+          "link": "* [animeonline](https://ww3.animeonline.ninja/) - Anime / Sub",
+          "source": "non-english",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[AdGuard Extra](https://github.com/AdguardTeam/AdGuardExtra)** - Twitch Adblocker / Userscript Works Best",
+          "source": "social-media-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Markdown Monster](https://markdownmonster.west-wind.com/) / [GitHub](https://github.com/RickStrahl/MarkdownMonster)",
+          "source": "text-tools",
+          "type": "removed"
+        }
+      ],
+      "isHistorical": false
+    },
     {
       "sha": "7f62e71b4286286462f3cdb7953442ad4e3638eb",
       "date": "2026-12-18T00:10:19Z",
@@ -25,7 +239,7 @@
         }
       ],
       "removed": [],
-      "isHistorical": false
+      "isHistorical": true
     },
     {
       "sha": "db6a556ef9c82955b051e1fe7706325310b9b521",
@@ -330,16 +544,8 @@
       "added": [],
       "removed": [],
       "isHistorical": true
-    },
-    {
-      "sha": "ff2ff980e690468ca4ef90a35b08a42edc094d58",
-      "date": "2026-12-17T02:26:52Z",
-      "message": "fix: repair broken links in the contribution guide (#7910)",
-      "added": [],
-      "removed": [],
-      "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "7f62e71b4286286462f3cdb7953442ad4e3638eb"
+  "zeroChangeStreakThroughSha": "1562f5ef617bbdeaa5566e6826dbc1cef1181472"
 }
