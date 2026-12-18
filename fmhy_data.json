@@ -1,11 +1,32 @@
 {
-  "lastUpdated": "2026-12-17T22:00:07.664697Z",
-  "totalAdded": 0,
+  "lastUpdated": "2026-12-18T05:13:19.993463Z",
+  "totalAdded": 2,
   "totalRemoved": 0,
   "totalNew": 0,
-  "totalUpdated": 0,
+  "totalUpdated": 2,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "7f62e71b4286286462f3cdb7953442ad4e3638eb",
+      "date": "2026-12-18T00:10:19Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
+        },
+        {
+          "link": "* ⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)"
+        }
+      ],
+      "removed": [],
+      "isHistorical": false
+    },
     {
       "sha": "db6a556ef9c82955b051e1fe7706325310b9b521",
       "date": "2026-12-17T05:30:47Z",
@@ -317,29 +338,8 @@
       "added": [],
       "removed": [],
       "isHistorical": true
-    },
-    {
-      "sha": "c914b20b4d175e80b7af57d8a29373a0c0930721",
-      "date": "2026-12-17T00:09:32Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[SweetFox](https://sweetfox.st/)**, [2](http://sweetfox.app/) or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[SweetFox](https://sweetfox.st/)**, [2](http://sweetfox.app/) or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-        },
-        {
-          "link": "* ⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.su), [3](https://flixer.cx) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.su), [3](https://flixer.cx) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
-        }
-      ],
-      "removed": [],
-      "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "db6a556ef9c82955b051e1fe7706325310b9b521"
+  "zeroChangeStreakThroughSha": "7f62e71b4286286462f3cdb7953442ad4e3638eb"
 }

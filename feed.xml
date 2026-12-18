@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 22:00:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:13:19 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/7f62e71b4286286462f3cdb7953442ad4e3638eb</guid>
+      <link>https://github.com/fmhy/edit/commit/7f62e71b4286286462f3cdb7953442ad4e3638eb</link>
+      <pubDate>Fri, 18 Dec 2026 00:10:19 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/7f62e71b4286286462f3cdb7953442ad4e3638eb">7f62e71b</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://flystream.net/"><strong>FlyStream</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://www.reddit.com/r/FlyStream/">Subreddit</a> / <a href="https://discord.gg/flystream">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://flystream.net/"><strong>FlyStream</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://www.reddit.com/r/FlyStream/">Subreddit</a> / <a href="https://discord.gg/flystream">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://flystream.net/"><strong>FlyStream</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://www.reddit.com/r/FlyStream/">Subreddit</a> / <a href="https://discord.gg/flystream">Discord</a></li>
+<li>[video] ⭐ <a href="https://nexa.mov/"><strong>Nexa</strong></a> - 4K / Popup + Redirect Free / <a href="https://discord.com/invite/Yb6vu9xxUR">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://nexa.mov/"><strong>Nexa</strong></a> - 4K / Popup + Redirect Free / <a href="https://discord.com/invite/Yb6vu9xxUR">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://nexa.mov/"><strong>Nexa</strong></a> - 4K / Popup + Redirect Free / <a href="https://discord.com/invite/Yb6vu9xxUR">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>9 added, 33 updated, 7 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</guid>
@@ -110,19 +123,6 @@
       <description><![CDATA[<p><strong>Commit:</strong> fix: repair broken links in the contribution guide (#7910)</p>
 <p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ff2ff980e690468ca4ef90a35b08a42edc094d58">ff2ff980</a></p>
 <p>No link changes in this commit.</p>]]></description>
-    </item>
-    <item>
-      <title>2 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/c914b20b4d175e80b7af57d8a29373a0c0930721</guid>
-      <link>https://github.com/fmhy/edit/commit/c914b20b4d175e80b7af57d8a29373a0c0930721</link>
-      <pubDate>Thu, 17 Dec 2026 00:09:32 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/c914b20b4d175e80b7af57d8a29373a0c0930721">c914b20b</a></p>
-<h3>Updated Links (2)</h3>
-<ul>
-<li>[video] 🌟 <a href="https://sweetfox.st/"><strong>SweetFox</strong></a>, <a href="http://sweetfox.app/">2</a> or <a href="https://111flix.net/">111flix</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="https://sweetfox.st/"><strong>SweetFox</strong></a>, <a href="http://sweetfox.app/">2</a> or <a href="https://111flix.net/">111flix</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="https://sweetfox.st/"><strong>SweetFox</strong></a>, <a href="http://sweetfox.app/">2</a> or <a href="https://111flix.net/">111flix</a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
-<li>[video] ⭐ <a href="https://flixer.gd"><strong>Flixer</strong></a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 1080p / Ad-Toggle<br/><strong>Before:</strong> ⭐ <a href="https://flixer.gd"><strong>Flixer</strong></a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 1080p / Ad-Toggle<br/><strong>After:</strong> ⭐ <a href="https://flixer.gd"><strong>Flixer</strong></a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 1080p / Ad-Toggle</li>
-</ul>]]></description>
     </item>
   </channel>
 </rss>
