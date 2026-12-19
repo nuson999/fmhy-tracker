@@ -1,8 +1,61 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-19T16:58:44.901714Z",
-  "totalCommits": 71,
+  "generatedAt": "2026-12-19T21:13:20.286885Z",
+  "totalCommits": 72,
   "commits": [
+    {
+      "sha": "42436f5c4213ea171486ad2b327b7185f113b8e1",
+      "date": "2026-12-19T19:57:13Z",
+      "message": "updated 7 pages",
+      "added": [
+        {
+          "link": "* ⭐ **[Muspy](https://muspy.com/)**, [MusicButler](https://www.musicbutler.io/) or [Brew.fm](https://www.brew.fm/) - Get Album Release Updates",
+          "source": "audio",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Muspy](https://muspy.com/)**, [⁠Midloop](https://midloop.net/) / [Discord](https://discord.gg/AvUxR59Yv5), [MusicButler](https://www.musicbutler.io/) or [Brew.fm](https://www.brew.fm/) - Get Album Release Updates"
+        },
+        {
+          "link": "* [Incendar](https://incendar.com/) or [gamereleases.gg](https://gamereleases.gg/) - Upcoming Game Releases / Release Calendars",
+          "source": "gaming-tools",
+          "type": "updated",
+          "relatedLink": "* [Incendar](https://incendar.com/), [gamereleases.gg](https://gamereleases.gg/) or [Midloop](https://midloop.net/) - Upcoming Game Releases / Release Calendars / [Midloop Discord](https://discord.gg/AvUxR59Yv5)"
+        },
+        {
+          "link": "* [Redomi](https://github.com/acszo/Redomi/) - Cross-Platform Link Converter",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* [Redomi](https://github.com/acszo/Redomi/) - Multi-Platform Streaming"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [Command Not Found](https://command-not-found.com/) - Install Missing Commands",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [The Interactive Way To Go](https://playgo.to/en) - Interactive Beginner Tutorial",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Bluebooky](https://bluebooky.org/) - SAT Practice Exams / Questions / Signup Required",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [MacroRecorder](https://www.macrorecorder.com/) / Windows, macOS",
+          "source": "system-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Midloop](https://midloop.net/) - Streaming Service Release Calendar / [Discord](https://discord.gg/AvUxR59Yv5)",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "4a6920dc8a0f6b33af074c20872d1ea71d932d59",
       "date": "2026-12-19T15:57:46Z",
