@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 21:55:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:03:00 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/563c0ab55a6f5d6b3a21f15513c23e4d0c0a749d</guid>
+      <link>https://github.com/fmhy/edit/commit/563c0ab55a6f5d6b3a21f15513c23e4d0c0a749d</link>
+      <pubDate>Sat, 19 Dec 2026 00:09:34 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/563c0ab55a6f5d6b3a21f15513c23e4d0c0a749d">563c0ab5</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://cinelite.st/"><strong>CineLite</strong></a> - 4K / Dual Audio / Ad-Toggle / <a href="https://rentry.co/cinelite">Status</a> / <a href="https://discord.gg/x8EZ4mpdCA">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://cinelite.st/"><strong>CineLite</strong></a> - 4K / Dual Audio / Ad-Toggle / <a href="https://rentry.co/cinelite">Status</a> / <a href="https://discord.gg/x8EZ4mpdCA">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://cinelite.st/"><strong>CineLite</strong></a> - 4K / Dual Audio / Ad-Toggle / <a href="https://rentry.co/cinelite">Status</a> / <a href="https://discord.gg/x8EZ4mpdCA">Discord</a></li>
+<li>[video] ⭐ <a href="https://ghostflix.st/"><strong>Ghostflix</strong></a>, <a href="https://redflix.ac/">2</a> or <a href="https://wolftv.st/">wolftv</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://ghostflix.top/">Status</a>, <a href="https://redflix.fans/">2</a><br/><strong>Before:</strong> ⭐ <a href="https://ghostflix.st/"><strong>Ghostflix</strong></a>, <a href="https://redflix.ac/">2</a> or <a href="https://wolftv.st/">wolftv</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://ghostflix.top/">Status</a>, <a href="https://redflix.fans/">2</a><br/><strong>After:</strong> ⭐ <a href="https://ghostflix.st/"><strong>Ghostflix</strong></a>, <a href="https://redflix.ac/">2</a> or <a href="https://wolftv.st/">wolftv</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://ghostflix.top/">Status</a>, <a href="https://redflix.fans/">2</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>4 added, 24 updated, 8 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</guid>
@@ -157,15 +170,6 @@
 
 * fix: keep filter memory across layout remounts</p>
 <p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/2ef0ee232eab976b97f4cce14fa6a2cc64a8d1a5">2ef0ee23</a></p>
-<p>No link changes in this commit.</p>]]></description>
-    </item>
-    <item>
-      <title>No changes</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cd07e05e6baf8c2cc619f27e95c1165860bc28be</guid>
-      <link>https://github.com/fmhy/edit/commit/cd07e05e6baf8c2cc619f27e95c1165860bc28be</link>
-      <pubDate>Thu, 17 Dec 2026 02:42:10 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> add fluxer link icon using simple-icons (#7841)</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cd07e05e6baf8c2cc619f27e95c1165860bc28be">cd07e05e</a></p>
 <p>No link changes in this commit.</p>]]></description>
     </item>
   </channel>

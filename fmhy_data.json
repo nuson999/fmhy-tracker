@@ -1,11 +1,32 @@
 {
-  "lastUpdated": "2026-12-18T21:55:02.552216Z",
-  "totalAdded": 0,
+  "lastUpdated": "2026-12-19T05:03:00.546226Z",
+  "totalAdded": 2,
   "totalRemoved": 0,
   "totalNew": 0,
-  "totalUpdated": 0,
+  "totalUpdated": 2,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "563c0ab55a6f5d6b3a21f15513c23e4d0c0a749d",
+      "date": "2026-12-19T00:09:34Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)"
+        },
+        {
+          "link": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/)"
+        }
+      ],
+      "removed": [],
+      "isHistorical": false
+    },
     {
       "sha": "1562f5ef617bbdeaa5566e6826dbc1cef1181472",
       "date": "2026-12-18T06:59:55Z",
@@ -536,16 +557,8 @@
       "added": [],
       "removed": [],
       "isHistorical": true
-    },
-    {
-      "sha": "cd07e05e6baf8c2cc619f27e95c1165860bc28be",
-      "date": "2026-12-17T02:42:10Z",
-      "message": "add fluxer link icon using simple-icons (#7841)",
-      "added": [],
-      "removed": [],
-      "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "1562f5ef617bbdeaa5566e6826dbc1cef1181472"
+  "zeroChangeStreakThroughSha": "563c0ab55a6f5d6b3a21f15513c23e4d0c0a749d"
 }
