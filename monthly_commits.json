@@ -1,8 +1,29 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-19T21:13:20.286885Z",
-  "totalCommits": 72,
+  "generatedAt": "2026-12-20T04:53:35.709068Z",
+  "totalCommits": 73,
   "commits": [
+    {
+      "sha": "e9f7f5b197622e15fffdc4442cd78bee80ccc5fa",
+      "date": "2026-12-20T00:09:39Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
+        },
+        {
+          "link": "* ⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "42436f5c4213ea171486ad2b327b7185f113b8e1",
       "date": "2026-12-19T19:57:13Z",
