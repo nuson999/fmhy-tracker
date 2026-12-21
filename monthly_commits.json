@@ -1,8 +1,29 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-20T21:31:30.343328Z",
-  "totalCommits": 73,
+  "generatedAt": "2026-12-21T05:28:49.854191Z",
+  "totalCommits": 74,
   "commits": [
+    {
+      "sha": "53952a8429437fb0bfc42e8cec78783987d42b8b",
+      "date": "2026-12-21T00:10:08Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "e9f7f5b197622e15fffdc4442cd78bee80ccc5fa",
       "date": "2026-12-20T00:09:39Z",

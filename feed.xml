@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 21:31:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:28:46 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/53952a8429437fb0bfc42e8cec78783987d42b8b</guid>
+      <link>https://github.com/fmhy/edit/commit/53952a8429437fb0bfc42e8cec78783987d42b8b</link>
+      <pubDate>Mon, 21 Dec 2026 00:10:08 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/53952a8429437fb0bfc42e8cec78783987d42b8b">53952a84</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://arrowtv.net/"><strong>ArrowTV</strong></a>, <a href="https://arrowtv.st/">2</a> or <a href="https://www.cinezo.st/">Cinezo</a>, <a href="https://www.flikhub.net/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="https://arrowtv.net/"><strong>ArrowTV</strong></a>, <a href="https://arrowtv.st/">2</a> or <a href="https://www.cinezo.st/">Cinezo</a>, <a href="https://www.flikhub.net/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="https://arrowtv.net/"><strong>ArrowTV</strong></a>, <a href="https://arrowtv.st/">2</a> or <a href="https://www.cinezo.st/">Cinezo</a>, <a href="https://www.flikhub.net/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
+<li>[video] ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a>, <a href="https://grand.spacedom.vip/">2</a>, <a href="https://spacedom.vip/">3</a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a>, <a href="https://grand.spacedom.vip/">2</a>, <a href="https://spacedom.vip/">3</a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a>, <a href="https://grand.spacedom.vip/">2</a>, <a href="https://spacedom.vip/">3</a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>2 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/e9f7f5b197622e15fffdc4442cd78bee80ccc5fa</guid>
@@ -68,23 +81,6 @@
 <h3>Added Links (1)</h3>
 <ul>
 <li>[video] ⭐ <a href="https://sleepy.lat/"><strong>Sleepy</strong></a> - 4K / External Subs / Pop up + Redirect Free / <a href="https://discord.gg/uqHZy7NPRt">Discord</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>2 updated, 1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f449c6795dc86c291c2d625fea195397ab493c34</guid>
-      <link>https://github.com/fmhy/edit/commit/f449c6795dc86c291c2d625fea195397ab493c34</link>
-      <pubDate>Sat, 19 Dec 2026 13:51:53 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 3 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f449c6795dc86c291c2d625fea195397ab493c34">f449c679</a></p>
-<h3>Updated Links (2)</h3>
-<ul>
-<li>[misc] ⭐ <a href="https://wealthfolio.app/"><strong>Wealthfolio</strong></a> / <a href="https://x.com/WealthfolioApp">X</a> / <a href="https://discord.gg/WDMCY6aPWK">Discord</a> / <a href="https://github.com/wealthfolio/wealthfolio">GitHub</a>, <a href="https://ghostfol.io/">Ghostfolio</a> / <a href="https://github.com/ghostfolio/ghostfolio">GitHub</a> / <a href="https://github.com/dickwolff/Export-To-Ghostfolio">Export To</a> or <a href="https://www.portfolio-performance.info/en/">Portfolio Performance</a> / <a href="https://github.com/portfolio-performance/portfolio">GitHub</a> - Investment Portfolio Trackers / Management<br/><strong>Before:</strong> <a href="https://wealthfolio.app/">Wealthfolio</a> / <a href="https://x.com/WealthfolioApp">X</a> / <a href="https://discord.gg/WDMCY6aPWK">Discord</a> / <a href="https://github.com/wealthfolio/wealthfolio">GitHub</a>, <a href="https://ghostfol.io/">Ghostfolio</a> / <a href="https://github.com/ghostfolio/ghostfolio">GitHub</a> / <a href="https://github.com/dickwolff/Export-To-Ghostfolio">Export To</a> or <a href="https://www.portfolio-performance.info/en/">Portfolio Performance</a> / <a href="https://github.com/portfolio-performance/portfolio">GitHub</a> - Investment Portfolio Trackers / Management<br/><strong>After:</strong> ⭐ <a href="https://wealthfolio.app/"><strong>Wealthfolio</strong></a> / <a href="https://x.com/WealthfolioApp">X</a> / <a href="https://discord.gg/WDMCY6aPWK">Discord</a> / <a href="https://github.com/wealthfolio/wealthfolio">GitHub</a>, <a href="https://ghostfol.io/">Ghostfolio</a> / <a href="https://github.com/ghostfolio/ghostfolio">GitHub</a> / <a href="https://github.com/dickwolff/Export-To-Ghostfolio">Export To</a> or <a href="https://www.portfolio-performance.info/en/">Portfolio Performance</a> / <a href="https://github.com/portfolio-performance/portfolio">GitHub</a> - Investment Portfolio Trackers / Management</li>
-<li>[mobile] <a href="https://github.com/kolbicz/WQFiles">⁠WQFiles</a> - Data Manager + Cache Cleaner / iOS 15=27<br/><strong>Before:</strong> <a href="https://github.com/kolbicz/WQFiles">⁠WQFiles</a> - Data Manager + Cache Cleaner / iOS 26 &amp; 27<br/><strong>After:</strong> <a href="https://github.com/kolbicz/WQFiles">⁠WQFiles</a> - Data Manager + Cache Cleaner / iOS 15=27</li>
-</ul>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[video] <a href="https://mainportal66.com/">MainPortal66</a></li>
 </ul>]]></description>
     </item>
   </channel>
