@@ -1,8 +1,29 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-21T15:02:02.528581Z",
-  "totalCommits": 75,
+  "generatedAt": "2026-12-22T00:28:55.702485Z",
+  "totalCommits": 76,
   "commits": [
+    {
+      "sha": "64bbfc642bb0d569a11f5a7faf636486b44cfa85",
+      "date": "2026-12-22T00:10:14Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "8eb852ad307bdfe584ac4ce72420f76ebc6680a2",
       "date": "2026-12-21T06:47:23Z",

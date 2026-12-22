@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 15:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:28:54 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/64bbfc642bb0d569a11f5a7faf636486b44cfa85</guid>
+      <link>https://github.com/fmhy/edit/commit/64bbfc642bb0d569a11f5a7faf636486b44cfa85</link>
+      <pubDate>Tue, 22 Dec 2026 00:10:14 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/64bbfc642bb0d569a11f5a7faf636486b44cfa85">64bbfc64</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://cinejoy.pk/"><strong>Cinejoy</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="https://cinejoy.pk/"><strong>Cinejoy</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="https://cinejoy.pk/"><strong>Cinejoy</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
+<li>[video] ⭐ <a href="https://bingebang.sx/"><strong>BingeBang</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://bingebang.club/">Status</a> / <a href="https://discord.com/invite/v3EmsANYNM">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://bingebang.sx/"><strong>BingeBang</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://bingebang.club/">Status</a> / <a href="https://discord.com/invite/v3EmsANYNM">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://bingebang.sx/"><strong>BingeBang</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://bingebang.club/">Status</a> / <a href="https://discord.com/invite/v3EmsANYNM">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>12 added, 34 updated, 28 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</guid>
@@ -145,21 +158,6 @@
 <li>[educational] <a href="https://bluebooky.org/">⁠Bluebooky</a> - SAT Practice Exams / Questions / Signup Required</li>
 <li>[system-tools] <a href="https://www.macrorecorder.com/">MacroRecorder</a> / Windows, macOS</li>
 <li>[video] <a href="https://midloop.net/">⁠Midloop</a> - Streaming Service Release Calendar / <a href="https://discord.gg/AvUxR59Yv5">Discord</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>4 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/4a6920dc8a0f6b33af074c20872d1ea71d932d59</guid>
-      <link>https://github.com/fmhy/edit/commit/4a6920dc8a0f6b33af074c20872d1ea71d932d59</link>
-      <pubDate>Sat, 19 Dec 2026 15:57:46 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 2 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/4a6920dc8a0f6b33af074c20872d1ea71d932d59">4a6920dc</a></p>
-<h3>Updated Links (4)</h3>
-<ul>
-<li>[other/backups] <a href="https://fmhy.artistgrid.cx/">fmhy.artistgrid.cx</a> (Mirrors: <a href="https://fmhy.flax.rip/">2</a>/<a href="https://fmhy.prigoana.com/">3</a>/<a href="https://fmhy.axinstagram.com/">4</a>/<a href="https://fmhy.axintsagram.com/">5</a>/<a href="https://fmhy.axinstagram.world/">6</a>)<br/><strong>Before:</strong> <a href="https://fmhy.artistgrid.cx/">fmhy.artistgrid.cx</a> (Mirrors: <a href="https://fmhy.artistgrid.pp.ua/">2</a>/<a href="https://fmhy.flax.rip/">4</a>/<a href="https://fmhy.monochrome.tf/">5</a>/<a href="https://fmhy.pp.ua/">6</a>/<a href="https://fmhy.prigoana.com/">7</a>/<a href="https://fmhy.prigoana.pp.ua/">8</a>/<a href="https://fmhy.axinstagram.com/">9</a>/<a href="https://fmhy.axintsagram.com/">10</a>/<a href="https://fmhy.axinstagram.world/">11</a>)<br/><strong>After:</strong> <a href="https://fmhy.artistgrid.cx/">fmhy.artistgrid.cx</a> (Mirrors: <a href="https://fmhy.flax.rip/">2</a>/<a href="https://fmhy.prigoana.com/">3</a>/<a href="https://fmhy.axinstagram.com/">4</a>/<a href="https://fmhy.axintsagram.com/">5</a>/<a href="https://fmhy.axinstagram.world/">6</a>)</li>
-<li>[video] ⭐ <a href="https://lemovie.site/"><strong>LE MOVIE</strong></a> - 4K / Dual Audio<br/><strong>Before:</strong> ⭐ <a href="https://lemovie.site/"><strong>LE MOVIE</strong></a> - 4K / Dual Audio / Ad-Toggle<br/><strong>After:</strong> ⭐ <a href="https://lemovie.site/"><strong>LE MOVIE</strong></a> - 4K / Dual Audio</li>
-<li>[video] <a href="https://heartives.pages.dev/">Heartive</a> - 12 Sources / Ad-Toggle<br/><strong>Before:</strong> <a href="https://heartivewatch.pages.dev/">Heartive</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://heartives.pages.dev/">Heartive</a> - 12 Sources / Ad-Toggle</li>
-<li>[video] <a href="https://heartives.pages.dev/">Heartive</a> - Movies / TV / Anime<br/><strong>Before:</strong> <a href="https://heartivewatch.pages.dev/">Heartive</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://heartives.pages.dev/">Heartive</a> - Movies / TV / Anime</li>
 </ul>]]></description>
     </item>
   </channel>
