@@ -1,11 +1,250 @@
 {
-  "lastUpdated": "2026-12-22T13:54:35.793584Z",
-  "totalAdded": 68,
-  "totalRemoved": 21,
-  "totalNew": 20,
-  "totalUpdated": 48,
+  "lastUpdated": "2026-12-22T23:00:17.520294Z",
+  "totalAdded": 0,
+  "totalRemoved": 0,
+  "totalNew": 0,
+  "totalUpdated": 0,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "f3eb443219557a0480c0618898c36bd0224e9f3b",
+      "date": "2026-12-22T12:37:39Z",
+      "message": "updated 14 pages",
+      "added": [
+        {
+          "link": "* [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K3.2 / Slides / Google Login or Phone # Required / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K2.6 / Slides / Google Login or Phone # Required / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)"
+        },
+        {
+          "link": "* [Claude](https://claude.ai/) - Claude Sonnet 5.6 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone # / [Add Features](https://github.com/Nagi-ovo/voyager) / [Resources](https://awesomeclaude.ai/) / [Learning](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [Claude](https://claude.ai/) - Claude Sonnet 5.6 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone # / [Add Features](https://github.com/Nagi-ovo/voyager) / [Resources](https://awesomeclaude.ai/) / [Learning](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)"
+        },
+        {
+          "link": "* [Bing Create](https://www.bing.com/images/create) - AI-Image-2.6-Flash / Editing + Generating / Sign-Up / Unlimited",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [Bing Create](https://www.bing.com/images/create) - Unlimited / MAI-Image-2.5-Flash / Editing / Generating / Sign-Up"
+        },
+        {
+          "link": "* [⁠melo](https://melo-foundation.github.io/melo/) - YouTube Music Client / Windows, Linux / [GitHub](https://github.com/melo-foundation/melo)",
+          "source": "audio",
+          "type": "new"
+        },
+        {
+          "link": "* [AssetStore](https://assetstore.unity.com/search#cf-ec_category=3d&nf-ec_price_filter=0...0) - Free Game Assets",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* [AssetStore](https://assetstore.unity.com/search#cf-ec_category=3d&nf-ec_price_filter=0...0) or [GameDevUE](https://t.me/GameDevUE) - Unity & Unreal Engine Assets"
+        },
+        {
+          "link": "* [GameDevUE](https://t.me/GameDevUE) - Free Game Assets",
+          "source": "developer-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [UE Free](https://t.me/Unreal_Engine_Free) - Free Game Assets",
+          "source": "developer-tools",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[CracksURL](https://cracksurl.com/)** - Avoid Redirects / Use Adblock / [Download Guide](https://cracksurl.com/how-to-download/) / [Telegram](https://t.me/+Fu_l5ukw7wNkMDll), [2](https://t.me/+8zQaYybFs_wyMzhl)",
+          "source": "downloading",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[CracksURL](https://cracksurl.com/)** / [Download Guide](https://cracksurl.com/how-to-download/) / [Telegram](https://t.me/+Fu_l5ukw7wNkMDll), [2](https://t.me/+8zQaYybFs_wyMzhl)"
+        },
+        {
+          "link": "* [⁠StarDash](https://stardash.live/) - Starship Flight Telemetry / [X](https://x.com/stardashlive)",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[Rayburst](https://rayburst.pages.dev/)** - Download Manager / Windows, macOS, Linux / [Extensions](https://rayburst.pages.dev/#connect) / [GitHub](https://github.com/AnInsomniacy/rayburst)",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Rayburst](https://rayburst.pages.dev/)** - Download Manager / [Extensions](https://rayburst.pages.dev/#connect) / [GitHub](https://github.com/AnInsomniacy/rayburst)"
+        },
+        {
+          "link": "* ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** - Download Manager / Windows, macOS, Linux, Android / [Extensions](https://github.com/amir1376/ab-download-manager#browser-extensions) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager)",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** - Download Manager / Windows, macOS, Linux, Android / [Firefox](https://addons.mozilla.org/firefox/addon/ab-download-manager/) / [Chrome](https://chromewebstore.google.com/detail/ab-download-manager-brows/bbobopahenonfdgjgaleledndnnfhooj) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager)"
+        },
+        {
+          "link": "* [⁠Rustyfiles](https://rustyfiles.com/) - File Manager / [GitHub](https://github.com/gelenmedya/rustyfiles)",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - File Managers"
+        },
+        {
+          "link": "* [⁠Ink Studio](https://praisesora.github.io/inkstudio/) - Painting App / Collaborative / Windows, macOS, Linux / [GitHub](https://github.com/praisesora/inkstudio)",
+          "source": "image-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [FireAlpaca](https://firealpaca.com/) - Painting App / Windows, macOS",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* [FireAlpaca](https://firealpaca.com/) - Painting App / Windows, macOS"
+        },
+        {
+          "link": "* ⭐ **Blender Tools** - [Resources](https://awesome-blender.netlify.app/), [GitHub](https://github.com/agmmnn/awesome-blender) / [Extensions](https://extensions.blender.org/) / [Communities](https://www.blender.org/community/) / [Addons](https://t.me/BlenderUniverse/3), [2](https://t.me/free_blender_courses) / [Addons / Models](https://t.me/BlenderStorage) / [Plugins](https://t.me/blenderplugs) / [Textures](https://github.com/carson-katri/dream-textures) / [Client Manager](https://victor-ix.github.io/Blender-Launcher-V2/) / [Renderer](https://github.com/prman-pixar/RenderManForBlender) / [3D Nodes](https://t.me/geometrynodes) / [AI Render](https://github.com/sakalond/StableGen)",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **Blender Tools** - [Resources](https://awesome-blender.netlify.app/), [GitHub](https://github.com/agmmnn/awesome-blender) / [Extensions](https://extensions.blender.org/) / [Communities](https://www.blender.org/community/) / [Addons](https://t.me/BlenderUniverse/3) / [Plugins](https://t.me/blenderplugs) / [Textures](https://github.com/carson-katri/dream-textures) / [Client Manager](https://victor-ix.github.io/Blender-Launcher-V2/) / [Renderer](https://github.com/prman-pixar/RenderManForBlender) / [3D Nodes](https://t.me/geometrynodes) / [AI Render](https://github.com/sakalond/StableGen)"
+        },
+        {
+          "link": "* [⁠Rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - File Managers",
+          "source": "linux-macos",
+          "type": "updated",
+          "relatedLink": "* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - File Managers"
+        },
+        {
+          "link": "* ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) - Mobile Only / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)"
+        },
+        {
+          "link": "* [⁠PixelBoard](https://github.com/Akshayykadam/PixelBoard) - AI Voice Keyboard",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Reeflix](https://reeflix.st/apps) - Movies / TV / Anime",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠IPASignX](https://t.me/ipasignxbot) - App Signer / Telegram Bot",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Appsync Unified](https://github.com/akemin-dayo/AppSync) - Unified AppSync Dynamic Library for iOS 5+",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[PDALife](https://pdalife.com/ios/programmy/)** - Mobile Only / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)"
+        },
+        {
+          "link": "* [⁠Cứu Truyện](https://cuutruyen.net/) - Manga",
+          "source": "non-english",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://opb.sepiol.duckdns.org/opsec/), [3](https://www.privacydefence.org/opsec/bibleprivacy/opsec/index.html) - Online Anonymity Guide",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://www.privacydefence.org/opsec/bibleprivacy/opsec/index.html) - Online Anonymity Guide"
+        },
+        {
+          "link": "* ⭐ **[Helium Browser](https://helium.computer/)** - Privacy Chromium Browser / [X](https://x.com/heliumbrowser) / [GitHub](https://github.com/imputnet/helium)",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Helium Browser](https://helium.computer/)** - Privacy Chromium Browser / [GitHub](https://github.com/imputnet/helium)"
+        },
+        {
+          "link": "* [Firefox VPN](https://support.mozilla.org/en-US/kb/built-in-vpn) or [⁠Arman VPN](https://github.com/armanlife/arman-vpn-client) - Free / 50GB Monthly / [Android](https://github.com/Vauth/FoxyVPN)",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [Firefox VPN](https://support.mozilla.org/en-US/kb/built-in-vpn) - Free / 50GB Monthly / [Android](https://github.com/Vauth/FoxyVPN)"
+        },
+        {
+          "link": "* ↪️ **[Survival / Preparedness](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu/#wiki_.25B7_survival_.2F_preparedness)**",
+          "source": "reading",
+          "type": "updated",
+          "relatedLink": "* ↪️ **[Survival / Preparedness](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_survival_.2F_preparedness)**"
+        },
+        {
+          "link": "* [Sci-Net](https://sci-net.xyz/) - Request Scientific Papers / Paid",
+          "source": "reading",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠TailRemote](https://github.com/LewisOrton/tailremote) / Windows, macOS, Linux",
+          "source": "system-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [CrossPaste](https://crosspaste.com/en) / Windows, macOS, Linux / [GitHub](https://github.com/crosspaste/crosspaste-desktop)",
+          "source": "system-tools",
+          "type": "updated",
+          "relatedLink": "* [CrossPaste](https://crosspaste.com/) / Windows, macOS, Linux / [GitHub](https://github.com/crosspaste/crosspaste-desktop)"
+        },
+        {
+          "link": "* [⁠BlueCaster](https://github.com/SeiyaFunaokaJP/BlueCaster) - Turn Bluetooth Adapter into Hi-Fi Audio Transmitter",
+          "source": "system-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [Moonflix](https://moonflix.website/) - 1080p / Dual Audio / Popup + Redirect Free / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Moonflix](https://moonflix.website/) - 1080p / Dual Audio / Popup + Redirect Free / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)"
+        },
+        {
+          "link": "* [⁠Cinevid](https://cinevid.link/)",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [Q62](https://q62flix.ws/) - Movies / TV / Anime",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠FlixQuest](https://flix.quest/) - Streaming App / Code: `9138647` / [Telegram](https://t.me/flixquestapp)",
+          "source": "video",
+          "type": "new"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [⁠Starship Telemetry](https://telemetry.starshipspaceprogram.com/) - Starship Flight Test Replays + Telemetry / [X](https://x.com/fael097) / [Discord](https://discord.gg/2VeySaYN3x)",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[Accela](https://github.com/ciscosweater/enter-the-wired)** - Steam Game + DLC Unlocker / [Setup Guide](https://redd.it/1tniqhc)",
+          "source": "linux-macos",
+          "type": "removed"
+        },
+        {
+          "link": "* [SwiftUI Win11](https://jinxiansen.github.io/Windows11/) - Windows 11 Desktop Client for macOS",
+          "source": "linux-macos",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠GrandStand](https://gstandtv.github.io/) - Sports / Code: `1189428` / [Telegram](https://t.me/GrandStandApp)",
+          "source": "mobile",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **PDALife** - [Games](https://pdalife.com/ios/games) / [Apps](https://pdalife.com/ios/programmy/) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)",
+          "source": "mobile",
+          "type": "removed"
+        },
+        {
+          "link": "* [Nflix](https://nflixtv.eu/) - 4K / External Subs / Pop up + Redirect Free",
+          "source": "video",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠GrandStand](https://gstandtv.github.io/) - Live Sports / Code: `1189428` / [Telegram](https://t.me/GrandStandApp)",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isHistorical": true
+    },
     {
       "sha": "919d73d46ca62cec61373ca3e28c302236fdd846",
       "date": "2026-12-22T04:27:12Z",
@@ -278,246 +517,7 @@
           "type": "removed"
         }
       ],
-      "isHistorical": false
-    },
-    {
-      "sha": "f3eb443219557a0480c0618898c36bd0224e9f3b",
-      "date": "2026-12-22T12:37:39Z",
-      "message": "updated 14 pages",
-      "added": [
-        {
-          "link": "* [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K3.2 / Slides / Google Login or Phone # Required / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K2.6 / Slides / Google Login or Phone # Required / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)"
-        },
-        {
-          "link": "* [Claude](https://claude.ai/) - Claude Sonnet 5.6 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone # / [Add Features](https://github.com/Nagi-ovo/voyager) / [Resources](https://awesomeclaude.ai/) / [Learning](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* [Claude](https://claude.ai/) - Claude Sonnet 5.6 / Claude Haiku 5.5 / Requires Sign-Up + Sometimes Phone # / [Add Features](https://github.com/Nagi-ovo/voyager) / [Resources](https://awesomeclaude.ai/) / [Learning](https://github.com/ComposioHQ/awesome-claude-skills), [2](https://github.com/BehiSecc/awesome-claude-skills) / [Usage Tracker](https://github.com/lugia19/Claude-Usage-Extension) / [Subreddit](https://www.reddit.com/r/ClaudeAI/) / [Discord](https://discord.com/invite/6PPFFzqPDZ)"
-        },
-        {
-          "link": "* [Bing Create](https://www.bing.com/images/create) - AI-Image-2.6-Flash / Editing + Generating / Sign-Up / Unlimited",
-          "source": "ai",
-          "type": "updated",
-          "relatedLink": "* [Bing Create](https://www.bing.com/images/create) - Unlimited / MAI-Image-2.5-Flash / Editing / Generating / Sign-Up"
-        },
-        {
-          "link": "* [⁠melo](https://melo-foundation.github.io/melo/) - YouTube Music Client / Windows, Linux / [GitHub](https://github.com/melo-foundation/melo)",
-          "source": "audio",
-          "type": "new"
-        },
-        {
-          "link": "* [AssetStore](https://assetstore.unity.com/search#cf-ec_category=3d&nf-ec_price_filter=0...0) - Free Game Assets",
-          "source": "developer-tools",
-          "type": "updated",
-          "relatedLink": "* [AssetStore](https://assetstore.unity.com/search#cf-ec_category=3d&nf-ec_price_filter=0...0) or [GameDevUE](https://t.me/GameDevUE) - Unity & Unreal Engine Assets"
-        },
-        {
-          "link": "* [GameDevUE](https://t.me/GameDevUE) - Free Game Assets",
-          "source": "developer-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [UE Free](https://t.me/Unreal_Engine_Free) - Free Game Assets",
-          "source": "developer-tools",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[CracksURL](https://cracksurl.com/)** - Avoid Redirects / Use Adblock / [Download Guide](https://cracksurl.com/how-to-download/) / [Telegram](https://t.me/+Fu_l5ukw7wNkMDll), [2](https://t.me/+8zQaYybFs_wyMzhl)",
-          "source": "downloading",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[CracksURL](https://cracksurl.com/)** / [Download Guide](https://cracksurl.com/how-to-download/) / [Telegram](https://t.me/+Fu_l5ukw7wNkMDll), [2](https://t.me/+8zQaYybFs_wyMzhl)"
-        },
-        {
-          "link": "* [⁠StarDash](https://stardash.live/) - Starship Flight Telemetry / [X](https://x.com/stardashlive)",
-          "source": "educational",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[Rayburst](https://rayburst.pages.dev/)** - Download Manager / Windows, macOS, Linux / [Extensions](https://rayburst.pages.dev/#connect) / [GitHub](https://github.com/AnInsomniacy/rayburst)",
-          "source": "file-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Rayburst](https://rayburst.pages.dev/)** - Download Manager / [Extensions](https://rayburst.pages.dev/#connect) / [GitHub](https://github.com/AnInsomniacy/rayburst)"
-        },
-        {
-          "link": "* ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** - Download Manager / Windows, macOS, Linux, Android / [Extensions](https://github.com/amir1376/ab-download-manager#browser-extensions) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager)",
-          "source": "file-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[AB Download Manager](https://abdownloadmanager.com/)** - Download Manager / Windows, macOS, Linux, Android / [Firefox](https://addons.mozilla.org/firefox/addon/ab-download-manager/) / [Chrome](https://chromewebstore.google.com/detail/ab-download-manager-brows/bbobopahenonfdgjgaleledndnnfhooj) / [Telegram](https://t.me/abdownloadmanager_discussion) / [GitHub](https://github.com/amir1376/ab-download-manager)"
-        },
-        {
-          "link": "* [⁠Rustyfiles](https://rustyfiles.com/) - File Manager / [GitHub](https://github.com/gelenmedya/rustyfiles)",
-          "source": "file-tools",
-          "type": "updated",
-          "relatedLink": "* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - File Managers"
-        },
-        {
-          "link": "* [⁠Ink Studio](https://praisesora.github.io/inkstudio/) - Painting App / Collaborative / Windows, macOS, Linux / [GitHub](https://github.com/praisesora/inkstudio)",
-          "source": "image-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [FireAlpaca](https://firealpaca.com/) - Painting App / Windows, macOS",
-          "source": "image-tools",
-          "type": "updated",
-          "relatedLink": "* [FireAlpaca](https://firealpaca.com/) - Painting App / Windows, macOS"
-        },
-        {
-          "link": "* ⭐ **Blender Tools** - [Resources](https://awesome-blender.netlify.app/), [GitHub](https://github.com/agmmnn/awesome-blender) / [Extensions](https://extensions.blender.org/) / [Communities](https://www.blender.org/community/) / [Addons](https://t.me/BlenderUniverse/3), [2](https://t.me/free_blender_courses) / [Addons / Models](https://t.me/BlenderStorage) / [Plugins](https://t.me/blenderplugs) / [Textures](https://github.com/carson-katri/dream-textures) / [Client Manager](https://victor-ix.github.io/Blender-Launcher-V2/) / [Renderer](https://github.com/prman-pixar/RenderManForBlender) / [3D Nodes](https://t.me/geometrynodes) / [AI Render](https://github.com/sakalond/StableGen)",
-          "source": "image-tools",
-          "type": "updated",
-          "relatedLink": "* ⭐ **Blender Tools** - [Resources](https://awesome-blender.netlify.app/), [GitHub](https://github.com/agmmnn/awesome-blender) / [Extensions](https://extensions.blender.org/) / [Communities](https://www.blender.org/community/) / [Addons](https://t.me/BlenderUniverse/3) / [Plugins](https://t.me/blenderplugs) / [Textures](https://github.com/carson-katri/dream-textures) / [Client Manager](https://victor-ix.github.io/Blender-Launcher-V2/) / [Renderer](https://github.com/prman-pixar/RenderManForBlender) / [3D Nodes](https://t.me/geometrynodes) / [AI Render](https://github.com/sakalond/StableGen)"
-        },
-        {
-          "link": "* [⁠Rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - File Managers",
-          "source": "linux-macos",
-          "type": "updated",
-          "relatedLink": "* [⁠Rustyfiles](https://github.com/gelenmedya/rustyfiles) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - File Managers"
-        },
-        {
-          "link": "* ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) - Mobile Only / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)",
-          "source": "mobile",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)"
-        },
-        {
-          "link": "* [⁠PixelBoard](https://github.com/Akshayykadam/PixelBoard) - AI Voice Keyboard",
-          "source": "mobile",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Reeflix](https://reeflix.st/apps) - Movies / TV / Anime",
-          "source": "mobile",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠IPASignX](https://t.me/ipasignxbot) - App Signer / Telegram Bot",
-          "source": "mobile",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Appsync Unified](https://github.com/akemin-dayo/AppSync) - Unified AppSync Dynamic Library for iOS 5+",
-          "source": "mobile",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[PDALife](https://pdalife.com/ios/programmy/)** - Mobile Only / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)",
-          "source": "mobile",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[PDALife](https://pdalife.com/)**, [2](https://pdalife.ru/) / [App](https://pdalife.com/pdalife-app-android-a40597.html) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)"
-        },
-        {
-          "link": "* [⁠Cứu Truyện](https://cuutruyen.net/) - Manga",
-          "source": "non-english",
-          "type": "new"
-        },
-        {
-          "link": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://opb.sepiol.duckdns.org/opsec/), [3](https://www.privacydefence.org/opsec/bibleprivacy/opsec/index.html) - Online Anonymity Guide",
-          "source": "privacy",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://www.privacydefence.org/opsec/bibleprivacy/opsec/index.html) - Online Anonymity Guide"
-        },
-        {
-          "link": "* ⭐ **[Helium Browser](https://helium.computer/)** - Privacy Chromium Browser / [X](https://x.com/heliumbrowser) / [GitHub](https://github.com/imputnet/helium)",
-          "source": "privacy",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Helium Browser](https://helium.computer/)** - Privacy Chromium Browser / [GitHub](https://github.com/imputnet/helium)"
-        },
-        {
-          "link": "* [Firefox VPN](https://support.mozilla.org/en-US/kb/built-in-vpn) or [⁠Arman VPN](https://github.com/armanlife/arman-vpn-client) - Free / 50GB Monthly / [Android](https://github.com/Vauth/FoxyVPN)",
-          "source": "privacy",
-          "type": "updated",
-          "relatedLink": "* [Firefox VPN](https://support.mozilla.org/en-US/kb/built-in-vpn) - Free / 50GB Monthly / [Android](https://github.com/Vauth/FoxyVPN)"
-        },
-        {
-          "link": "* ↪️ **[Survival / Preparedness](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu/#wiki_.25B7_survival_.2F_preparedness)**",
-          "source": "reading",
-          "type": "updated",
-          "relatedLink": "* ↪️ **[Survival / Preparedness](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_survival_.2F_preparedness)**"
-        },
-        {
-          "link": "* [Sci-Net](https://sci-net.xyz/) - Request Scientific Papers / Paid",
-          "source": "reading",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠TailRemote](https://github.com/LewisOrton/tailremote) / Windows, macOS, Linux",
-          "source": "system-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [CrossPaste](https://crosspaste.com/en) / Windows, macOS, Linux / [GitHub](https://github.com/crosspaste/crosspaste-desktop)",
-          "source": "system-tools",
-          "type": "updated",
-          "relatedLink": "* [CrossPaste](https://crosspaste.com/) / Windows, macOS, Linux / [GitHub](https://github.com/crosspaste/crosspaste-desktop)"
-        },
-        {
-          "link": "* [⁠BlueCaster](https://github.com/SeiyaFunaokaJP/BlueCaster) - Turn Bluetooth Adapter into Hi-Fi Audio Transmitter",
-          "source": "system-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [Moonflix](https://moonflix.website/) - 1080p / Dual Audio / Popup + Redirect Free / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [Moonflix](https://moonflix.website/) - 1080p / Dual Audio / Popup + Redirect Free / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)"
-        },
-        {
-          "link": "* [⁠Cinevid](https://cinevid.link/)",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [Q62](https://q62flix.ws/) - Movies / TV / Anime",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠FlixQuest](https://flix.quest/) - Streaming App / Code: `9138647` / [Telegram](https://t.me/flixquestapp)",
-          "source": "video",
-          "type": "new"
-        }
-      ],
-      "removed": [
-        {
-          "link": "* [⁠Starship Telemetry](https://telemetry.starshipspaceprogram.com/) - Starship Flight Test Replays + Telemetry / [X](https://x.com/fael097) / [Discord](https://discord.gg/2VeySaYN3x)",
-          "source": "educational",
-          "type": "removed"
-        },
-        {
-          "link": "* ⭐ **[Accela](https://github.com/ciscosweater/enter-the-wired)** - Steam Game + DLC Unlocker / [Setup Guide](https://redd.it/1tniqhc)",
-          "source": "linux-macos",
-          "type": "removed"
-        },
-        {
-          "link": "* [SwiftUI Win11](https://jinxiansen.github.io/Windows11/) - Windows 11 Desktop Client for macOS",
-          "source": "linux-macos",
-          "type": "removed"
-        },
-        {
-          "link": "* [⁠GrandStand](https://gstandtv.github.io/) - Sports / Code: `1189428` / [Telegram](https://t.me/GrandStandApp)",
-          "source": "mobile",
-          "type": "removed"
-        },
-        {
-          "link": "* ⭐ **PDALife** - [Games](https://pdalife.com/ios/games) / [Apps](https://pdalife.com/ios/programmy/) / [Telegram](https://t.me/pdalife_official) / [Discord](https://discord.gg/erVkAkzGHZ)",
-          "source": "mobile",
-          "type": "removed"
-        },
-        {
-          "link": "* [Nflix](https://nflixtv.eu/) - 4K / External Subs / Pop up + Redirect Free",
-          "source": "video",
-          "type": "removed"
-        },
-        {
-          "link": "* [⁠GrandStand](https://gstandtv.github.io/) - Live Sports / Code: `1189428` / [Telegram](https://t.me/GrandStandApp)",
-          "source": "video",
-          "type": "removed"
-        }
-      ],
-      "isHistorical": false
+      "isHistorical": true
     },
     {
       "sha": "64bbfc642bb0d569a11f5a7faf636486b44cfa85",
