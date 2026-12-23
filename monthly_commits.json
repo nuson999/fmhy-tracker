@@ -1,8 +1,268 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-23T05:54:59.162252Z",
-  "totalCommits": 79,
+  "generatedAt": "2026-12-23T13:39:42.644666Z",
+  "totalCommits": 81,
   "commits": [
+    {
+      "sha": "0604000829e376f001dd98e76adca674b6f349d4",
+      "date": "2026-12-23T07:08:11Z",
+      "message": "updated 3 pages",
+      "added": [
+        {
+          "link": "* 🌐 **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
+          "source": "developer-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Awesome Billionaire Wealth Simulators](https://github.com/rarelygoeshere/Awesome-Billionaire-Wealth-Sim) - Billionaire Wealth Simulators",
+          "source": "misc",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Fieldwatch](https://github.com/OffGridPete/Fieldwatch) - Receive-Only Wi-Fi & Bluetooth LE Observer / [X](https://x.com/OGridPete)",
+          "source": "privacy",
+          "type": "new"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* 🌐 **[Skills](https://skills.sh/)** or **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
+          "source": "developer-tools",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true
+    },
+    {
+      "sha": "31382cebac417125cbca87cd60e75a592eb5c845",
+      "date": "2026-12-23T06:02:41Z",
+      "message": "updated 12 pages",
+      "added": [
+        {
+          "link": "* ⭐ **[EveryNoise](https://everynoise.com/)** / [New Music](https://furia.com/page.cgi?type=log&skip=20#id492) or [BeatGrove](https://beatgrove.online/) - Interactive Music Genre Discovery",
+          "source": "audio",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[EveryNoise](https://everynoise.com/)** - Interactive Music Genre Discovery / [New Music](https://furia.com/page.cgi?type=log&skip=20#id492)"
+        },
+        {
+          "link": "* ⭐ **[Audioalter](https://audioalter.com/)**, **[WavaCity](https://wavacity.com/)**, [⁠Riffle](https://www.riffle.studio/), [Bosca Ceoil](https://humnom.net/apps/boscaceoil/), [⁠Audiotool](https://www.audiotool.com/), [AudioMass](https://github.com/pkalogiros/audiomass), [editor.audio](https://editor.audio/), [TwistedWave](https://twistedwave.com/online) or [xAudioPro](https://www.xaudiopro.com/en/) - Online Editors / Web DAWs",
+          "source": "audio",
+          "type": "new"
+        },
+        {
+          "link": "* [FilePizza](https://file.pizza/) - Online / Web / [GitHub](https://github.com/kern/filepizza)",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [FilePizza](https://file.pizza/) - Online / Web"
+        },
+        {
+          "link": "* [WinSCP](https://winscp.net/eng/index.php) - FTP Client / Windows / [GitHub](https://github.com/winscp/winscp)",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [WinSCP](https://winscp.net/eng/index.php) - FTP Client / Windows"
+        },
+        {
+          "link": "* [RIP Linkvertise](https://rip.linkvertise.lol/) - Ad-Links Bypasser / [Discord](https://trw.lat/ds) / [Bookmarklet](https://rip.linkvertise.lol/clientside)",
+          "source": "internet-tools",
+          "type": "updated",
+          "relatedLink": "* [RIP Linkvertise](https://rip.linkvertise.lol/) - Ad-Links Bypasser / [Userscript](https://trw.lat/install/userscript/u.user.js?v=L) / [Discord](https://trw.lat/ds) / [Bookmarklet](https://rip.linkvertise.lol/clientside)"
+        },
+        {
+          "link": "* [⁠TempMail360](https://tempmail360.com/temp-gmail) - Gmail / 1 Day / 3+ Domains",
+          "source": "internet-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Sports Reference](https://www.sports-reference.com/), [⁠Real Sports](https://www.realapp.com/) or [Opta Analyst](https://theanalyst.com/) - Sports Stats / Scores / Analytics",
+          "source": "misc",
+          "type": "updated",
+          "relatedLink": "* [⁠Sports Reference](https://www.sports-reference.com/) or [Opta Analyst](https://theanalyst.com/) - Sports Stats / Analytics"
+        },
+        {
+          "link": "* ⭐ **[Morphe](https://morphe.software/)** - Android App Patcher / [X](https://x.com/MorpheApp) / [APK Fetcher](https://github.com/rushiranpise/helper-for-morphe) / [Desktop](https://github.com/MorpheApp/morphe-desktop) / [Resources](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Subreddit](https://reddit.com/r/MorpheApp) / [GitHub](https://github.com/MorpheApp/morphe-manager)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Morphe](https://morphe.software/)** - Android App Patcher / [X](https://x.com/MorpheApp) / [Desktop](https://github.com/MorpheApp/morphe-desktop) / [Resources](https://xdaforums.com/t/app-guides-unofficial-morphe-megathread.4774994/) / [Subreddit](https://reddit.com/r/MorpheApp) / [GitHub](https://github.com/MorpheApp/morphe-manager)"
+        },
+        {
+          "link": "* ⭐ **[GrapheneOS](https://grapheneos.org/)** - Security & Privacy Hardened Android / Select Pixel + Motorola Devices Only / [Bank App Compatibility](https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/) / [Matrix](https://matrix.to/#/%23community:grapheneos.org) / [Discord](https://discord.com/invite/grapheneos) / [Telegram](https://t.me/GrapheneOS) / [GitHub](https://github.com/GrapheneOS)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[GrapheneOS](https://grapheneos.org/)** - Security & Privacy Hardened Android / Google Pixel Only / [Bank App Compatibility](https://privsec.dev/posts/android/banking-applications-compatibility-with-grapheneos/) / [Matrix](https://matrix.to/#/%23community:grapheneos.org) / [Discord](https://discord.com/invite/grapheneos) / [Telegram](https://t.me/GrapheneOS) / [GitHub](https://github.com/GrapheneOS)"
+        },
+        {
+          "link": "* [⁠Monochrome](https://monochrome.st/download) - Streaming",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* [Tether](https://github.com/viktor-svirsky/tether) or [⁠Ferry](https://github.com/c12n/ferry) - Create Mobile Hotspots",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[wBlock](https://skula.me/project/wblock/)** - Safari Adblocker / [Discord](https://discord.gg/Y3yTFPpbXr) / [GitHub](https://github.com/0xCUB3/wBlock)",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[wBlock](https://skula.me/project/wblock/)** - Safari Adblocker / [GitHub](https://github.com/0xCUB3/wBlock)"
+        },
+        {
+          "link": "* [⁠Legacy Store](https://legacystore.app/) / [GitHub](https://github.com/samhenrigold/jangle) or [iOSObscura](https://archive.org/details/iOSObscura) / [Search](https://iosapps.litten.ca/) / [Discord](https://discord.gg/Y4WdVpZn9P) - Classic App Archives / Search",
+          "source": "mobile",
+          "type": "updated",
+          "relatedLink": "* [⁠Legacy Store](https://legacystore.app/) / [GitHub](https://github.com/samhenrigold/jangle) or [iOSObscura](https://archive.org/details/iOSObscura) / [Search](https://iosapps.litten.ca/) - Classic App Archives / Search"
+        },
+        {
+          "link": "* [⁠Monochrome](https://monochrome.st/download) - Streaming",
+          "source": "mobile",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[Surveillance Self-Defense](https://ssd.eff.org/)** - Anti-Surveillance Guide",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Surveillance Self-Defense](https://ssd.eff.org/)** - Educational Guide"
+        },
+        {
+          "link": "* [ALPR Watch](https://alprwatch.org/), [⁠FlockHopper](https://dontgetflocked.com/), [⁠Flock Surveillance Map](https://uncensored.ai/flocksurveillance), [DeFlock](https://deflock.org/) / [Discord](https://discord.gg/aV7v4R3sKT) / [GitHub](https://github.com/FoggedLens/deflock) or [Panopti](https://panopti.ca/) / [GitHub](https://github.com/resistanceisliberty/panopti.ca) (Canada) - AI Automated License Plate Reader Cameras / ALPR Maps",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [ALPR Watch](https://alprwatch.org/), [⁠FlockHopper](https://dontgetflocked.com/), [⁠Flock Surveillance Map](https://uncensored.ai/flocksurveillance), [DeFlock](https://deflock.org/) / [Discord](https://discord.gg/aV7v4R3sKT) / [GitHub](https://github.com/FoggedLens/deflock) or [Panopti](https://panopti.ca/) / [GitHub](https://github.com/resistanceisliberty/panopti.ca) (Canada) - AI Automated License Plate Reader Cameras / ALPR Maps"
+        },
+        {
+          "link": "* [EyesOnFlock](https://eyesonflock.com/) - AI Flock Surveillance Database / Tracking",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [EyesOnFlock](https://eyesonflock.com/) - AI Flock Surveillance Database / Tracking"
+        },
+        {
+          "link": "* [Have I Been Flocked?](https://haveibeenflocked.com/) - Check to See if Your Plate Has Been Tagged by Flock Surveillance",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [Have I Been Flocked?](https://haveibeenflocked.com/) - Check to See if Your Plate Has Been Tagged by Flock Surveillance"
+        },
+        {
+          "link": "* [⁠Atlas of Surveillance](https://www.atlasofsurveillance.org/) - Police / Surveillance Tech Map",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [⁠Atlas of Surveillance](https://www.atlasofsurveillance.org/) - Police / Surveillance Tech Map"
+        },
+        {
+          "link": "* [⁠Sparrow Map](https://map.sparrowmap.com/) - Police Vehicle Map / Community Camera Network",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [⁠Sparrow Map](https://map.sparrowmap.com/) - Police Vehicle Map / Community Camera Network"
+        },
+        {
+          "link": "* [People Over Papers](https://www.peopleoverpapersmap.com/) or [ICE Map](https://www.icemap.dev/) - ICE Activity Information / Maps",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [People Over Papers](https://www.peopleoverpapersmap.com/) or [ICE Map](https://www.icemap.dev/) - ICE Activity Information / Maps"
+        },
+        {
+          "link": "* [If An Agent Knocks](https://docs.google.com/document/d/176Yds1p63Q3iaKilw0luChMzlJhODdiPvF2I4g9eIXo/) - Best Practices if Contacted by Agents",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [If An Agent Knocks](https://docs.google.com/document/d/176Yds1p63Q3iaKilw0luChMzlJhODdiPvF2I4g9eIXo/) - Best Practices if Contacted by Agents"
+        },
+        {
+          "link": "* [SurveillanceWatch](https://www.surveillancewatch.io/) - Surveillance Company Connections",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* [SurveillanceWatch](https://www.surveillancewatch.io/) - Surveillance Company Connections"
+        },
+        {
+          "link": "* ⭐ **[AdGuard Extra](https://github.com/AdguardTeam/AdGuardExtra)** - Twitch Adblocker / Userscript Works Best",
+          "source": "social-media-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [VAFT Script](https://github.com/ryanbr/TwitchAdSolutions#scripts) - Twitch Adblocker",
+          "source": "social-media-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[VAFT Script](https://github.com/ryanbr/TwitchAdSolutions#scripts)** - Twitch Adblocker"
+        },
+        {
+          "link": "* [⁠TailRemote](https://tailremote.com/) / Windows, macOS, Linux / [GitHub](https://github.com/LewisOrton/tailremote)",
+          "source": "system-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠TailRemote](https://github.com/LewisOrton/tailremote) / Windows, macOS, Linux"
+        },
+        {
+          "link": "* ↪️ **[Typing Tests / Games](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_typing_lessons)**",
+          "source": "system-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠type!beat](https://typebeat.sh/) - Lyric Typing Rhythm Game",
+          "source": "text-tools",
+          "type": "new"
+        },
+        {
+          "link": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/bpjvTntjz)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)"
+        },
+        {
+          "link": "* [RIVO](https://rivo.st/) - 4K / Dual Audio / Ad-Toggle / [Discord](https://discord.gg/jKRZrTTWd4)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [RIVO](https://rivo.st/) - 1080p / Dual Audio / Popup + Redirect Free / [Discord](https://discord.gg/jKRZrTTWd4)"
+        },
+        {
+          "link": "* [Moonflix](https://moonflix.website/) - 1080p / Dual Audio / Ad-Toggle / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Moonflix](https://moonflix.website/) - 1080p / Dual Audio / Popup + Redirect Free / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)"
+        },
+        {
+          "link": "* [NUUH](https://nuuh.lat/) - 4K / Dual Audio / Popup + Redirect Free",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [NUUH](https://nuuh.lat/) - 4K / Dual Audio / Popup + Redirect Free"
+        },
+        {
+          "link": "* [StreamlyFun](https://streamlyfun.nl/) - 4K / Popup + Redirect Free",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Aniraku](https://www.aniraku.tech/), [2](https://aniraku.runs-on.dev) - Sub / Dub / Auto-Next / [Telegram](https://t.me/aniraku_updates) / [Discord](https://discord.gg/kFajq9R9Ft)",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [KissKH](https://kisskh.ovh/), [2](https://kisskh.id/), [3](https://kisskh.is/), [4](https://kisskh.club/), [5](https://kisskh.do/) - TV / Movies",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [KissKH](https://kisskh.ovh/), [2](https://kisskh.id/), [3](https://kisskh.is/), [4](https://kisskh.club/) - TV / Movies"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* ⭐ **[BandLab](https://www.bandlab.com/)**, **[Audioalter](https://audioalter.com/)**, **[WavaCity](https://wavacity.com/)**, [⁠Riffle](https://www.riffle.studio/), [Bosca Ceoil](https://humnom.net/apps/boscaceoil/), [⁠Audiotool](https://www.audiotool.com/), [AudioMass](https://github.com/pkalogiros/audiomass), [editor.audio](https://editor.audio/), [TwistedWave](https://twistedwave.com/online) or [xAudioPro](https://www.xaudiopro.com/en/) - Online Editors / Web DAWs",
+          "source": "audio",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[PairVPN Hotspot](https://pairvpn.com/hotspot)**, [Tether](https://github.com/viktor-svirsky/tether) or [⁠Ferry](https://github.com/c12n/ferry) - Create Mobile Hotspots",
+          "source": "mobile",
+          "type": "removed"
+        },
+        {
+          "link": "* [VDOC.PUB](https://vdoc.pub/)",
+          "source": "reading",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠DramaNice](https://dramanice.boo/) - TV / Movies",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "eefe9aa90b24516b85017f87a4d39bdc123c26f8",
       "date": "2026-12-23T00:09:53Z",
