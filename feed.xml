@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 23:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:54:57 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/eefe9aa90b24516b85017f87a4d39bdc123c26f8</guid>
+      <link>https://github.com/fmhy/edit/commit/eefe9aa90b24516b85017f87a4d39bdc123c26f8</link>
+      <pubDate>Wed, 23 Dec 2026 00:09:53 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/eefe9aa90b24516b85017f87a4d39bdc123c26f8">eefe9aa9</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="http://movy.sc/"><strong>Movy</strong></a> or <a href="http://www.racz.to">Racz</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="http://movy.sc/"><strong>Movy</strong></a> or <a href="http://www.racz.to">Racz</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="http://movy.sc/"><strong>Movy</strong></a> or <a href="http://www.racz.to">Racz</a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
+<li>[video] ⭐ <a href="https://chillflix.lol/"><strong>Chillflix</strong></a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://chillflix.lol/"><strong>Chillflix</strong></a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://chillflix.lol/"><strong>Chillflix</strong></a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>16 added, 19 updated, 7 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</guid>
@@ -233,19 +246,6 @@
 <li>[video] <a href="https://www.notflixtv.com/">Notflix</a> - 100+ Sources / Popup + Redirect Free</li>
 <li>[video] <a href="https://pawflix.foo.ng/">Pawflix</a> - 41 Sources / Redirect + Popup Free / <a href="https://discord.gg/rwFvbagDTx">Invite</a></li>
 <li>[video] <a href="https://www.cclm.cl/cineteca-online">CCLM</a> - Chilean Film Archives</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>2 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/53952a8429437fb0bfc42e8cec78783987d42b8b</guid>
-      <link>https://github.com/fmhy/edit/commit/53952a8429437fb0bfc42e8cec78783987d42b8b</link>
-      <pubDate>Mon, 21 Dec 2026 00:10:08 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/53952a8429437fb0bfc42e8cec78783987d42b8b">53952a84</a></p>
-<h3>Updated Links (2)</h3>
-<ul>
-<li>[video] 🌟 <a href="https://arrowtv.net/"><strong>ArrowTV</strong></a>, <a href="https://arrowtv.st/">2</a> or <a href="https://www.cinezo.st/">Cinezo</a>, <a href="https://www.flikhub.net/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="https://arrowtv.net/"><strong>ArrowTV</strong></a>, <a href="https://arrowtv.st/">2</a> or <a href="https://www.cinezo.st/">Cinezo</a>, <a href="https://www.flikhub.net/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="https://arrowtv.net/"><strong>ArrowTV</strong></a>, <a href="https://arrowtv.st/">2</a> or <a href="https://www.cinezo.st/">Cinezo</a>, <a href="https://www.flikhub.net/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
-<li>[video] ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a>, <a href="https://grand.spacedom.vip/">2</a>, <a href="https://spacedom.vip/">3</a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a>, <a href="https://grand.spacedom.vip/">2</a>, <a href="https://spacedom.vip/">3</a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://spacedom.live/"><strong>Spacedom</strong></a>, <a href="https://grand.spacedom.vip/">2</a>, <a href="https://spacedom.vip/">3</a> - 4K / Dual Audio / Popup + Redirect Free / <a href="https://discord.com/invite/6NU9thcPYs">Discord</a></li>
 </ul>]]></description>
     </item>
   </channel>

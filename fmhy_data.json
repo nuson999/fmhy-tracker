@@ -1,11 +1,32 @@
 {
-  "lastUpdated": "2026-12-22T23:00:17.520294Z",
-  "totalAdded": 0,
+  "lastUpdated": "2026-12-23T05:54:57.266761Z",
+  "totalAdded": 2,
   "totalRemoved": 0,
   "totalNew": 0,
-  "totalUpdated": 0,
+  "totalUpdated": 2,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "eefe9aa90b24516b85017f87a4d39bdc123c26f8",
+      "date": "2026-12-23T00:09:53Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Movy](http://movy.sc/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Movy](http://movy.sc/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)"
+        }
+      ],
+      "removed": [],
+      "isHistorical": false
+    },
     {
       "sha": "f3eb443219557a0480c0618898c36bd0224e9f3b",
       "date": "2026-12-22T12:37:39Z",
@@ -953,29 +974,8 @@
         }
       ],
       "isHistorical": true
-    },
-    {
-      "sha": "53952a8429437fb0bfc42e8cec78783987d42b8b",
-      "date": "2026-12-21T00:10:08Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-        },
-        {
-          "link": "* ⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
-        }
-      ],
-      "removed": [],
-      "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "f3eb443219557a0480c0618898c36bd0224e9f3b"
+  "zeroChangeStreakThroughSha": "eefe9aa90b24516b85017f87a4d39bdc123c26f8"
 }

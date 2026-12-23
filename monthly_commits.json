@@ -1,8 +1,29 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-22T23:00:17.734929Z",
-  "totalCommits": 78,
+  "generatedAt": "2026-12-23T05:54:59.162252Z",
+  "totalCommits": 79,
   "commits": [
+    {
+      "sha": "eefe9aa90b24516b85017f87a4d39bdc123c26f8",
+      "date": "2026-12-23T00:09:53Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Movy](http://movy.sc/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Movy](http://movy.sc/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle"
+        },
+        {
+          "link": "* ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "f3eb443219557a0480c0618898c36bd0224e9f3b",
       "date": "2026-12-22T12:37:39Z",
