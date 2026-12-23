@@ -1,11 +1,41 @@
 {
-  "lastUpdated": "2026-12-23T13:39:39.453331Z",
-  "totalAdded": 38,
-  "totalRemoved": 5,
-  "totalNew": 13,
-  "totalUpdated": 25,
+  "lastUpdated": "2026-12-23T22:52:23.899283Z",
+  "totalAdded": 0,
+  "totalRemoved": 0,
+  "totalNew": 0,
+  "totalUpdated": 0,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "0604000829e376f001dd98e76adca674b6f349d4",
+      "date": "2026-12-23T07:08:11Z",
+      "message": "updated 3 pages",
+      "added": [
+        {
+          "link": "* 🌐 **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
+          "source": "developer-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Awesome Billionaire Wealth Simulators](https://github.com/rarelygoeshere/Awesome-Billionaire-Wealth-Sim) - Billionaire Wealth Simulators",
+          "source": "misc",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Fieldwatch](https://github.com/OffGridPete/Fieldwatch) - Receive-Only Wi-Fi & Bluetooth LE Observer / [X](https://x.com/OGridPete)",
+          "source": "privacy",
+          "type": "new"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* 🌐 **[Skills](https://skills.sh/)** or **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
+          "source": "developer-tools",
+          "type": "removed"
+        }
+      ],
+      "isHistorical": true
+    },
     {
       "sha": "31382cebac417125cbca87cd60e75a592eb5c845",
       "date": "2026-12-23T06:02:41Z",
@@ -234,37 +264,7 @@
           "type": "removed"
         }
       ],
-      "isHistorical": false
-    },
-    {
-      "sha": "0604000829e376f001dd98e76adca674b6f349d4",
-      "date": "2026-12-23T07:08:11Z",
-      "message": "updated 3 pages",
-      "added": [
-        {
-          "link": "* 🌐 **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
-          "source": "developer-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Awesome Billionaire Wealth Simulators](https://github.com/rarelygoeshere/Awesome-Billionaire-Wealth-Sim) - Billionaire Wealth Simulators",
-          "source": "misc",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Fieldwatch](https://github.com/OffGridPete/Fieldwatch) - Receive-Only Wi-Fi & Bluetooth LE Observer / [X](https://x.com/OGridPete)",
-          "source": "privacy",
-          "type": "new"
-        }
-      ],
-      "removed": [
-        {
-          "link": "* 🌐 **[Skills](https://skills.sh/)** or **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
-          "source": "developer-tools",
-          "type": "removed"
-        }
-      ],
-      "isHistorical": false
+      "isHistorical": true
     },
     {
       "sha": "eefe9aa90b24516b85017f87a4d39bdc123c26f8",
