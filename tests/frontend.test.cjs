@@ -220,6 +220,29 @@ test("starred links keep their filter signal and render an accessible icon", () 
   assert.equal(a.run('prepareItem(getRows()[0].item, getRows()[0].commit).starred'), true);
 });
 
+test("starred filter keeps both FMHY star markers", () => {
+  const a = app({
+    commits: [
+      commit(
+        "a",
+        [
+          link("⭐ alpha"),
+          // Real line; FMHY also marks top picks with 🌟.
+          { ...link("koto"), link: "* 🌟 **[KotoPlay](https://kotoplay.to/)** or [Anisuge](https://animesuge.cz/)" },
+          link("plain"),
+        ],
+        [link("🌟 old")],
+      ),
+    ],
+  });
+  a.run("state.showOnlyStarred = true; renderCommits()");
+  assert.equal(a.run("getFilterView().rows.length"), 3);
+  assert.equal(a.run("matchingRows({ ignoreType: true }).length"), 3);
+  assert.equal(a.element("total-new").textContent, 2);
+  assert.equal(a.element("total-removed").textContent, 1);
+  assert.doesNotMatch(a.element("commits-container").innerHTML, /plain/);
+});
+
 test("storage failures do not prevent application startup or preferences", () => {
   const a = app({ commits: [] });
   a.context.localStorage = {

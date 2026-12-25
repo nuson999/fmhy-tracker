@@ -237,6 +237,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Pages contain up to 50 matching change rows, grouped by commit.
 - Compact date headings keep resource names and change labels prominent; commit messages and GitHub links remain available.
 - Pagination appears below results, with page buttons, a direct page input, and shareable `page` URLs. Changing a filter resets the page.
+- “Starred” keeps lines that carry either FMHY star marker (⭐ or 🌟).
 - Type counts respect search, category, starred, and history selection, ignoring the selected type so alternatives can be compared.
 - Category counts respect search, type, starred, and history selection, ignoring the selected category.
 - Updated rows expose previous/current text in “What changed?”.

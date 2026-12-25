@@ -76,7 +76,7 @@ function prepareItem(item, commit) {
     prepared = {
       text: `${item.link ?? ""} ${item.relatedLink ?? ""} ${item.source ?? ""} ${commit.message ?? ""}`.toLowerCase(),
       source: String(item.source ?? "").toLowerCase(),
-      starred: String(item.link ?? "").includes("⭐"),
+      starred: /⭐|🌟/u.test(item.link ?? ""), // Same markers as change_level.py.
     };
     itemCache.set(item, prepared);
   }
