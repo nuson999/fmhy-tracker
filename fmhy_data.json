@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T07:42:36.005241Z",
+  "lastUpdated": "2026-12-25T08:01:20.957963Z",
   "totalAdded": 0,
   "totalRemoved": 0,
   "totalNew": 0,
@@ -263,7 +263,8 @@
           "source": "linux-macos",
           "type": "updated",
           "relatedLink": "* [⁠melo](https://melo-foundation.github.io/melo/) - YouTube Music Client / Windows, Linux / [GitHub](https://github.com/melo-foundation/melo)",
-          "level": "major"
+          "level": "major",
+          "relatedSource": "audio"
         },
         {
           "link": "* ⭐ **[Homepage](https://gethomepage.dev/)** / [GitHub](https://github.com/gethomepage/homepage), **[Dashy](https://dashy.to/)** / [GitHub](https://github.com/Lissy93/dashy), [Flame](https://github.com/pawelmalak/flame), [Homer](https://github.com/homer-dashboard/homer), [Lab Dash](https://github.com/AnthonyGress/lab-dash), [mafl](https://mafl.hywax.space/) / [GitHub](https://github.com/hywax/mafl), [Homarr](https://homarr.dev/) / [GitHub](https://github.com/homarr-labs/homarr) or [Organizr](https://github.com/causefx/Organizr) - Home Server Startpages / Dashboards",
@@ -550,7 +551,8 @@
           "source": "text-tools",
           "type": "updated",
           "relatedLink": "* [⁠Hex](https://anoma.ly/hex/) - Voice Dictation",
-          "level": "minor"
+          "level": "minor",
+          "relatedSource": "system-tools"
         },
         {
           "link": "* [Self-Destructing Notes](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_notes)",
