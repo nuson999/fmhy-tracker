@@ -6,8 +6,21 @@
     <title>FMHY Tracker</title>
     <meta
       name="description"
-      content="Track changes in the FMHY repository - new, updated, and removed starred links"
+      content="See which links were added, changed or removed in the FMHY wiki, with search, RSS and Telegram alerts."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FMHY Tracker" />
+    <meta property="og:title" content="FMHY Tracker: what changed in the wiki" />
+    <meta
+      property="og:description"
+      content="See which links were added, changed or removed in the FMHY wiki, with search, RSS and Telegram alerts."
+    />
+    <meta property="og:url" content="https://fmhy-tracker.pages.dev/" />
+    <meta
+      property="og:image"
+      content="https://fmhy-tracker.pages.dev/favicon_io/android-chrome-512x512.png"
+    />
+    <meta name="twitter:card" content="summary" />
     <link
       rel="apple-touch-icon"
       sizes="180x180"
@@ -256,6 +269,19 @@
           ></div>
           <button type="button" id="monthly-retry" hidden>Retry history</button>
         </div>
+        <label
+          class="monthly-toggle-label minor-toggle"
+          title="Updates to secondary links and descriptions"
+        >
+          <input
+            type="checkbox"
+            id="minor-toggle"
+            aria-label="Show minor updates: secondary links and descriptions"
+          />
+          <span class="monthly-toggle-slider"></span>
+          <span class="monthly-toggle-text">Minor</span>
+          <span class="monthly-count" id="minor-count"></span>
+        </label>
         <p class="last-updated">
           Updated <span id="last-updated">Loading...</span>
         </p>

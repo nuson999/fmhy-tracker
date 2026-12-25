@@ -787,6 +787,11 @@ header h1 {
   transition: background-color 150ms ease, border-color 150ms ease;
 }
 
+/* Sits beside the history toggle; the update time keeps the right edge. */
+.minor-toggle {
+  margin-right: auto;
+}
+
 .monthly-toggle-slider {
   position: relative;
   display: inline-block;
@@ -1028,7 +1033,7 @@ header h1 {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 4px 16px;
+  gap: 8px;
   margin: 0 0 12px;
 }
 

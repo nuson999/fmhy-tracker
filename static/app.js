@@ -46,23 +46,28 @@ function renderPreviousLink(item, commit) {
 function getFilterView() {
   const allRows = getRows();
   const query = state.searchQuery.trim().toLowerCase();
-  const key = JSON.stringify([query, state.currentFilter, state.categoryFilter, state.showOnlyStarred]);
+  const key = JSON.stringify([query, state.currentFilter, state.categoryFilter, state.showOnlyStarred, state.showMinor]);
   if (filterCache?.source === allRows && filterCache.key === key) return filterCache;
   const rows = [];
   const typeCounts = { new: 0, updated: 0, removed: 0 };
   const categoryCounts = Object.create(null);
   const categories = new Set();
+  let minorCount = 0;
   for (const row of allRows) {
     const prepared = prepareItem(row.item, row.commit);
     categories.add(prepared.source);
     if ((state.showOnlyStarred && !prepared.starred) || (query && !prepared.text.includes(query))) continue;
     const typeMatches = state.currentFilter === 'all' || row.type === state.currentFilter;
     const categoryMatches = state.categoryFilter === 'all' || prepared.source === state.categoryFilter;
+    if (row.item.level === 'minor') {
+      if (typeMatches && categoryMatches) minorCount++;
+      if (!state.showMinor) continue;
+    }
     if (categoryMatches && row.type in typeCounts) typeCounts[row.type]++;
     if (typeMatches) categoryCounts[prepared.source] = (categoryCounts[prepared.source] || 0) + 1;
     if (typeMatches && categoryMatches) rows.push(row);
   }
-  filterCache = { source: allRows, key, rows, typeCounts, categoryCounts, categories: [...categories].sort() };
+  filterCache = { source: allRows, key, rows, minorCount, typeCounts, categoryCounts, categories: [...categories].sort() };
   return filterCache;
 }
 function prepareItem(item, commit) {
@@ -91,8 +96,9 @@ function renderCachedLink(item, commit, removed = false) {
 function getRows() {
   const commits = getAllCommits();
   if (commitCache.rows) return commitCache.rows;
+  // Cosmetic updates (moved lines, spacing) stay in the data but are never listed.
   commitCache.rows = commits.flatMap((commit) => [
-    ...dedupeLinks(commit.added).map((item) => ({
+    ...dedupeLinks(commit.added).filter((item) => item.level !== "cosmetic").map((item) => ({
       item,
       commit,
       type: item.type || "new",
@@ -112,6 +118,7 @@ function matchingRows({ ignoreType = false, ignoreCategory = false } = {}) {
     const prepared = prepareItem(item, commit);
     return (
       (!state.showOnlyStarred || prepared.starred) &&
+      (state.showMinor || item.level !== "minor") &&
       (ignoreType ||
         state.currentFilter === "all" ||
         type === state.currentFilter) &&
@@ -127,6 +134,7 @@ function matchingRows({ ignoreType = false, ignoreCategory = false } = {}) {
 const state = {
   currentFilter: "all",
   showOnlyStarred: readPreference("fmhy-show-starred") === "true",
+  showMinor: readPreference("fmhy-show-minor") === "true",
   currentPage: 1,
   itemsPerPage: 50,
   searchQuery: "",
@@ -147,6 +155,7 @@ function updateUrl() {
   if (state.currentFilter !== "all") params.set("filter", state.currentFilter);
   if (state.categoryFilter !== "all") params.set("cat", state.categoryFilter);
   params.set("starred", state.showOnlyStarred ? "1" : "0");
+  params.set("minor", state.showMinor ? "1" : "0");
   if (state.showMonthly) params.set("history", "1");
   if (state.currentPage > 1) params.set("page", String(state.currentPage));
   const query = params.toString();
@@ -169,6 +178,7 @@ function restoreStateFromUrl() {
   if (cat) state.categoryFilter = cat.toLowerCase();
   if (params.has("starred"))
     state.showOnlyStarred = params.get("starred") === "1";
+  if (params.has("minor")) state.showMinor = params.get("minor") === "1";
   const page = Number(params.get("page"));
   if (Number.isSafeInteger(page) && page > 0) state.currentPage = page;
 }
@@ -883,6 +893,14 @@ function toggleStarFilter() {
   renderCommits();
 }
 
+// Show or hide updates that only touch secondary links or the description
+function setShowMinor(show) {
+  state.showMinor = show;
+  state.currentPage = 1;
+  writePreference("fmhy-show-minor", show);
+  renderCommits();
+}
+
 // Update summary statistics based on current filters
 function updateSummaryStats() {
   const counts = getFilterView().typeCounts;
@@ -894,6 +912,18 @@ function updateSummaryStats() {
           ? counts.new + counts.updated + counts.removed
           : counts[type];
   }
+  const minorToggle = document.getElementById("minor-toggle");
+  if (minorToggle) minorToggle.checked = state.showMinor;
+  const minorCount = document.getElementById("minor-count");
+  if (minorCount) minorCount.textContent = `(${getFilterView().minorCount})`;
+}
+
+// Quiet stretches can hold only minor updates: say so instead of looking broken.
+function renderEmptyState() {
+  const hidden = state.showMinor ? 0 : getFilterView().minorCount;
+  return hidden
+    ? `<div class="no-changes"><p>No major changes match. ${hidden} minor ${hidden === 1 ? "update is" : "updates are"} hidden.</p><button type="button" class="page-btn" data-show-minor>Show minor updates</button></div>`
+    : '<div class="no-changes">No matching changes found. Try removing a filter or changing your search.</div>';
 }
 // Render all commits
 function renderCommits({ syncUrl = true } = {}) {
@@ -941,7 +971,7 @@ function renderCommits({ syncUrl = true } = {}) {
   }
   container.innerHTML = html
     ? html + renderPagination(rows.length)
-    : '<div class="no-changes">No matching changes found. Try removing a filter or changing your search.</div>';
+    : renderEmptyState();
   highlightSearchMatches(container);
   if (syncUrl) updateUrl();
 }
@@ -1031,6 +1061,10 @@ function init(data) {
   results?.addEventListener('click', event => {
     const button = event.target.closest('[data-page]');
     if (button) goToPage(Number(button.dataset.page));
+    if (event.target.closest('[data-show-minor]')) {
+      setShowMinor(true);
+      results.focus({ preventScroll: true });
+    }
   });
   results?.addEventListener('submit', event => {
     if (!event.target.matches('.page-jump')) return;
@@ -1057,6 +1091,10 @@ function init(data) {
     starToggle.addEventListener("click", toggleStarFilter);
   }
   syncStarToggleUI();
+
+  document
+    .getElementById("minor-toggle")
+    ?.addEventListener("change", (e) => setShowMinor(e.target.checked));
 
   const themeSelect = document.getElementById("theme-select");
   if (themeSelect) {

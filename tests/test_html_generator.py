@@ -480,6 +480,16 @@ def test_archive_label_is_derived_without_embedding_archive(temp_directory, mont
     assert "fonts.googleapis" not in html
 
 
+def test_share_preview_names_the_public_site(temp_directory):
+    output = temp_directory / "index.html"
+    HTMLGenerator().generate({"commits": []}, str(output))
+    page = output.read_text(encoding="utf-8")
+    for name in ("og:title", "og:description", "og:url", "og:image"):
+        assert f'property="{name}"' in page
+    image = re.search(r'https://fmhy-tracker\.pages\.dev/([^"]+\.png)', page)[1]
+    assert (Path(__file__).parent.parent / image).is_file()
+
+
 def test_custom_archive_path_and_malformed_metadata(temp_directory):
     import json
 

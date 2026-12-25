@@ -43,7 +43,7 @@ if (process.env.CHROME_PATH) launch.executablePath = process.env.CHROME_PATH;
     await page.setViewportSize({ width: 390, height: 900 });
     await page.screenshot({ path: path.join(output, baseline ? 'before-390.png' : 'after-390-recent.png') });
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.locator('.monthly-toggle-label').click();
+    await page.locator('.monthly-toggle-wrapper .monthly-toggle-label').click();
     await page.waitForFunction(() => state.showMonthly && !state.monthlyLoading);
     const metrics = await page.evaluate(() => {
       const samples = { search: [], filter: [], page: [] };
@@ -164,6 +164,7 @@ async function verify(page, output) {
         updatedLines: Math.round(updated.getBoundingClientRect().height / parseFloat(getComputedStyle(updated).lineHeight)),
         dividers: [borderTop('.commits')],
         toggleBesideUpdated: document.querySelector('.changes-header').contains(document.getElementById('monthly-toggle')),
+        toggleTops: [...document.querySelectorAll('.changes-header .monthly-toggle-label')].map(el => el.getBoundingClientRect().top),
         telegram: document.querySelector('.header-telegram') ? box('.header-telegram') : null,
       };
     });
@@ -182,6 +183,7 @@ async function verify(page, output) {
     assert.equal(header.categoryLabel, false, 'category select has no visible label text');
     assert.equal(header.updatedInHeader, false, 'update time belongs beside the changes heading');
     assert.equal(header.updatedLines, 1, `update time wraps at ${width}`);
+    assert.ok(header.toggleTops.length === 2 && header.toggleTops[0] === header.toggleTops[1], `Historical and Minor switches split rows at ${width}: ${header.toggleTops}`);
     assert.ok(header.toggleBesideUpdated, 'Historical toggle belongs in the list heading row');
     assert.deepEqual(header.dividers, ['1px'], `divider above the list heading row missing at ${width}`);
     if (width < 600) {

@@ -256,7 +256,12 @@ def _updates():
 
 def test_updated_links_count_when_starred_before_or_after():
     changes = tn.collect_starred_link_changes(_updates())
-    assert [c["change_type"] for c in changes] == ["updated"] * 4
+    # QWEN only edits its description, so it stays out of the channel.
+    assert [c["link"] for c in changes] == [
+        GOOGLE_AI_STUDIO["link"],
+        WEALTH["link"],
+        UNSTARRED["link"],
+    ]
     assert changes[0]["previous_link"] == GOOGLE_AI_STUDIO["relatedLink"]
 
 
@@ -264,12 +269,12 @@ def test_updated_message_shows_star_changes_and_old_url():
     message = tn.format_notification_message(
         tn.collect_starred_link_changes(_updates())
     )
-    assert "Updated starred links (4)" in message
+    assert "Updated starred links (3)" in message
     assert "1. [ai] Google AI Studio (now starred)" in message
     assert "Was: https://aistudio.google.com/app/apps" in message
     assert "Was: https://litekin.github.io/pixel-wealth/" in message
-    assert "4. [ai] Qwen Studio (no longer starred)" in message
-    # Same URL: no "Was" line for the description-only edit.
+    assert "3. [ai] Qwen Studio (no longer starred)" in message
+    # Same URL: no "Was" line for the link that only lost its star.
     assert message.count("Was: ") == 2
     assert "Plain" not in message
 

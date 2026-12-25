@@ -11,6 +11,7 @@ from uuid import uuid4
 
 import requests
 
+from .change_level import change_level, with_levels
 from .html_generator import HTMLGenerator
 from .rss_generator import RSSGenerator
 from .config import config
@@ -287,37 +288,53 @@ class FMHYTracker:
         Returns:
             Tuple of (categorized_added, categorized_removed)
         """
+        unpaired = {}
+        for index, item in enumerate(removed_links):
+            identifier = self.extract_link_identifier(item["link"])
+            unpaired.setdefault(identifier, []).append(index)
+
+        def url_of(item):
+            match = re.search(r"\]\(([^)]+)\)", item["link"])
+            return match.group(1) if match else item["link"]
+
+        # One removal pairs with one addition. The same title often appears in
+        # several sources, so match the closest line first and relax from there.
+        closeness = (
+            lambda a, r: a["source"] == r["source"] and url_of(a) == url_of(r),
+            lambda a, r: a["source"] == r["source"],
+            lambda a, r: url_of(a) == url_of(r),
+            lambda a, r: True,
+        )
+        previous = {}
+        for is_close in closeness:
+            for index, item in enumerate(added_links):
+                if index in previous:
+                    continue
+                identifier = self.extract_link_identifier(item["link"])
+                candidates = unpaired.get(identifier, [])
+                for candidate in candidates:
+                    if is_close(item, removed_links[candidate]):
+                        previous[index] = removed_links[candidate]["link"]
+                        candidates.remove(candidate)
+                        break
+
         categorized_added = []
-        categorized_removed = []
-
-        removed_map = {}
-        for item in removed_links:
-            identifier = self.extract_link_identifier(item["link"])
-            removed_map[identifier] = item
-
-        added_map = {}
-        for item in added_links:
-            identifier = self.extract_link_identifier(item["link"])
-            added_map[identifier] = item
-
-        for item in added_links:
-            identifier = self.extract_link_identifier(item["link"])
-            if identifier in removed_map:
-                categorized_item = item.copy()
+        for index, item in enumerate(added_links):
+            categorized_item = item.copy()
+            if index in previous:
                 categorized_item["type"] = "updated"
-                categorized_item["relatedLink"] = removed_map[identifier]["link"]
-                categorized_added.append(categorized_item)
+                categorized_item["relatedLink"] = previous[index]
+                categorized_item["level"] = change_level(item["link"], previous[index])
             else:
-                categorized_item = item.copy()
                 categorized_item["type"] = "new"
-                categorized_added.append(categorized_item)
+            categorized_added.append(categorized_item)
 
-        for item in removed_links:
-            identifier = self.extract_link_identifier(item["link"])
-            if identifier not in added_map:
-                categorized_item = item.copy()
-                categorized_item["type"] = "removed"
-                categorized_removed.append(categorized_item)
+        left_over = {index for indexes in unpaired.values() for index in indexes}
+        categorized_removed = [
+            {**item, "type": "removed"}
+            for index, item in enumerate(removed_links)
+            if index in left_over
+        ]
 
         return categorized_added, categorized_removed
 
@@ -557,18 +574,9 @@ class FMHYTracker:
         month = now.month
         month_prefix = f"{year}-{month:02d}"
 
-        try:
-            with open(self.output_file, "r", encoding="utf-8") as f:
-                data = json.load(f)
-        except FileNotFoundError:
-            return []
-        except Exception as e:
-            logger.error("Error reading current data: %s", e)
-            raise
-
         return [
             commit
-            for commit in data.get("commits", [])
+            for commit in self._load_data_commits()
             if commit.get("date", "").startswith(month_prefix)
         ]
 
@@ -590,6 +598,8 @@ class FMHYTracker:
         current_month = f"{year}-{month:02d}"
 
         logger.info("Updating monthly data for %s...", current_month)
+
+        self._archive_past_months(output_file, current_month)
 
         # Load existing monthly data (resetting if the month rolled over)
         existing_commits, existing_shas, is_new_month = self._load_monthly_commits(
@@ -640,6 +650,8 @@ class FMHYTracker:
 
         logger.info("Backfilling monthly data for %s...", current_month)
         logger.info("Fetching all commits since %s...", month_start)
+
+        self._archive_past_months(output_file, current_month)
 
         # Load existing monthly data (resetting if the month rolled over)
         existing_commits, existing_shas, _ = self._load_monthly_commits(
@@ -710,6 +722,61 @@ class FMHYTracker:
             output_file, current_month, existing_commits, now, new_count
         )
 
+    @staticmethod
+    def _archive_path(output_file: str, month: str) -> Path:
+        return Path(output_file).parent / "data" / "archive" / f"{month}.json"
+
+    def _archive_past_months(self, output_file: str, current_month: str) -> None:
+        """Keep finished months in data/archive/YYYY-MM.json.
+
+        The monthly file restarts each month. Late commits of the old month can
+        arrive in the same run that starts the new one, so they are merged in too.
+        """
+        monthly = self.load_existing_monthly_data(output_file)
+        past = {}
+        month = monthly.get("month", "")
+        if re.fullmatch(r"\d{4}-\d{2}", month) and month < current_month:
+            past[month] = list(monthly.get("commits", []))
+        for commit in self._load_data_commits():
+            commit_month = commit.get("date", "")[:7]
+            is_kept = commit_month in past or (
+                commit_month
+                and commit_month < current_month
+                and self._archive_path(output_file, commit_month).is_file()
+            )
+            if is_kept:
+                entry = {**commit, "isMonthlyHistorical": True}
+                entry.pop("isHistorical", None)
+                past.setdefault(commit_month, []).append(entry)
+
+        for month, commits in past.items():
+            path = self._archive_path(output_file, month)
+            stored = self.load_existing_monthly_data(str(path)).get("commits", [])
+            merged = {commit.get("sha"): commit for commit in stored}
+            for commit in commits:
+                merged.setdefault(commit.get("sha"), commit)
+            if len(merged) == len(stored):
+                continue
+            path.parent.mkdir(parents=True, exist_ok=True)
+            self._write_monthly_data(
+                str(path),
+                month,
+                list(merged.values()),
+                datetime.now(timezone.utc),
+                len(merged) - len(stored),
+            )
+
+    def _load_data_commits(self) -> List[Dict]:
+        """Commits in the latest data file, or none before the first run."""
+        try:
+            with open(self.output_file, "r", encoding="utf-8") as f:
+                return json.load(f).get("commits", [])
+        except FileNotFoundError:
+            return []
+        except Exception as e:
+            logger.error("Error reading current data: %s", e)
+            raise
+
     def _load_monthly_commits(
         self, output_file: str, current_month: str
     ) -> Tuple[List[Dict], set, bool]:
@@ -738,7 +805,9 @@ class FMHYTracker:
         for commit in commits:
             commit.pop("dateGroup", None)
 
-        sorted_commits = sorted(commits, key=lambda c: c.get("date", ""), reverse=True)
+        sorted_commits = sorted(
+            with_levels(commits), key=lambda c: c.get("date", ""), reverse=True
+        )
 
         data = {
             "month": current_month,
@@ -1041,6 +1110,22 @@ class FMHYTracker:
             logger.error("Error generating HTML: %s", e)
             return False
 
+    def _recent_feed_commits(self, data: Dict) -> List[Dict]:
+        """This run's commits plus stored ones from the feed's retention window."""
+        now = datetime.now(timezone.utc)
+        since = (now - timedelta(days=self.config.rss_days)).isoformat()
+        monthly_file = self.config.monthly_output_file
+        archives = self._archive_path(monthly_file, since[:7]).parent.glob("*.json")
+        files = [monthly_file] + sorted(
+            str(path) for path in archives if path.stem >= since[:7]
+        )
+        commits = {commit.get("sha"): commit for commit in data.get("commits", [])}
+        for file in files:
+            for commit in self.load_existing_monthly_data(file).get("commits", []):
+                if commit.get("date", "") >= since:
+                    commits.setdefault(commit.get("sha"), commit)
+        return list(commits.values())
+
     def generate_rss(self, output_file: str = "feed.xml") -> bool:
         """Generate RSS feed from the latest data.
 
@@ -1054,6 +1139,7 @@ class FMHYTracker:
             with open(self.output_file, "r", encoding="utf-8") as f:
                 data = json.load(f)
 
+            data["commits"] = self._recent_feed_commits(data)
             self.rss_generator.generate(data, output_file)
             return True
         except FileNotFoundError:

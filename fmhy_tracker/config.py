@@ -31,6 +31,10 @@ class Config:
     DEFAULT_RSS_FILE = "feed.xml"
     DEFAULT_RSS_TITLE = "FMHY Tracker - Changes Feed"
     DEFAULT_RSS_LINK = "https://nuson999.github.io/fmhy-tracker"
+    # The feed keeps this many days, but never grows past the size limit: readers
+    # download the whole file on every poll.
+    DEFAULT_RSS_DAYS = 30
+    DEFAULT_RSS_MAX_KB = 512
     DEFAULT_RSS_DESCRIPTION = (
         "Track changes in the FMHY repository - new, updated, and removed links"
     )
@@ -79,6 +83,13 @@ class Config:
         self.rss_link = os.getenv("FMHY_RSS_LINK", self.DEFAULT_RSS_LINK)
         self.rss_description = os.getenv(
             "FMHY_RSS_DESCRIPTION", self.DEFAULT_RSS_DESCRIPTION
+        )
+
+        self.rss_days = self._get_int_env(
+            "FMHY_RSS_DAYS", self.DEFAULT_RSS_DAYS, minimum=0
+        )
+        self.rss_max_kb = self._get_int_env(
+            "FMHY_RSS_MAX_KB", self.DEFAULT_RSS_MAX_KB, minimum=1
         )
 
         # Telegram notifications: secrets only, never defaults or committed values

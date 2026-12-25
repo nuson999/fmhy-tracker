@@ -123,3 +123,6 @@ tracker_output.txt
 AGENTS.md
 CLAUDE.md
 rsi/
+
+# pytest --basetemp used in restricted Windows workspaces
+.pytest-tmp/

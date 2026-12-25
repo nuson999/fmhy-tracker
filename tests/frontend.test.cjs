@@ -347,3 +347,50 @@ test("pagination renders once, below the results", () => {
   assert.equal((html.match(/class="pagination"/g) || []).length, 1);
   assert.ok(html.indexOf('class="pagination"') > html.lastIndexOf("<li "));
 });
+
+const update = (name, level, source) => ({
+  ...link(name, "updated", source),
+  relatedLink: `* [${name}](https://example.com/${name}) - old`,
+  level,
+});
+
+test("minor updates are hidden until asked for; cosmetic ones are never listed", () => {
+  const a = app({
+    commits: [commit("a", [link("fresh"), update("moved", "cosmetic"), update("mirror", "minor"),
+      update("domain", "major"), update("older-data"), update("song", "minor", "audio")])],
+  });
+  const names = () => a.run('matchingRows().map((row) => row.item.link.match(/\\[(.+?)\\]/)[1]).join()');
+  a.run("renderCommits()");
+  assert.equal(names(), "fresh,domain,older-data");
+  assert.equal(a.element("total-updated").textContent, 2);
+  assert.equal(a.element("minor-count").textContent, "(2)");
+  a.run('state.categoryFilter = "audio"; renderCommits()');
+  assert.equal(a.element("minor-count").textContent, "(1)");
+  a.run('state.categoryFilter = "all"; state.currentPage = 3; setShowMinor(true)');
+  assert.equal(a.run("state.currentPage"), 1);
+  assert.equal(names(), "fresh,mirror,domain,older-data,song");
+  assert.equal(a.element("minor-toggle").checked, true);
+  assert.equal(a.run("matchingRows({ ignoreType: true }).length"), 5);
+});
+
+test("an empty list says how many minor updates are hidden and offers them", () => {
+  const a = app({ commits: [commit("a", [update("mirror", "minor")])] });
+  a.run("renderCommits()");
+  const html = () => a.element("commits-container").innerHTML;
+  assert.match(html(), /1 minor update is hidden[\s\S]*data-show-minor/);
+  a.run('state.searchQuery = "nothing"; renderCommits()');
+  assert.doesNotMatch(html(), /data-show-minor/);
+  a.run('state.searchQuery = ""; setShowMinor(true)');
+  assert.match(html(), /<li /);
+});
+
+test("the minor setting is shared in the URL and overrides the saved preference", () => {
+  const a = app({ commits: [] });
+  let url;
+  a.context.window.history.replaceState = (_, __, value) => { url = value; };
+  a.run("setShowMinor(true)");
+  assert.match(url, /minor=1/);
+  a.context.window.location.search = "?minor=0";
+  a.run("restoreStateFromUrl()");
+  assert.equal(a.run("state.showMinor"), false);
+});

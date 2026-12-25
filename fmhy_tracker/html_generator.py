@@ -11,6 +11,7 @@ from pathlib import Path
 from rcssmin import cssmin
 from rjsmin import jsmin
 
+from .change_level import with_levels
 from .config import config
 from .storage import atomic_write_text
 
@@ -139,6 +140,7 @@ class HTMLGenerator:
             # Embed only archive metadata so the label is useful before download.
             data = dict(data)
             data.pop("archiveMonth", None)
+            data["commits"] = with_levels(data.get("commits", []))
             archive = (
                 Path(monthly_file)
                 if monthly_file

@@ -5,6 +5,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest.mock import patch
 
+from fmhy_tracker.config import Config
 from fmhy_tracker.rss_generator import RSSGenerator
 
 
@@ -596,6 +597,32 @@ def test_serialization_removes_characters_forbidden_by_xml_10(
     assert "abc123" in description
     assert "\x00" not in description
     assert "\x01" not in description
+
+
+def test_feed_size_limit_drops_oldest_items_but_keeps_the_minimum(temp_directory):
+    config = Config()
+    config.rss_max_kb = 20
+    config.min_commits = 2
+    output = temp_directory / "feed.xml"
+
+    def generate(link_size):
+        commits = [
+            {
+                "sha": f"sha{day:02}",
+                "date": f"2026-12-{day:02}T00:00:00Z",
+                "added": [{"link": "x" * link_size, "source": "a", "type": "new"}],
+                "removed": [],
+            }
+            for day in range(1, 11)
+        ]
+        RSSGenerator(runtime_config=config).generate({"commits": commits}, str(output))
+        items = ET.parse(output).getroot().findall("./channel/item/guid")
+        return [item.text[-5:] for item in items]
+
+    kept = generate(4000)
+    assert kept == ["sha10", "sha09", "sha08", "sha07"]
+    assert output.stat().st_size <= 21 * 1024
+    assert generate(50_000) == ["sha10", "sha09"]
 
 
 def test_naive_feed_dates_are_utc(rss_generator):

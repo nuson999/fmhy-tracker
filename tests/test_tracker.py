@@ -4,11 +4,12 @@ import pytest
 import json
 import os
 import requests
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import Mock, patch, MagicMock, call
 
 from fmhy_tracker import CommitProcessingError, FMHYTracker
+from fmhy_tracker.config import Config
 from fmhy_tracker.tracker import ZERO_CHANGE_WARNING_THRESHOLD
 
 
@@ -85,6 +86,33 @@ class TestCategorizeLinks:
         assert cat_added[0]["type"] == "updated"
         assert "relatedLink" in cat_added[0]
         assert len(cat_removed) == 0  # Removed link becomes an update, not a removal
+
+    def test_same_title_pairs_one_to_one_within_its_source(self):
+        """Shapes from upstream b033ec6b: one title listed on several pages."""
+        tracker = FMHYTracker()
+        video = "* [Rive](https://www.rivestream.app/), [2](https://rivestream.st/)"
+        manga = "* [Rive](https://www.rivestream.app/manga)"
+        added = [
+            {"link": video + " - Movies", "source": "video"},
+            {"link": manga + " - Manga", "source": "reading"},
+            {"link": "* [Rive](https://www.rivestream.app/iptv)", "source": "video"},
+        ]
+        removed = [
+            {"link": video, "source": "video"},
+            {"link": manga, "source": "reading"},
+            {"link": "* [Rive](https://old.example/)", "source": "mobile"},
+            {"link": "* [Rive](https://older.example/)", "source": "audio"},
+        ]
+
+        cat_added, cat_removed = tracker.categorize_links(added, removed)
+
+        assert [item.get("relatedLink") for item in cat_added] == [
+            video,
+            manga,
+            "* [Rive](https://old.example/)",
+        ]
+        # The fourth removal has no counterpart, so it must still be reported.
+        assert [item["source"] for item in cat_removed] == ["audio"]
 
 
 class TestCommitSHAManagement:
@@ -818,6 +846,65 @@ class TestMonthlyBackfill:
 
         assert output_file.read_text(encoding="utf-8") == previous_data
         assert list(tmp_path.glob(".monthly_commits.json.*.tmp")) == []
+
+    @pytest.mark.parametrize(
+        "method", ["generate_monthly_data", "backfill_monthly_data"]
+    )
+    def test_month_rollover_archives_the_finished_month(self, tmp_path, method):
+        """The monthly file used to restart empty, dropping the month from the site."""
+        tracker = FMHYTracker(output_file=str(tmp_path / "fmhy_data.json"))
+        output_file = tmp_path / "monthly_commits.json"
+        archive = tmp_path / "data" / "archive" / "2020-11.json"
+        early = {"sha": "early", "date": "2020-11-02T00:00:00Z", "added": []}
+        late = {"sha": "late", "date": "2020-11-30T23:50:00Z", "isHistorical": False}
+        other = {"sha": "other", "date": "2020-09-01T00:00:00Z"}
+        output_file.write_text(
+            json.dumps({"month": "2020-11", "commits": [early]}), encoding="utf-8"
+        )
+        Path(tracker.output_file).write_text(
+            json.dumps({"commits": [late, early, other]}), encoding="utf-8"
+        )
+        no_commits = Mock(links={})
+        no_commits.json.return_value = []
+
+        with patch.object(tracker, "_github_get", return_value=no_commits):
+            getattr(tracker, method)(str(output_file))
+            first = archive.read_text(encoding="utf-8")
+            getattr(tracker, method)(str(output_file))
+
+        saved = json.loads(first)
+        assert saved["month"] == "2020-11"
+        assert [c["sha"] for c in saved["commits"]] == ["late", "early"]
+        assert saved["commits"][0]["isMonthlyHistorical"] is True
+        assert archive.read_text(encoding="utf-8") == first
+        # A stray old commit must not start a nearly empty archive.
+        assert [p.name for p in archive.parent.iterdir()] == ["2020-11.json"]
+        assert json.loads(output_file.read_text(encoding="utf-8"))["commits"] == []
+
+    def test_feed_keeps_the_window_across_a_month_change(self, tmp_path):
+        config = Config()
+        config.monthly_output_file = str(tmp_path / "monthly_commits.json")
+        tracker = FMHYTracker(
+            output_file=str(tmp_path / "fmhy_data.json"), runtime_config=config
+        )
+        now = datetime.now(timezone.utc)
+
+        def commit(sha, days):
+            return {"sha": sha, "date": (now - timedelta(days=days)).isoformat()}
+
+        archive = tmp_path / "data" / "archive"
+        archive.mkdir(parents=True)
+        (archive / f"{now - timedelta(days=20):%Y-%m}.json").write_text(
+            json.dumps({"commits": [commit("month", 20), commit("too-old", 40)]})
+        )
+        Path(config.monthly_output_file).write_text(
+            json.dumps({"commits": [commit("week", 7), commit("now", 0)]})
+        )
+        data = {"commits": [commit("now", 0)]}
+
+        shas = [c["sha"] for c in tracker._recent_feed_commits(data)]
+
+        assert shas == ["now", "week", "month"]
 
     def test_commit_detail_failure_preserves_existing_monthly_file(self, tmp_path):
         tracker = FMHYTracker()

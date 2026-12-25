@@ -7,6 +7,7 @@ which contains the token. Without both values the notifier skips quietly.
 
 Messages never include the dashboard URL (owner's choice). Each entry carries
 one URL, its main link; other links in the line appear as plain labels.
+Minor updates (secondary links, descriptions) are left to the dashboard.
 """
 
 from __future__ import annotations
@@ -20,12 +21,11 @@ from typing import Any
 
 import requests
 
+from .change_level import STAR_TOKENS, is_starred, item_level
 from .config import config
 
 logger = logging.getLogger(__name__)
 
-# FMHY marks top picks with either star.
-STAR_TOKENS = ("⭐", "🌟")
 TELEGRAM_API_BASE = "https://api.telegram.org"
 TELEGRAM_MESSAGE_LIMIT = 4096
 TELEGRAM_TIMEOUT_SECONDS = 30
@@ -99,16 +99,13 @@ def load_tracker_data(data_file: str = "fmhy_data.json") -> dict[str, Any]:
         return json.load(file)
 
 
-def is_starred(link: str) -> bool:
-    return any(star in link for star in STAR_TOKENS)
-
-
 def collect_starred_link_changes(data: dict[str, Any]) -> list[dict[str, str]]:
     """New, updated and removed starred links from this run's commits.
 
     Historical commits (re-shown only to fill the dashboard) are skipped. An
     update counts when the line is starred before or after the change, so links
-    that gain or lose their star are reported too.
+    that gain or lose their star are reported too. Only major updates count: a
+    new main URL or a star gained or lost.
     """
     changes: list[dict[str, str]] = []
     for commit in data.get("commits", []):
@@ -123,6 +120,8 @@ def collect_starred_link_changes(data: dict[str, Any]) -> list[dict[str, str]]:
                 if change_type not in expected:
                     continue
                 if not (is_starred(link) or is_starred(previous)):
+                    continue
+                if item_level(item) != "major":
                     continue
                 change = {
                     "change_type": change_type,

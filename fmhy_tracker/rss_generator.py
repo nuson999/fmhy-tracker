@@ -15,6 +15,8 @@ from .config import config
 from .storage import atomic_write_text
 
 logger = logging.getLogger(__name__)
+# Title, GUID, link, date and tags around each description.
+ITEM_OVERHEAD_BYTES = 600
 
 
 class RSSGenerator:
@@ -311,7 +313,20 @@ class RSSGenerator:
                 except (ValueError, TypeError, AttributeError):
                     return float("-inf")
 
-            for commit in sorted(commits, key=commit_timestamp, reverse=True):
+            size = 0
+            max_size = self.config.rss_max_kb * 1024
+            ordered = sorted(commits, key=commit_timestamp, reverse=True)
+            for index, commit in enumerate(ordered):
+                description_html = self._generate_item_description(commit)
+                size += len(description_html.encode("utf-8")) + ITEM_OVERHEAD_BYTES
+                # Drop the oldest items, never the ones a default run always shows.
+                if size > max_size and index >= self.config.min_commits:
+                    logger.info(
+                        "RSS feed reached %s KB; leaving out %s older commit(s)",
+                        self.config.rss_max_kb,
+                        len(ordered) - index,
+                    )
+                    break
                 item = ET.SubElement(channel, "item")
 
                 # Title
@@ -336,7 +351,6 @@ class RSSGenerator:
                         item_pubdate.text = formatted_date
 
                 # Description (HTML in CDATA)
-                description_html = self._generate_item_description(commit)
                 item_desc = ET.SubElement(item, "description")
                 item_desc.text = description_html
 

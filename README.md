@@ -71,7 +71,10 @@ tracker.run()
 3. For each new commit, it analyzes the diff to find:
    - Lines starting with "+" that contain markdown list links
    - Lines starting with "-" that contain markdown list links
-4. It categorizes same-title removals/additions as updates
+4. It categorizes same-title removals/additions as updates, pairing each removal with one addition, and grades each update:
+   - **major**: the main URL changed, or the line gained or lost its star (new and removed links are always major)
+   - **minor**: only secondary links or the description changed
+   - **cosmetic**: the line only moved or changed spacing or bold; kept in the data, never listed on the dashboard
 5. It outputs the changes, generates the HTML dashboard and RSS feed, and updates the last processed commit SHA only after new commits process successfully
 
 ## Configuration
@@ -92,6 +95,7 @@ Environment variables are also supported:
 - `FMHY_MIN_COMMITS`
 - `FMHY_MAX_HISTORY` (default: `100`; `0` stops creating snapshots and preserves existing archives; negative values are invalid)
 - `FMHY_MONTHLY_OUTPUT`
+- `FMHY_RSS_DAYS` (default: `30`) and `FMHY_RSS_MAX_KB` (default: `512`); see RSS Feed
 - `FMHY_GITHUB_TIMEOUT_SECONDS`
 - `FMHY_GITHUB_RETRIES`
 - `GITHUB_TOKEN`
@@ -109,7 +113,9 @@ The tracker automatically generates an RSS 2.0 feed at `feed.xml`.
 - Feed URL: `https://fmhy-tracker.pages.dev/feed.xml`
 - The feed is updated up to 4 times a day automatically (GitHub delays and sometimes skips
   scheduled runs, so expect one or two updates on busy days)
-- Each RSS item represents one commit with all its changes
+- Each RSS item represents one commit with all its changes, minor ones included
+- The feed keeps the last 30 days of commits up to about 512 KB (roughly 2–3 weeks at the usual pace);
+  past that the oldest commits drop off, because readers download the whole file on every check
 
 **Using the feed:**
 
@@ -127,7 +133,8 @@ python main.py --no-rss
 
 After each scheduled run publishes, the workflow sends one Telegram message listing the starred
 links (⭐ or 🌟) that this run's new commits added, updated or removed. An update counts when the line
-is starred before or after the change, and the message notes links that gained or lost their star and
+is starred before or after the change and it is a major one (new main URL, star gained or lost); minor
+edits stay on the dashboard. The message notes links that gained or lost their star and
 the previous URL when it changed. Each entry carries only its main URL; other links on the line
 (mirrors, GitHub, Discord and the like) appear as plain labels. Commits shown only to fill the dashboard are ignored, so nothing is
 sent when a run finds no new starred changes.
@@ -199,6 +206,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Updated rows expose previous/current text in “What changed?”.
 - Expanded change details survive filtering and page navigation during the current visit.
 - The “Historical” toggle sits above the list, opposite the update time; its accessible name gives the archive's month. Month history is merged with recent commits and loaded only on request. Failed requests offer Retry.
+- The “Minor” switch beside it adds updates that only touch secondary links or the description. It is off by default, its count follows the other filters, the choice is remembered and shared as `minor` in the URL, and an empty list offers to show the minor updates it hides.
+- When a month ends, its commits move to `data/archive/YYYY-MM.json` and the month file starts over; the RSS feed reads both.
 - The generator embeds the available archive month before download. Filters reset through their own controls (the All chip, All categories, the search clear button); there is no separate clear-all button or result count.
 - Search is debounced by 120 ms; normalized text, rendered link markup, sorted commits, and row collections are cached in memory.
 - Facet counts and matching rows are computed together and reused during pagination. Unchanged category controls retain their DOM; off-screen resource layout is deferred by the browser.
