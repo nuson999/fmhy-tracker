@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Beginners Guide</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/beginners-guide.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 17 Dec 2026 05:30:47 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</guid>
+      <link>https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</link>
+      <pubDate>Thu, 17 Dec 2026 05:30:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521">db6a556e</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[beginners-guide] **Downloading: <a href="https://z-lib.gd/">Z-Library</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[beginners-guide] **Downloading: <a href="https://annas-archive.gl/">Anna&#x27;s Archive</a> / <a href="https://z-lib.gd/">Z-Library</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[beginners-guide] **Android: <a href="https://wispydocs.pages.dev/morphe-obtainium/">Morphe</a> (YTM Patch) / <a href="https://archivetune.miuka.moe/">⁠ArchiveTune</a> / <a href="https://mornye.com/">Mornye</a><br/><strong>Before:</strong> **Android: <a href="https://wispydocs.pages.dev/morphe-piko-obtainium/">Morphe</a> (YTM Patch) / <a href="https://archivetune.miuka.moe/">⁠ArchiveTune</a> / <a href="https://mornye.com/">Mornye</a><br/><strong>After:</strong> **Android: <a href="https://wispydocs.pages.dev/morphe-obtainium/">Morphe</a> (YTM Patch) / <a href="https://archivetune.miuka.moe/">⁠ArchiveTune</a> / <a href="https://mornye.com/">Mornye</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</guid>
+      <link>https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</link>
+      <pubDate>Mon, 07 Dec 2026 14:42:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190">f3542c54</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[beginners-guide] <a href="https://impactor.claration.dev/"><strong>Impactor</strong></a> - Non-Jailbreak Sideloading</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

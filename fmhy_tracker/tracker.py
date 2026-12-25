@@ -14,9 +14,9 @@ import requests
 
 from .change_level import change_level, with_levels
 from .html_generator import HTMLGenerator
-from .rss_generator import RSSGenerator
+from .rss_generator import FEED_FOLDER, RSSGenerator
 from .config import config
-from .link_history import parse_reasons, post_month, write_index
+from .link_history import page_name, parse_reasons, post_month, write_index
 from .storage import atomic_write_text
 
 logger = logging.getLogger(__name__)
@@ -1187,6 +1187,21 @@ class FMHYTracker:
                     commits.setdefault(commit.get("sha"), commit)
         return list(commits.values())
 
+    def _feed_categories(self, commits: List[Dict]) -> set:
+        """Every wiki page that lists links, quiet ones included: a subscribed
+        feed must not vanish because its category had no changes this month."""
+        sources = {
+            item.get("source", "")
+            for commit in commits
+            for item in commit.get("added", []) + commit.get("removed", [])
+        }
+        index = Path(self.config.monthly_output_file).parent / "data"
+        index = index / "link_history.json"
+        if index.is_file():
+            sources |= set(json.loads(index.read_text(encoding="utf-8"))["pages"])
+        # The warning list has no history but is worth following.
+        return {s for s in sources if s and (page_name(s) == s or s == "unsafe")}
+
     def generate_rss(self, output_file: str = "feed.xml") -> bool:
         """Generate RSS feed from the latest data.
 
@@ -1202,6 +1217,11 @@ class FMHYTracker:
 
             data["commits"] = self._recent_feed_commits(data)
             self.rss_generator.generate(data, output_file)
+            self.rss_generator.generate_split_feeds(
+                data,
+                Path(output_file).parent / FEED_FOLDER,
+                self._feed_categories(data["commits"]),
+            )
             return True
         except FileNotFoundError:
             logger.error("Data file not found: %s", self.output_file)

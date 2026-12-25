@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Text Tools</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/text-tools.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
+      <link>https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</link>
+      <pubDate>Thu, 24 Dec 2026 06:56:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41">cc0ac5be</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[text-tools] <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_notes">Self-Destructing Notes</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845</guid>
+      <link>https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845</link>
+      <pubDate>Wed, 23 Dec 2026 06:02:41 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845">31382ceb</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[text-tools] <a href="https://typebeat.sh/">⁠type!beat</a> - Lyric Typing Rhythm Game</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de</guid>
+      <link>https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de</link>
+      <pubDate>Sat, 19 Dec 2026 13:01:48 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de">b0641549</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[text-tools] <a href="https://quiet.md/">quiet.md</a> - Markdown Note-Taking / Windows, macOS, Linux / <a href="https://github.com/s1dashu/quiet-md">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</guid>
+      <link>https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</link>
+      <pubDate>Fri, 18 Dec 2026 06:59:55 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472">1562f5ef</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[text-tools] <a href="https://markdownmonster.west-wind.com/">⁠Markdown Monster</a> / <a href="https://github.com/RickStrahl/MarkdownMonster">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</guid>
+      <link>https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</link>
+      <pubDate>Tue, 15 Dec 2026 13:03:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1">1f1000a8</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[text-tools] <a href="https://www.collaboraoffice.com/">⁠Collabora Office</a> - Office Suite</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[text-tools] <a href="https://textria.ru/en/app/">⁠Textria</a> - Local / Cloud Saves</li>
+<li>[text-tools] <a href="https://unblast.com/fonts/">⁠Unblast</a></li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[text-tools] <a href="https://github.com/bee-san/Ciphey">Ciphey</a> - Automated Decryption Tool / Windows, macOS, Linux<br/><strong>Before:</strong> <a href="https://github.com/Ciphey/Ciphey">Ciphey</a> - Automated Decryption Tool / Windows, macOS, Linux<br/><strong>After:</strong> <a href="https://github.com/bee-san/Ciphey">Ciphey</a> - Automated Decryption Tool / Windows, macOS, Linux</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</guid>
+      <link>https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</link>
+      <pubDate>Wed, 09 Dec 2026 14:13:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 15 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32">30817f12</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[text-tools] <a href="https://pst.moe/">pst.moe</a> - Multi-Syntax</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</guid>
+      <link>https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</link>
+      <pubDate>Sun, 06 Dec 2026 10:07:27 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff">0f25e604</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[text-tools] <a href="https://linx.sny.sh/paste">⁠Linx</a> - Markdown Support / Custom URLs / <a href="https://github.com/gabe565/linx-server">GitHub</a></li>
+<li>[text-tools] <a href="https://drawdy.io/">Drawdy</a> - Whiteboard</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[text-tools] <a href="https://practicaltypography.com/">⁠Butterick’s Practical Typography</a> - Typography Learning Guide / Book</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Torrenting</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/torrenting.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sun, 13 Dec 2026 06:27:03 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</guid>
+      <link>https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</link>
+      <pubDate>Sun, 13 Dec 2026 06:27:03 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e">91199630</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[torrenting] <a href="https://torrentproject.cc/">TorrentProject</a> - DHT-Based</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</guid>
+      <link>https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</link>
+      <pubDate>Wed, 09 Dec 2026 14:13:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 15 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32">30817f12</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[torrenting] <a href="https://trovesearch.org/">Trove Search</a> - DHT-Based</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[torrenting] <a href="https://tr4ker.net/">TR4KER</a> - Video / Audio / Books / Signup Required</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</guid>
+      <link>https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</link>
+      <pubDate>Tue, 01 Dec 2026 15:02:35 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561">157ebec5</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[torrenting] <a href="https://sayl.kitaaura.com/">⁠Sayl</a> - Web-Based Torrent Client / <a href="https://github.com/kitakitaaura/sayl">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
+      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
+      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[torrenting] <a href="https://codecpack.co/download/LIII-BitTorrent-Client.html">LIII</a> - Torrent Client / Windows</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

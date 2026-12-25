@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Educational</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/educational.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>1 added, 4 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
+      <link>https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</link>
+      <pubDate>Thu, 24 Dec 2026 06:56:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41">cc0ac5be</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://mathnotepad.com/">Math Notepad</a> - Live Calculative Notepads</li>
+</ul>
+<h3>Removed Links (4)</h3>
+<ul>
+<li>[educational] <a href="https://www.svengrahn.pp.se/">⁠Sven&#x27;s Space Place</a> - Space Mission Technical Analysis</li>
+<li>[educational] <a href="https://uicoach.io/">UI Coach</a> - UI Design Challenge Generator</li>
+<li>[educational] <a href="https://studycraft.dev/">StudyCraft</a> - Flashcard App / <a href="https://github.com/rodmarkun/StudyCraft">GitHub</a></li>
+<li>[educational] <a href="https://numla.app/">⁠Numla</a> / <a href="https://github.com/davidesantangelo/numla">GitHub</a> or <a href="https://mathnotepad.com/">Math Notepad</a> - Live Calculative Notepads</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</guid>
+      <link>https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</link>
+      <pubDate>Tue, 22 Dec 2026 12:37:39 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b">f3eb4432</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://stardash.live/">⁠StarDash</a> - Starship Flight Telemetry / <a href="https://x.com/stardashlive">X</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://telemetry.starshipspaceprogram.com/">⁠Starship Telemetry</a> - Starship Flight Test Replays + Telemetry / <a href="https://x.com/fael097">X</a> / <a href="https://discord.gg/2VeySaYN3x">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</guid>
+      <link>https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</link>
+      <pubDate>Mon, 21 Dec 2026 06:47:23 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2">8eb852ad</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://github.com/microsoft/AI-For-Beginners">AI-For-Beginners</a>, <a href="https://www.mlsysbook.ai/">mlsysbook</a>, <a href="https://udlbook.github.io/udlbook/">udlbook</a> / <a href="https://github.com/udlbook/udlbook/">GitHub</a>, <a href="https://github.com/stas00/ml-engineering">ML Engineering</a>, <a href="https://microsoft.github.io/generative-ai-for-beginners/">Beginner Guides</a> or <a href="https://huggingface.co/learn">HF Learn</a> - Machine Learning Books / Guides</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://github.com/MarcosSete/awesome-free-ai-books">Awesome Free AI Books</a>, <a href="https://github.com/microsoft/AI-For-Beginners">AI-For-Beginners</a>, <a href="https://www.mlsysbook.ai/">mlsysbook</a>, <a href="https://udlbook.github.io/udlbook/">udlbook</a> / <a href="https://github.com/udlbook/udlbook/">GitHub</a>, <a href="https://github.com/stas00/ml-engineering">ML Engineering</a>, <a href="https://microsoft.github.io/generative-ai-for-beginners/">Beginner Guides</a> or <a href="https://huggingface.co/learn">HF Learn</a> - Machine Learning Books / Guides</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1</guid>
+      <link>https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1</link>
+      <pubDate>Sat, 19 Dec 2026 19:57:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 7 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1">42436f5c</a></p>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[educational] <a href="https://playgo.to/en">The Interactive Way To Go</a> - Interactive Beginner Tutorial</li>
+<li>[educational] <a href="https://bluebooky.org/">⁠Bluebooky</a> - SAT Practice Exams / Questions / Signup Required</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f</guid>
+      <link>https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f</link>
+      <pubDate>Wed, 16 Dec 2026 12:03:12 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f">e34309ff</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[educational] <a href="https://app.bluelearn.org/">⁠Bluelearn</a> / <a href="https://discord.gg/sZYWpepppF">Discord</a> / <a href="https://github.com/bluelearn-org/bluelearn">GitHub</a> or <a href="https://www.basicknowledge101.com/">⁠Basic Knowledge 101</a> - Knowledgebase / Topic Learning</li>
+<li>[educational] <a href="https://www.afterboards.in/past-year-question">⁠Past Year Questions</a> - IPMAT &amp; CUET Past Papers / Practice Questions</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://www.basicknowledge101.com/">⁠Basic Knowledge 101</a> - Knowledgebase / Topic Learning</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</guid>
+      <link>https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</link>
+      <pubDate>Tue, 15 Dec 2026 13:03:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1">1f1000a8</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://webfpv.org/">⁠WebFPV</a> - FPV Drone Simulator / Real Firmware</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</guid>
+      <link>https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</link>
+      <pubDate>Mon, 14 Dec 2026 09:17:56 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc">b2074f99</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] 🌐 <a href="https://github.com/mahran-sayed/awesome-aerospace-engineering/"><strong>Awesome Aerospace Engineering</strong></a> - Aerospace Engineering Learning Resources</li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[educational] 🌐 <a href="https://starrocketry.github.io/archive/AE4L/"><strong>⁠Star Rocketry</strong></a> or <a href="https://github.com/mahran-sayed/awesome-aerospace-engineering/"><strong>Awesome Aerospace Engineering</strong></a> - Aerospace Engineering Learning Resources</li>
+<li>[educational] <a href="https://wiki-timeline.com/">Wiki Timeline</a> - Create Timelines from Wiki Articles</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</guid>
+      <link>https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</link>
+      <pubDate>Sun, 13 Dec 2026 06:27:03 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e">91199630</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[educational] 🌐 <a href="https://github.com/Matthias84/awesome-flying-fpv"><strong>Awesome Flying FPV</strong></a> - Remote Copter / Plane Resources</li>
+<li>[educational] <a href="https://www.citemaker.com/">CiteMaker</a>, <a href="https://formatically.com/">Formatically</a>, <a href="https://zbib.org/">ZoteroBib</a>, <a href="https://citationmachine.net/">CitationMachine</a>, <a href="https://www.bibguru.com/">⁠BibGuru</a>, <a href="https://www.scribbr.com/citation/generator/">Scribbr</a>, <a href="https://www.citefast.com">CiteFast</a> or <a href="https://www.citethisforme.com/">Cite This For Me</a> - Citation Generators / <a href="https://chromewebstore.google.com/detail/cite-this-for-me-web-cite/nnnmhgkokpalnmbeighfomegjfkklkle">Chrome</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://www.mybib.com/">MyBib</a>, <a href="https://www.citemaker.com/">CiteMaker</a>, <a href="https://formatically.com/">Formatically</a>, <a href="https://zbib.org/">ZoteroBib</a>, <a href="https://citationmachine.net/">CitationMachine</a>, <a href="https://www.bibguru.com/">⁠BibGuru</a>, <a href="https://www.scribbr.com/citation/generator/">Scribbr</a>, <a href="https://www.citefast.com">CiteFast</a> or <a href="https://www.citethisforme.com/">Cite This For Me</a> - Citation Generators / <a href="https://chromewebstore.google.com/detail/cite-this-for-me-web-cite/nnnmhgkokpalnmbeighfomegjfkklkle">Chrome</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[educational] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent"><strong>General Torrent Sites</strong></a></li>
+<li>[educational] ⭐ <a href="https://www.cbusters.com/home"><strong>Course Busters</strong></a> - Course Busters Access / Telegram Required</li>
+<li>[educational] <a href="https://nextgenu.org/">⁠NextGenU</a> - Health Science Courses</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f</guid>
+      <link>https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f</link>
+      <pubDate>Thu, 10 Dec 2026 15:39:30 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f">c5b3faaa</a></p>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[educational] 🌐 <a href="https://github.com/MasterBrian99/Free-Courses-For-Everyone"><strong>Free-Courses-For-Everyone</strong></a> - Course Site Index</li>
+<li>[educational] ⭐ <a href="https://www.cbusters.com/home"><strong>Course Busters</strong></a> - Course Busters Access / Telegram Required</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</guid>
+      <link>https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</link>
+      <pubDate>Wed, 09 Dec 2026 14:13:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 15 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32">30817f12</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://zdyw.org.zm/">⁠ZSL</a> - Zambian Sign Language Dictionary</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5f82d9e7751622f834a89fa35d0b0559db18b925</guid>
+      <link>https://github.com/fmhy/edit/commit/5f82d9e7751622f834a89fa35d0b0559db18b925</link>
+      <pubDate>Tue, 08 Dec 2026 07:35:15 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 7 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5f82d9e7751622f834a89fa35d0b0559db18b925">5f82d9e7</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] ⭐ <a href="https://painting.tube"><strong>PaintingTube</strong></a>, <a href="https://www.youtube.com/@marcobucci">MarcoBucci</a>, <a href="https://www.youtube.com/c/ALPHONSODUNN/videos?view=0&amp;sort=p&amp;flow=grid">Alphonso Dunn</a>, <a href="https://www.youtube.com/user/FZDSCHOOL/videos">Feng Zhu FZD</a>, <a href="https://www.ctrlpaint.com/">⁠Ctrl+Paint</a>, <a href="https://www.youtube.com/playlist?list=PLVgLT-e3jXPDgeED0pD0BPq8kY1VAZAGa">Art Fundamentals</a> or <a href="https://www.youtube.com/user/circlelinemedia/videos">Circle Line Art</a> - Art Video Tutorials</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://www.youtube.com/@marcobucci">MarcoBucci</a>, <a href="https://www.youtube.com/c/ALPHONSODUNN/videos?view=0&amp;sort=p&amp;flow=grid">Alphonso Dunn</a>, <a href="https://www.youtube.com/user/FZDSCHOOL/videos">Feng Zhu FZD</a>, <a href="https://www.ctrlpaint.com/">⁠Ctrl+Paint</a>, <a href="https://www.youtube.com/playlist?list=PLVgLT-e3jXPDgeED0pD0BPq8kY1VAZAGa">Art Fundamentals</a> or <a href="https://www.youtube.com/user/circlelinemedia/videos">Circle Line Art</a> - Art Video Tutorials</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</guid>
+      <link>https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</link>
+      <pubDate>Mon, 07 Dec 2026 14:42:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190">f3542c54</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://www.youtube.com/@marcobucci">MarcoBucci</a>, <a href="https://www.youtube.com/c/ALPHONSODUNN/videos?view=0&amp;sort=p&amp;flow=grid">Alphonso Dunn</a>, <a href="https://www.youtube.com/user/FZDSCHOOL/videos">Feng Zhu FZD</a>, <a href="https://www.ctrlpaint.com/">⁠Ctrl+Paint</a>, <a href="https://www.youtube.com/playlist?list=PLVgLT-e3jXPDgeED0pD0BPq8kY1VAZAGa">Art Fundamentals</a> or <a href="https://www.youtube.com/user/circlelinemedia/videos">Circle Line Art</a> - Art Video Tutorials</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[educational] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/dev-tools#wiki_.25B7_machine_learning"><strong>Machine Learning Resources</strong></a><br/><strong>Before:</strong> ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/ai#wiki_.25BA_machine_learning"><strong>Machine Learning Resources</strong></a><br/><strong>After:</strong> ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/dev-tools#wiki_.25B7_machine_learning"><strong>Machine Learning Resources</strong></a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] ⭐ <a href="https://painting.tube"><strong>PaintingTube</strong></a>, <a href="https://www.youtube.com/@marcobucci">MarcoBucci</a>, <a href="https://www.youtube.com/c/ALPHONSODUNN/videos?view=0&amp;sort=p&amp;flow=grid">Alphonso Dunn</a>, <a href="https://www.youtube.com/user/FZDSCHOOL/videos">Feng Zhu FZD</a>, <a href="https://www.ctrlpaint.com/">⁠Ctrl+Paint</a>, <a href="https://www.youtube.com/playlist?list=PLVgLT-e3jXPDgeED0pD0BPq8kY1VAZAGa">Art Fundamentals</a> or <a href="https://www.youtube.com/user/circlelinemedia/videos">Circle Line Art</a> - Art Video Tutorials</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</guid>
+      <link>https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</link>
+      <pubDate>Sun, 06 Dec 2026 10:07:27 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff">0f25e604</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://omim.org/">⁠OMIM</a> - Human Genes and Genetic Disorders Database</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</guid>
+      <link>https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</link>
+      <pubDate>Sat, 05 Dec 2026 10:30:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b">80e5afb7</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[educational] <a href="https://glottolog.org/">⁠Glottolog</a> - Global Language Catalogue, Map Coordinates, and more</li>
+<li>[educational] <a href="https://femurdesign.com/omni/">⁠Omni</a> - Play and Learn About Musical Scales</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[educational] 🌐 <a href="https://tools.kausalflow.com/tools/"><strong>Awesome Research</strong></a> / <a href="https://github.com/emptymalei/awesome-research">GitHub</a>, <a href="https://scolary.com/">Scolary</a> or <a href="https://tools.kausalflow.com/">KausalFlow</a> - Research Tool Indexes<br/><strong>Before:</strong> 🌐 <a href="https://github.com/emptymalei/awesome-research"><strong>Awesome Research</strong></a>, <a href="https://scolary.com/">Scolary</a> or <a href="https://tools.kausalflow.com/">KausalFlow</a> - Research Tool Indexes<br/><strong>After:</strong> 🌐 <a href="https://tools.kausalflow.com/tools/"><strong>Awesome Research</strong></a> / <a href="https://github.com/emptymalei/awesome-research">GitHub</a>, <a href="https://scolary.com/">Scolary</a> or <a href="https://tools.kausalflow.com/">KausalFlow</a> - Research Tool Indexes</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[educational] 🌐 <a href="https://rawl.rocks/"><strong>Awesome Music Theory</strong></a> - Music Theory Resources / <a href="https://github.com/vpavlenko/study-music">GitHub</a><br/><strong>Before:</strong> 🌐 <a href="https://github.com/vpavlenko/study-music"><strong>Awesome Music Theory</strong></a> - Music Theory Resources<br/><strong>After:</strong> 🌐 <a href="https://rawl.rocks/"><strong>Awesome Music Theory</strong></a> - Music Theory Resources / <a href="https://github.com/vpavlenko/study-music">GitHub</a></li>
+<li>[educational] 🌐 <a href="https://pavelgrigoryevds.github.io/awesome-data-analysis/"><strong>⁠Awesome Data Analysis</strong></a> - Data Analysis Resources / <a href="https://github.com/PavelGrigoryevDS/awesome-data-analysis">GitHub</a><br/><strong>Before:</strong> 🌐 <a href="https://github.com/PavelGrigoryevDS/awesome-data-analysis"><strong>⁠Awesome Data Analysis</strong></a> - Data Analysis Resources<br/><strong>After:</strong> 🌐 <a href="https://pavelgrigoryevds.github.io/awesome-data-analysis/"><strong>⁠Awesome Data Analysis</strong></a> - Data Analysis Resources / <a href="https://github.com/PavelGrigoryevDS/awesome-data-analysis">GitHub</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://vnclub.org/">⁠VNClub</a> - Learn Japanese via Visual Novels</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</guid>
+      <link>https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</link>
+      <pubDate>Tue, 01 Dec 2026 15:02:35 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561">157ebec5</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://forums.studentdoctor.net/forums/">⁠Student Doctor Network</a> - Student Doctor Forums</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</guid>
+      <link>https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</link>
+      <pubDate>Mon, 30 Nov 2026 10:58:07 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf">b529e683</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://www.lingotype.app/">⁠Lingotype</a> - Learn Languages via Typing</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</guid>
+      <link>https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</link>
+      <pubDate>Mon, 30 Nov 2026 06:12:15 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249">9999b47d</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[educational] <a href="https://www.projectlumen.app/">⁠Project Lumen</a>, <a href="https://cognito.org/">Cognito</a> or <a href="https://academo.org/">Academo</a> - Interactive Lessons</li>
+<li>[educational] <a href="https://philosophy.hku.hk/think/">⁠Critical Thinking Web</a> - Critical Thinking Skill Tutorials</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://github.com/google-deepmind/mujoco">Mujoco</a>, <a href="https://www.animations.physics.unsw.edu.au/">Physics Animations</a>, <a href="https://ophysics.com/index.html">oPhysics</a> or <a href="https://www.myphysicslab.com/index-en.html">MyPhysicsLab</a> - Physics Simulations / Animations</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</guid>
+      <link>https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</link>
+      <pubDate>Sun, 29 Nov 2026 06:49:17 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5">f8402eed</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[educational] <a href="https://mathnet.mit.edu/">⁠MathNet</a> - Math Equations / Problems</li>
+<li>[educational] <a href="https://carboncost.me/">⁠CarbonCost</a> - Compare Carbon Emission Costs of Everyday Things</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://cut-the-knot.org/">Cut The Knot</a> or <a href="https://mathnet.mit.edu/">⁠MathNet</a> - Math Equations / Problems</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</guid>
+      <link>https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</link>
+      <pubDate>Sat, 28 Nov 2026 06:25:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154">450c6b3d</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/games#wiki_.25B7_word_games"><strong>Word Games</strong></a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</guid>
+      <link>https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</link>
+      <pubDate>Thu, 26 Nov 2026 01:37:14 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08">05305b2a</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://boostertracker.com/">⁠Booster Tracker</a> - SpaceX Booster &amp; Launch Statistics</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://marspedia.org/">Marspedia</a> - Mars Wiki</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
+      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
+      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[educational] <a href="https://frathwiki.com/">⁠FrathWiki</a> - Constructed Language Wiki</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

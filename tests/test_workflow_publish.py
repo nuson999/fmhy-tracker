@@ -36,9 +36,22 @@ def test_link_history_is_rebuilt_published_and_deployed():
     rebuild = monitor.index("python main.py --generate-history")
     assert monitor.index("--backfill-monthly") < rebuild
     assert rebuild < monitor.index("- name: Commit and push last commit SHA")
-    assert "index.html history.html feed.xml monthly_commits.json data/" in monitor
-    assert "cp index.html history.html" in pages
+    published = "index.html history.html feeds.html feeds/ feed.xml"
+    assert f"{published} monthly_commits.json data/" in monitor
+    assert "cp index.html history.html feeds.html feed.xml" in pages
+    assert "cp -r feeds public/feeds" in pages
     assert "cp data/link_history.json public/data/" in pages
+
+
+def test_weekly_summary_is_marked_as_reported_before_it_is_sent():
+    monitor = (ROOT / ".github" / "workflows" / "monitor.yml").read_text(
+        encoding="utf-8"
+    )
+    prepare = monitor.index("weekly_summary --prepare")
+    publish = monitor.index("- name: Commit and push last commit SHA")
+    send = monitor.index("- name: Send weekly Telegram summary")
+    assert monitor.index("--generate-history") < prepare < publish < send
+    assert "if: ${{ steps.weekly.outputs.due == 'true' }}" in monitor[send:]
 
 
 def test_monitor_runs_queue_and_start_from_the_branch_tip():

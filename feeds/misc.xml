@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Misc</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/misc.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>1 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
+      <link>https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</link>
+      <pubDate>Thu, 24 Dec 2026 06:56:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41">cc0ac5be</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://hidescore.com/">⁠HideScore</a> - Spoiler-Free Sports Scores / Highlights</li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[misc] <a href="https://reddit.com/r/udemyfreebies">r/udemyfreebies</a></li>
+<li>[misc] <a href="https://search-22.com/recipe-search-tools">Search-22</a> - Multi-Site Recipe Search</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0604000829e376f001dd98e76adca674b6f349d4</guid>
+      <link>https://github.com/fmhy/edit/commit/0604000829e376f001dd98e76adca674b6f349d4</link>
+      <pubDate>Wed, 23 Dec 2026 07:08:11 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 3 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0604000829e376f001dd98e76adca674b6f349d4">06040008</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://github.com/rarelygoeshere/Awesome-Billionaire-Wealth-Sim">⁠Awesome Billionaire Wealth Simulators</a> - Billionaire Wealth Simulators</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</guid>
+      <link>https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</link>
+      <pubDate>Mon, 21 Dec 2026 06:47:23 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2">8eb852ad</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://www.entertainme.fun/">⁠EntertainMe</a> - Sports Calendars / Schedules</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://bandzz.slatedtv.workers.dev/">Slated</a> or <a href="https://www.entertainme.fun/">⁠EntertainMe</a> - Sports Calendars / Schedules</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f449c6795dc86c291c2d625fea195397ab493c34</guid>
+      <link>https://github.com/fmhy/edit/commit/f449c6795dc86c291c2d625fea195397ab493c34</link>
+      <pubDate>Sat, 19 Dec 2026 13:51:53 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 3 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f449c6795dc86c291c2d625fea195397ab493c34">f449c679</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[misc] ⭐ <a href="https://wealthfolio.app/"><strong>Wealthfolio</strong></a> / <a href="https://x.com/WealthfolioApp">X</a> / <a href="https://discord.gg/WDMCY6aPWK">Discord</a> / <a href="https://github.com/wealthfolio/wealthfolio">GitHub</a>, <a href="https://ghostfol.io/">Ghostfolio</a> / <a href="https://github.com/ghostfolio/ghostfolio">GitHub</a> / <a href="https://github.com/dickwolff/Export-To-Ghostfolio">Export To</a> or <a href="https://www.portfolio-performance.info/en/">Portfolio Performance</a> / <a href="https://github.com/portfolio-performance/portfolio">GitHub</a> - Investment Portfolio Trackers / Management<br/><strong>Before:</strong> <a href="https://wealthfolio.app/">Wealthfolio</a> / <a href="https://x.com/WealthfolioApp">X</a> / <a href="https://discord.gg/WDMCY6aPWK">Discord</a> / <a href="https://github.com/wealthfolio/wealthfolio">GitHub</a>, <a href="https://ghostfol.io/">Ghostfolio</a> / <a href="https://github.com/ghostfolio/ghostfolio">GitHub</a> / <a href="https://github.com/dickwolff/Export-To-Ghostfolio">Export To</a> or <a href="https://www.portfolio-performance.info/en/">Portfolio Performance</a> / <a href="https://github.com/portfolio-performance/portfolio">GitHub</a> - Investment Portfolio Trackers / Management<br/><strong>After:</strong> ⭐ <a href="https://wealthfolio.app/"><strong>Wealthfolio</strong></a> / <a href="https://x.com/WealthfolioApp">X</a> / <a href="https://discord.gg/WDMCY6aPWK">Discord</a> / <a href="https://github.com/wealthfolio/wealthfolio">GitHub</a>, <a href="https://ghostfol.io/">Ghostfolio</a> / <a href="https://github.com/ghostfolio/ghostfolio">GitHub</a> / <a href="https://github.com/dickwolff/Export-To-Ghostfolio">Export To</a> or <a href="https://www.portfolio-performance.info/en/">Portfolio Performance</a> / <a href="https://github.com/portfolio-performance/portfolio">GitHub</a> - Investment Portfolio Trackers / Management</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f</guid>
+      <link>https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f</link>
+      <pubDate>Wed, 16 Dec 2026 12:03:12 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f">e34309ff</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://github.com/punitarani/fli">⁠Fli</a> - Google Flights Search / Comparisons CLI</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</guid>
+      <link>https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</link>
+      <pubDate>Tue, 15 Dec 2026 13:03:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1">1f1000a8</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://a90.com/onlyhumans">⁠OnlyHumans</a> - Interactive Captcha Game</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</guid>
+      <link>https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</link>
+      <pubDate>Mon, 14 Dec 2026 09:17:56 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc">b2074f99</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://github.com/vogler/free-games-claimer">free-games-claimer</a>, <a href="https://github.com/spin311/epic-free-games-claim">Free Game Claimer</a> or <a href="https://github.com/claabs/epicgames-freegames-node">epicgames-freegames-node</a> - Auto-Claim Free Games</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://github.com/vogler/free-games-claimer">Free Games Claimer</a> or <a href="https://github.com/claabs/epicgames-freegames-node">epicgames-freegames-node</a> - Auto-Claim Free Epic, Amazon, and GOG Games</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</guid>
+      <link>https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</link>
+      <pubDate>Sun, 13 Dec 2026 06:27:03 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e">91199630</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://omeg4-dev.github.io/fmhy-android/">FMHY Android</a> - FMHY Android App / <a href="https://github.com/omeg4-dev/fmhy-android">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/omeg4-dev/fmhy-android">FMHY Android</a> - FMHY Android App<br/><strong>After:</strong> <a href="https://omeg4-dev.github.io/fmhy-android/">FMHY Android</a> - FMHY Android App / <a href="https://github.com/omeg4-dev/fmhy-android">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Removed Links (3)</h3>
+<ul>
+<li>[misc] <a href="https://vidhyagen.com/">⁠VidhyaGen</a> - Image / PDF / Text</li>
+<li>[misc] <a href="https://tools.majorgeeks.com/">MajorGeeks Tools</a> - Social Media / Text / Image / Code</li>
+<li>[misc] <a href="https://uselesscertifications.com/">Useless Certifications</a> - Useless Certifications</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</guid>
+      <link>https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</link>
+      <pubDate>Sun, 06 Dec 2026 10:07:27 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff">0f25e604</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://www.avsforum.com/">⁠AVS Forum</a> or <a href="https://www.reddit.com/r/HTBuyingGuides/">⁠r/HTBuyingGuides</a> - Home Theater Communities / Reviews</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://www.reddit.com/r/HTBuyingGuides/">⁠r/HTBuyingGuides</a> - Home Theater Buying Guides</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</guid>
+      <link>https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</link>
+      <pubDate>Sat, 05 Dec 2026 10:30:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b">80e5afb7</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[misc] ⭐ <a href="https://news.kagi.com/"><strong>Kagi News</strong></a> - Aggregator / Summaries / <a href="https://github.com/kagisearch/kite-public">GitHub</a><br/><strong>Before:</strong> <a href="https://news.kagi.com/">Kagi News</a> - Aggregator / Summaries / <a href="https://github.com/kagisearch/kite-public">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://news.kagi.com/"><strong>Kagi News</strong></a> - Aggregator / Summaries / <a href="https://github.com/kagisearch/kite-public">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>4 added, 3 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Added Links (4)</h3>
+<ul>
+<li>[misc] <a href="https://endoverdose.net/courses/">⁠End Overdose</a> - Opioid Overdose Prevention &amp; Response Courses</li>
+<li>[misc] <a href="https://jellykit.site/">⁠Jellykit</a> - Image / Text / Code / PDF</li>
+<li>[misc] <a href="https://www.banner-depot-2000.net/">⁠Banner Depot 2000</a> - 90s-Early 2000s Web Ad Banner Archive</li>
+<li>[misc] <a href="https://blokdust.funputs.com/">⁠BlokDust 2</a> - Build Instruments &amp; Self-Playing Music</li>
+</ul>
+<h3>Updated Links (3)</h3>
+<ul>
+<li>[misc] 🌐 <a href="https://jnv.github.io/lists/"><strong>Lists</strong></a> - List of Lists Index / <a href="https://github.com/jnv/lists">GitHub</a><br/><strong>Before:</strong> 🌐 <a href="https://github.com/jnv/lists"><strong>Lists</strong></a> - List of Lists Index<br/><strong>After:</strong> 🌐 <a href="https://jnv.github.io/lists/"><strong>Lists</strong></a> - List of Lists Index / <a href="https://github.com/jnv/lists">GitHub</a></li>
+<li>[misc] 🌐 <a href="https://swelist.com/"><strong>Summer 2026 Internships</strong></a> - Tech Internships List / <a href="https://swelist.com/">Notifications</a> / <a href="https://github.com/SimplifyJobs/Summer2026-Internships">GitHub</a><br/><strong>Before:</strong> 🌐 <a href="https://github.com/SimplifyJobs/Summer2026-Internships"><strong>Summer 2026 Internships</strong></a> - Tech Internships List / <a href="https://swelist.com/">Notifications</a><br/><strong>After:</strong> 🌐 <a href="https://swelist.com/"><strong>Summer 2026 Internships</strong></a> - Tech Internships List / <a href="https://swelist.com/">Notifications</a> / <a href="https://github.com/SimplifyJobs/Summer2026-Internships">GitHub</a></li>
+<li>[misc] 🌐 <a href="https://theremotefreelancer.com/"><strong>TheRemoteFreelancer</strong></a> - Remote Tech Jobs Index / <a href="https://github.com/engineerapart/TheRemoteFreelancer">GitHub</a><br/><strong>Before:</strong> 🌐 <a href="https://github.com/engineerapart/TheRemoteFreelancer"><strong>TheRemoteFreelancer</strong></a> - Remote Tech Jobs Index<br/><strong>After:</strong> 🌐 <a href="https://theremotefreelancer.com/"><strong>TheRemoteFreelancer</strong></a> - Remote Tech Jobs Index / <a href="https://github.com/engineerapart/TheRemoteFreelancer">GitHub</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://trafficvision.live/">⁠TrafficVision</a> - Live Traffic Cams</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</guid>
+      <link>https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</link>
+      <pubDate>Thu, 03 Dec 2026 07:58:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919">697eeb26</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://residenteviltimelineapp.com/">⁠Resident Evil Timeline App</a> - Resident Evil Franchise Timeline</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://ossinsight.io/">OSS Insight</a> - Project Index</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</guid>
+      <link>https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</link>
+      <pubDate>Wed, 02 Dec 2026 16:51:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be">bbfce7aa</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://dontcallthepolice.com/">Don&#x27;t Call The Police</a> - Alternative Crisis Response / Police Alternatives</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</guid>
+      <link>https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</link>
+      <pubDate>Tue, 01 Dec 2026 15:02:35 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561">157ebec5</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://github.com/YashwanthKamireddi/Skykeep">⁠Skykeep</a> - Use iCloud on Non-Apple Platforms / Windows, Linux, Android</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d</guid>
+      <link>https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d</link>
+      <pubDate>Tue, 01 Dec 2026 08:23:27 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> Dec Update + Updated 12 Pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d">77ccc092</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>Before:</strong> <a href="https://iceout.org/en/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>After:</strong> <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</guid>
+      <link>https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</link>
+      <pubDate>Sat, 28 Nov 2026 06:25:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154">450c6b3d</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[misc] 🌐 <a href="https://awesome.ecosyste.ms/">Awesome List Index</a> / <a href="https://github.com/sindresorhus/awesome">GitHub</a>, <a href="https://github.com/topics/awesome">GitHub Topics</a> / <a href="https://github.com/topics/awesome-list">2</a> - All Awesome Lists<br/><strong>Before:</strong> 🌐 <a href="https://github.com/sindresorhus/awesome">Awesome List Index</a>, <a href="https://github.com/topics/awesome">GitHub Topics</a> / <a href="https://github.com/topics/awesome-list">2</a> - All Awesome Lists<br/><strong>After:</strong> 🌐 <a href="https://awesome.ecosyste.ms/">Awesome List Index</a> / <a href="https://github.com/sindresorhus/awesome">GitHub</a>, <a href="https://github.com/topics/awesome">GitHub Topics</a> / <a href="https://github.com/topics/awesome-list">2</a> - All Awesome Lists</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</guid>
+      <link>https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</link>
+      <pubDate>Thu, 26 Nov 2026 01:37:14 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08">05305b2a</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://openpsychometrics.org/">⁠OpenPsychometrics</a> - Interactive Personality Tests</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
+      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
+      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[misc] <a href="https://shapefinder.cc/">⁠Mouse Finder</a> - Interactive Mouse Hand Matching Tool</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[misc] ⭐ <a href="https://www.diffordsguide.com/"><strong>⁠Difford&#x27;s Guide</strong></a> - Cocktail Recipe Guide<br/><strong>Before:</strong> <a href="https://www.diffordsguide.com/">⁠Difford&#x27;s Guide</a> - Cocktail Recipe Guide<br/><strong>After:</strong> ⭐ <a href="https://www.diffordsguide.com/"><strong>⁠Difford&#x27;s Guide</strong></a> - Cocktail Recipe Guide</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

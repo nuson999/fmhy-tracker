@@ -467,3 +467,25 @@ test("dashboard rows link to history only when the link has one", () => {
   assert.equal(href({ link: "* **Note** - text", source: "video" }), "");
   assert.equal(href({ link: "* ↪️ **[Anime](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video)**", source: "video" }), "");
 });
+
+test("last visit marks commits that landed since, and survives reloads", () => {
+  const old = { ...commit("a", [link("old")]), date: "2026-09-01T00:00:00Z" };
+  // Written before the last visit but landed after it.
+  const late = { ...commit("b", [link("late")]), date: "2026-08-01T00:00:00Z", committed: "2026-09-20T00:00:00Z" };
+  const a = app({ commits: [old, late] });
+  a.run("var saved = null; readPreference = () => saved; writePreference = (key, value) => { saved = value; }");
+  const visit = (commits, now) => a.run(`startVisit(${JSON.stringify(commits)}, ${now})`);
+  const hour = 3600000;
+  assert.equal(visit([old], 1000), null);
+  assert.equal(visit([old], 2000), null);
+  const since = visit([late, old], 2000 + hour);
+  assert.deepEqual({ ...since }, { seen: Date.parse(old.date), at: 2000 });
+  assert.deepEqual({ ...visit([late, old], 2000 + hour + 60000) }, { ...since });
+  a.run(`state.lastVisit = ${JSON.stringify(since)}; renderCommits()`);
+  assert.equal((a.element("commits-container").innerHTML.match(/Since your last visit/g) || []).length, 1);
+  assert.match(a.element("visit-summary").textContent, /^1 change here since your last visit on /);
+  a.run(`state.lastVisit = ${JSON.stringify(visit([late, old], 9 * hour))}; renderCommits()`);
+  assert.match(a.element("visit-summary").textContent, /^Nothing new here/);
+  a.run('saved = "broken"');
+  assert.equal(visit([old], 20 * hour), null);
+});

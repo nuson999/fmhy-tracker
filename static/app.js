@@ -135,6 +135,7 @@ const state = {
   currentFilter: "all",
   showOnlyStarred: readPreference("fmhy-show-starred") === "true",
   showMinor: readPreference("fmhy-show-minor") === "true",
+  lastVisit: null,
   currentPage: 1,
   itemsPerPage: 50,
   searchQuery: "",
@@ -146,6 +147,44 @@ const state = {
   monthlyData: null,
   monthlyLoading: false,
 };
+
+// "Since your last visit" lives only in this browser. Commits count as new when
+// they landed after the newest one seen last time; landing order is exact, while
+// the author's date can be older than changes already seen.
+const VISIT_KEY = "fmhy-last-visit";
+// Reloads and new tabs within this time are still the same visit.
+const VISIT_GAP_MS = 30 * 60 * 1000;
+const landedAt = (commit) => Date.parse(commit.committed || commit.date) || 0;
+
+function startVisit(commits, now = Date.now()) {
+  const newest = commits.reduce((max, commit) => Math.max(max, landedAt(commit)), 0);
+  let saved = null;
+  try {
+    saved = JSON.parse(readPreference(VISIT_KEY));
+  } catch {
+    /* Unreadable: treat as a first visit. */
+  }
+  const valid = saved && [saved.seen, saved.at].every(Number.isFinite);
+  const sameVisit = valid && now - saved.at < VISIT_GAP_MS;
+  // `since` is what this visit compares with: null on a first visit.
+  const since = !valid ? null : sameVisit ? saved.since ?? null : { seen: saved.seen, at: saved.at };
+  const seen = Math.max(newest, valid ? saved.seen : 0);
+  writePreference(VISIT_KEY, JSON.stringify({ seen, at: now, since }));
+  return since;
+}
+const isUnseen = (commit) => Boolean(state.lastVisit) && landedAt(commit) > state.lastVisit.seen;
+
+function updateVisitSummary() {
+  const summary = document.getElementById("visit-summary");
+  if (!summary) return;
+  summary.hidden = !state.lastVisit;
+  if (!state.lastVisit) return;
+  const count = matchingRows().filter((row) => isUnseen(row.commit)).length;
+  const day = commitDateFormatter.format(new Date(state.lastVisit.at));
+  summary.textContent = count
+    ? `${count} ${count === 1 ? "change" : "changes"} here since your last visit on ${day}`
+    : `Nothing new here since your last visit on ${day}`;
+}
 
 // Reflect the active filters in the URL query string so a filtered view can
 // be shared or reloaded. Uses replaceState to avoid flooding the history.
@@ -741,6 +780,7 @@ function renderCommit(commit) {
       <div class="commit-header">
         <h3 class="commit-date"><time datetime="${escapeAttribute(commit.date)}" title="${escapeAttribute(formatFullDate(commit.date))}">${escapeHtml(formatCommitDate(commit.date))}</time></h3>
         <span class="commit-sha">${shaLink}</span>
+        ${isUnseen(commit) ? '<span class="link-badge visit-badge">Since your last visit</span>' : ""}
         <span class="commit-message">${escapeHtml(commitMessage)}</span>
       </div>
       ${addedHtml}
@@ -947,6 +987,7 @@ function renderCommits({ syncUrl = true } = {}) {
   if (!container || !window.fmhyData) return;
   const focusedCategory = document.activeElement?.dataset?.category;
   updateSummaryStats();
+  updateVisitSummary();
   renderCategoryFilters();
   if (focusedCategory) {
     [...document.querySelectorAll(".category-btn")]
@@ -1058,6 +1099,7 @@ function refreshRelativeTimes() {
 // Initialize the application
 function init(data) {
   window.fmhyData = data;
+  state.lastVisit = startVisit(data.commits);
 
   // Restore history and its page together, after the archive has loaded.
   const restoreHistory = new URLSearchParams(window.location.search).get('history') === '1';

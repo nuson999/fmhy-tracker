@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Storage</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/storage.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
+      <link>https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</link>
+      <pubDate>Thu, 24 Dec 2026 06:56:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41">cc0ac5be</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[storage] ⭐ <a href="https://coursevania.com/"><strong>Coursevania</strong></a> / <a href="https://t.me/Coursevania">Telegram</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de</guid>
+      <link>https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de</link>
+      <pubDate>Sat, 19 Dec 2026 13:01:48 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de">b0641549</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[storage] <a href="https://textplus.com/en/">⁠TextPlus</a> or <a href="https://www.talkatone.com/">⁠Talkatone</a> - SMS Verification Mobile Apps</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</guid>
+      <link>https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</link>
+      <pubDate>Thu, 17 Dec 2026 05:30:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521">db6a556e</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[storage] <a href="https://internet-archival.xyz/">⁠Internet Archival Bot</a> - Discord Internet Archival Bot / <a href="https://discord.gg/gzdhhZSmhm">Discord</a> / <a href="https://github.com/Pendonym/Internet-Archival-Bot">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[storage] <a href="https://retrogameslib.com/">Retro Games Library</a> -</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>4 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
+      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
+      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
+<h3>Removed Links (4)</h3>
+<ul>
+<li>[storage] &lt;https://librarygenesis.net/&gt; - site list</li>
+<li>[storage] &lt;https://libgen.li/&gt; - clone</li>
+<li>[storage] &lt;https://libgen.la/&gt; - clone</li>
+<li>[storage] &lt;https://rentry.co/m2hkqhwb&gt; - Differences between the mirrors</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Social Media Tools</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/social-media-tools.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
+      <link>https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</link>
+      <pubDate>Thu, 24 Dec 2026 06:56:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41">cc0ac5be</a></p>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://steambase.io/tools/steam-discord-bot">Steambase Bot</a> - Steam Insights Bot</li>
+<li>[social-media-tools] <a href="https://fedidb.org/">FediDB</a> - Network Statistics</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845</guid>
+      <link>https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845</link>
+      <pubDate>Wed, 23 Dec 2026 06:02:41 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845">31382ceb</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[social-media-tools] ⭐ <a href="https://github.com/AdguardTeam/AdGuardExtra"><strong>AdGuard Extra</strong></a> - Twitch Adblocker / Userscript Works Best</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://github.com/ryanbr/TwitchAdSolutions#scripts">VAFT Script</a> - Twitch Adblocker<br/><strong>Before:</strong> ⭐ <a href="https://github.com/ryanbr/TwitchAdSolutions#scripts"><strong>VAFT Script</strong></a> - Twitch Adblocker<br/><strong>After:</strong> <a href="https://github.com/ryanbr/TwitchAdSolutions#scripts">VAFT Script</a> - Twitch Adblocker</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846</guid>
+      <link>https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846</link>
+      <pubDate>Tue, 22 Dec 2026 04:27:12 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846">919d73d4</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://replugged.dev/">Replugged</a> - Discord Client Mod / <a href="https://discord.gg/HnYFUhv4x4">Discord</a> / <a href="https://github.com/replugged-org/replugged">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</guid>
+      <link>https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</link>
+      <pubDate>Mon, 21 Dec 2026 06:47:23 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2">8eb852ad</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://kittygr.am/">KittyGram</a>, <a href="https://kg.meowing.de">2</a> / <a href="http://instab6cpzrbczpkrvjj3gutly5qx3o2xzpyhlmtwthtzjmjw4tppvad.onion/">.onion</a> / <a href="https://codeberg.org/irelephant/kittygram">Source Code</a>, <a href="https://dumpor.io/">Dumpor</a>, <a href="https://anonyig.com/">anonyig</a> or <a href="https://imginn.com">Imginn</a> - Instagram Frontends / Viewers<br/><strong>Before:</strong> <a href="https://kittygram.irelephant.net/">KittyGram</a>, <a href="https://kg.meowing.de">2</a> / <a href="http://instab6cpzrbczpkrvjj3gutly5qx3o2xzpyhlmtwthtzjmjw4tppvad.onion/">.onion</a> / <a href="https://codeberg.org/irelephant/kittygram">Source Code</a>, <a href="https://dumpor.io/">Dumpor</a>, <a href="https://anonyig.com/">anonyig</a> or <a href="https://imginn.com">Imginn</a> - Instagram Frontends / Viewers<br/><strong>After:</strong> <a href="https://kittygr.am/">KittyGram</a>, <a href="https://kg.meowing.de">2</a> / <a href="http://instab6cpzrbczpkrvjj3gutly5qx3o2xzpyhlmtwthtzjmjw4tppvad.onion/">.onion</a> / <a href="https://codeberg.org/irelephant/kittygram">Source Code</a>, <a href="https://dumpor.io/">Dumpor</a>, <a href="https://anonyig.com/">anonyig</a> or <a href="https://imginn.com">Imginn</a> - Instagram Frontends / Viewers</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</guid>
+      <link>https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</link>
+      <pubDate>Fri, 18 Dec 2026 06:59:55 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472">1562f5ef</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] ⭐ <a href="https://github.com/AdguardTeam/AdGuardExtra"><strong>AdGuard Extra</strong></a> - Twitch Adblocker / Userscript Works Best</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</guid>
+      <link>https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</link>
+      <pubDate>Thu, 17 Dec 2026 05:30:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521">db6a556e</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://internet-archival.xyz/">⁠Internet Archival Bot</a> - Discord Internet Archival Bot / <a href="https://discord.gg/gzdhhZSmhm">Discord</a> / <a href="https://github.com/Pendonym/Internet-Archival-Bot">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</guid>
+      <link>https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</link>
+      <pubDate>Tue, 15 Dec 2026 13:03:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1">1f1000a8</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://peekvoya.com/">⁠PeekVoya</a> - Facebook Viewer</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831</guid>
+      <link>https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831</link>
+      <pubDate>Sat, 12 Dec 2026 08:33:33 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 5 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831">9e3df527</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://facebookwithoutaccount.com/">⁠Facebook Without Account</a> - Facebook Viewer</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://holodex.net/">⁠Holodex</a> - VTuber Stream Tracker + Multi-View Player</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f</guid>
+      <link>https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f</link>
+      <pubDate>Thu, 10 Dec 2026 15:39:30 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f">c5b3faaa</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://facebookwithoutaccount.com/">⁠Facebook Without Account</a> - Facebook Viewer</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://github.com/Angel2mp3/Pinterest-Power-Menu">⁠Pinterest Power Menu</a> - Pinterest Improvement Script</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/d0bcd49fafe9a4638f87bc265cf87325de570c1f</guid>
+      <link>https://github.com/fmhy/edit/commit/d0bcd49fafe9a4638f87bc265cf87325de570c1f</link>
+      <pubDate>Wed, 09 Dec 2026 04:41:45 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/d0bcd49fafe9a4638f87bc265cf87325de570c1f">d0bcd49f</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://www.bsbsb.top/">BilibiliSponsorBlock</a> - Skip Sponsored Bilibili Ads / <a href="https://github.com/hanydd/BilibiliSponsorBlock">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</guid>
+      <link>https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</link>
+      <pubDate>Mon, 07 Dec 2026 14:42:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190">f3542c54</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://western.social/">western.social</a> - User Search</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</guid>
+      <link>https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</link>
+      <pubDate>Sat, 05 Dec 2026 10:30:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b">80e5afb7</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[social-media-tools] ⭐ <a href="https://opentubex.org/"><strong>⁠OpenTubeX</strong></a> / <a href="https://github.com/OpenTubeX/OpenTubeX">GitHub</a>, <a href="https://freetubeapp.io/"><strong>FreeTube</strong></a> / <a href="https://github.com/FreeTubeApp/FreeTube">GitHub</a> or <a href="https://github.com/Flow-Tube/Flow-Desktop">Flow Desktop</a> - Desktop YouTube Apps</li>
+<li>[social-media-tools] <a href="https://bskyviewer.app/">BskyViewer</a> - ⁠Bluesky Viewer</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] ⭐ <a href="https://freetubeapp.io/"><strong>FreeTube</strong></a> / <a href="https://github.com/FreeTubeApp/FreeTube">GitHub</a>, <a href="https://opentubex.org/">⁠OpenTubeX</a> / <a href="https://github.com/OpenTubeX/OpenTubeX">GitHub</a> or <a href="https://github.com/Flow-Tube/Flow-Desktop">Flow Desktop</a> - Desktop YouTube Apps</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://greasyfork.org/scripts/603961">⁠Reddit Profile Archive Tools</a> - Add Archive Site Dropdown to Profiles</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[social-media-tools] ⭐ <a href="https://tw1tter.com/"><strong>Nitter</strong></a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers<br/><strong>Before:</strong> ⭐ <a href="https://funkstelle.hoffnungfuerdiezukunft.net/"><strong>Nitter</strong></a>, <a href="https://tw1tter.com/">2</a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers<br/><strong>After:</strong> ⭐ <a href="https://tw1tter.com/"><strong>Nitter</strong></a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</guid>
+      <link>https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</link>
+      <pubDate>Thu, 03 Dec 2026 07:58:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919">697eeb26</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[social-media-tools] ⭐ <a href="https://libredirect.manerakai.com/"><strong>LibRedirect</strong></a> / <a href="https://github.com/libredirect/browser_extension">GitHub</a>, <a href="https://github.com/libreom/predirect">Predirect</a> or <a href="https://openuserjs.org/scripts/sjehuda/Proxy_Redirect">Proxy Redirect</a> - Frontend Redirect Extensions<br/><strong>Before:</strong> ⭐ <a href="https://github.com/libredirect/browser_extension"><strong>LibRedirect</strong></a>, <a href="https://github.com/libreom/predirect">Predirect</a> or <a href="https://openuserjs.org/scripts/sjehuda/Proxy_Redirect">Proxy Redirect</a> - Frontend Redirect Extensions<br/><strong>After:</strong> ⭐ <a href="https://libredirect.manerakai.com/"><strong>LibRedirect</strong></a> / <a href="https://github.com/libredirect/browser_extension">GitHub</a>, <a href="https://github.com/libreom/predirect">Predirect</a> or <a href="https://openuserjs.org/scripts/sjehuda/Proxy_Redirect">Proxy Redirect</a> - Frontend Redirect Extensions</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</guid>
+      <link>https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</link>
+      <pubDate>Wed, 02 Dec 2026 16:51:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be">bbfce7aa</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://www.pigeonduck.com/">⁠Pigeonduck</a> - YouTube Frontend / <a href="https://discord.gg/6zd5n37XQA">Discord</a></li>
+<li>[social-media-tools] <a href="https://youtube-playlist-length-calculator.onrender.com/">Length Checker</a> - Playlist Length Checkers</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://ytplaylist-len.sharats.dev/">YT Playlist Length</a> or <a href="https://youtube-playlist-length-calculator.onrender.com/">Length Checker</a> - Playlist Length Checkers</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</guid>
+      <link>https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</link>
+      <pubDate>Tue, 01 Dec 2026 04:42:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c">6974b665</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://github.com/Michele0303/tiktok-live-recorder">⁠TikTok Live Recorder</a> - Record TikTok Live Streams</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</guid>
+      <link>https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</link>
+      <pubDate>Mon, 30 Nov 2026 06:12:15 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249">9999b47d</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[social-media-tools] ⭐ <a href="https://funkstelle.hoffnungfuerdiezukunft.net/"><strong>Nitter</strong></a>, <a href="https://tw1tter.com/">2</a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers<br/><strong>Before:</strong> ⭐ <a href="https://nr.evilasswebsite.com/"><strong>Nitter</strong></a>, <a href="https://funkstelle.hoffnungfuerdiezukunft.net/">2</a>, <a href="https://tw1tter.com/">3</a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers<br/><strong>After:</strong> ⭐ <a href="https://funkstelle.hoffnungfuerdiezukunft.net/"><strong>Nitter</strong></a>, <a href="https://tw1tter.com/">2</a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers</li>
+<li>[social-media-tools] <a href="https://www.sky-follower-bridge.dev/">Follower Bridge</a> - Import Following from Twitter/X / <a href="https://github.com/kawamataryo/sky-follower-bridge">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/kawamataryo/sky-follower-bridge">Follower Bridge</a> - Import Following from Twitter/X<br/><strong>After:</strong> <a href="https://www.sky-follower-bridge.dev/">Follower Bridge</a> - Import Following from Twitter/X / <a href="https://github.com/kawamataryo/sky-follower-bridge">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</guid>
+      <link>https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</link>
+      <pubDate>Sun, 29 Nov 2026 06:49:17 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5">f8402eed</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://lurkology.com/">Lurkology</a> - Twitch Chat History / Logs</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://tv.supa.sh/logs">⁠Twitch Logs</a> - Twitch Chat History / Logs</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</guid>
+      <link>https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</link>
+      <pubDate>Thu, 26 Nov 2026 01:37:14 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08">05305b2a</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://twitchunblock-web.pages.dev/">⁠TwitchUnblock</a> - Twitch Frontend / Web / <a href="https://github.com/MXFia19/TwitchUnblock-Web">GitHub</a><br/><strong>Before:</strong> <a href="https://test2-fawn-eta.vercel.app/">⁠TwitchUnblock</a> - Twitch Frontend / Web / <a href="https://github.com/MXFia19/TwitchUnblock-Web">GitHub</a><br/><strong>After:</strong> <a href="https://twitchunblock-web.pages.dev/">⁠TwitchUnblock</a> - Twitch Frontend / Web / <a href="https://github.com/MXFia19/TwitchUnblock-Web">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
+      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
+      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://playlist-randomizer.com/">Playlist Randomizer</a> - YouTube Playlist Randomizer</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

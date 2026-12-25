@@ -56,7 +56,9 @@ def test_listed_sites_skips_mirrors_extras_and_wiki_pointers():
         "[Beta](https://b.example) or [Gamma](https://c.example) - TV / "
         "[Discord](https://discord.gg/x) / [Delta](https://d.example)"
     )
-    assert [name for name, _ in listed_sites(line)] == ["Alpha", "Beta", "Gamma"]
+    assert [s.name for s in listed_sites(line)] == ["Alpha", "Beta", "Gamma"]
+    feature = "* [Alpha](https://a.example) / [Dark Theme](https://t.example)"
+    assert [s.name for s in listed_sites(feature)] == ["Alpha"]
     pointer = "* ↪️ **[Anime](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video)**"
     assert listed_sites(pointer) == []
     assert listed_sites("* **Note** - Use an adblocker.") == []
@@ -105,6 +107,28 @@ def test_star_changes_are_events_but_a_star_on_arrival_is_not():
     starred = ("video", "* ⭐ **[Alpha](https://alpha.example/)** - Movies")
     history = replay(commit(1, [starred]), commit(2, [ALPHA], [starred]))
     assert kinds(history.sites[0]) == "an"
+
+
+def test_swapping_two_sites_in_one_line_is_not_a_removal():
+    """fmhy/edit, December 2026: the second site was read as part of the first."""
+    gddp = "**[GDDP](https://gddp.pro/)** / [Discord](https://discord.gg/gddp)"
+    ladder = (
+        "**[GD Demon Ladder](https://gdladder.com/)** / "
+        "[Discord](https://discord.gg/gddl)"
+    )
+    before = ("gaming-tools", f"* ⭐ {gddp} or {ladder} - Practice")
+    after = ("gaming-tools", f"* ⭐ {ladder} or {gddp} - Practice")
+    history = replay(commit(1, [before]), commit(2, [after], [before]))
+    assert [(s["names"][-1], kinds(s), s["starred"]) for s in history.sites] == [
+        ("GDDP", "a", True),
+        ("GD Demon Ladder", "a", True),
+    ]
+
+
+def test_only_bold_sites_of_a_starred_line_are_starred():
+    line = "* ⭐ **[Alpha](https://a.example)**, **[Beta](https://b.example)** or [C](https://c.example)"
+    history = replay(commit(1, [("video", line)]))
+    assert [site["starred"] for site in history.sites] == [True, True, False]
 
 
 def test_reused_address_does_not_show_two_sites_as_listed():

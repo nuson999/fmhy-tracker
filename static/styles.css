@@ -1054,6 +1054,18 @@ header h1 {
   white-space: nowrap;
 }
 
+.visit-summary {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--md-text-secondary);
+  font-size: 0.875rem;
+}
+
+.visit-badge {
+  color: var(--md-primary);
+  border: 1px solid currentColor;
+}
+
 .commit {
   animation: none;
   padding: 16px 0;
@@ -1724,4 +1736,15 @@ a:focus-visible,
 .theme-selector:focus-within {
   outline: 2px solid var(--md-primary);
   outline-offset: 2px;
+}
+
+/* RSS feeds page */
+
+.feed-list {
+  padding-left: 20px;
+  line-height: 2;
+}
+
+.feed-columns {
+  columns: 12rem;
 }

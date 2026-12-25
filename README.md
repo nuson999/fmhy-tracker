@@ -21,6 +21,7 @@ It's particularly useful for staying up-to-date with new resources added to the 
 - Provides clear output of changes with commit messages
 - Generates RSS 2.0 feed for tracking changes
 - RSS feed includes all commits with detailed link changes
+- Separate feeds for major changes and for each category
 - Autodiscovery support for RSS readers
 - Link history page: search every site listed since August 2024 and see when it was added, moved, starred or removed
 - Optional Telegram notification when starred (⭐ or 🌟) links are added, updated or removed
@@ -118,6 +119,10 @@ The tracker automatically generates an RSS 2.0 feed at `feed.xml`.
 - The feed keeps the last 30 days of commits up to about 512 KB (roughly 2–3 weeks at the usual pace);
   past that the oldest commits drop off, because readers download the whole file on every check
 
+**Smaller feeds:** `feeds/major.xml` holds major changes only, and `feeds/<category>.xml` the major
+changes of one category (`feeds/video.xml`, `feeds/ai.xml`, ...), with the same 30 days and size limit.
+`feeds.html`, behind the dashboard's RSS icon, lists them all. A category without news keeps its feed.
+
 **Using the feed:**
 
 - Subscribe in your favorite RSS reader (Feedly, NewsBlur, etc.)
@@ -163,6 +168,12 @@ edits stay on the dashboard. The message notes links that gained or lost their s
 the previous URL when it changed. Each entry carries only its main URL; other links on the line
 (mirrors, GitHub, Discord and the like) appear as plain labels. Commits shown only to fill the dashboard are ignored, so nothing is
 sent when a run finds no new starred changes.
+
+Once a week, the first run after Sunday (UTC) also posts a summary of the finished week: how many sites
+were new, moved to a new address or were removed, which gained or lost a star, and which starred entries
+were removed (by name only, without their address). It compares the wiki at the start and end of the week,
+so changes undone in between don't count. `data/weekly_summary.json` records the last reported week
+before the message is sent: a retried run can't post twice, and a failed send is not repeated.
 
 Setup:
 
@@ -232,6 +243,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Expanded change details survive filtering and page navigation during the current visit.
 - The “Historical” toggle sits above the list, opposite the update time; its accessible name gives the archive's month. Month history is merged with recent commits and loaded only on request. Failed requests offer Retry.
 - The “Minor” switch beside it adds updates that only touch secondary links or the description. It is off by default, its count follows the other filters, the choice is remembered and shared as `minor` in the URL, and an empty list offers to show the minor updates it hides.
+- On a return visit, commits that landed since the last one carry a “Since your last visit” badge and a line above the list counts the matching changes. The last visit is stored only in the browser; page loads less than 30 minutes apart count as one visit.
 - When a month ends, its commits move to `data/archive/YYYY-MM.json` and the month file starts over; the RSS feed and the link history read both.
 - “History” on a row, “All link history” beside the update time and an empty search result lead to `history.html`, which loads its own script and data only there.
 - The generator embeds the available archive month before download. Filters reset through their own controls (the All chip, All categories, the search clear button); there is no separate clear-all button or result count.

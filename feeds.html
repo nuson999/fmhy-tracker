@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RSS feeds - FMHY Tracker</title>
+    <meta
+      name="description"
+      content="RSS feeds of changes in the FMHY wiki: everything, major changes only, or one category."
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./favicon_io/favicon-32x32.png"
+    />
+    <script>
+      try {
+        var theme = localStorage.getItem("fmhy-theme") || "auto";
+      } catch (_) {
+        theme = "auto";
+      }
+      document.documentElement.dataset.theme =
+        theme === "auto"
+          ? matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light"
+          : theme;
+    </script>
+    <link rel="stylesheet" href="static/dist/styles.3f1844896b8d7669.css" />
+  </head>
+  <body>
+    <header role="banner">
+      <h1>RSS feeds</h1>
+      <a href="./">← Latest changes</a>
+    </header>
+    <main>
+      <p>Copy a feed's address into your RSS reader.</p>
+      <ul class="feed-list">
+        <li><a href="./feed.xml">All changes</a>, minor ones included</li>
+        <li>
+          <a href="./feeds/major.xml">Major changes</a>: links added, removed or
+          moved to a new address, and stars gained or lost
+        </li>
+      </ul>
+      <h2>Major changes in one category</h2>
+      <ul class="feed-list feed-columns">
+        <li><a href="./feeds/ai.xml">AI</a></li>
+        <li><a href="./feeds/audio.xml">Audio</a></li>
+        <li><a href="./feeds/beginners-guide.xml">Beginners Guide</a></li>
+        <li><a href="./feeds/developer-tools.xml">Developer Tools</a></li>
+        <li><a href="./feeds/downloading.xml">Downloading</a></li>
+        <li><a href="./feeds/educational.xml">Educational</a></li>
+        <li><a href="./feeds/file-tools.xml">File Tools</a></li>
+        <li><a href="./feeds/gaming.xml">Gaming</a></li>
+        <li><a href="./feeds/gaming-tools.xml">Gaming Tools</a></li>
+        <li><a href="./feeds/image-tools.xml">Image Tools</a></li>
+        <li><a href="./feeds/internet-tools.xml">Internet Tools</a></li>
+        <li><a href="./feeds/linux-macos.xml">Linux / macOS</a></li>
+        <li><a href="./feeds/misc.xml">Misc</a></li>
+        <li><a href="./feeds/mobile.xml">Mobile</a></li>
+        <li><a href="./feeds/non-english.xml">Non English</a></li>
+        <li><a href="./feeds/privacy.xml">Privacy</a></li>
+        <li><a href="./feeds/reading.xml">Reading</a></li>
+        <li><a href="./feeds/social-media-tools.xml">Social Media Tools</a></li>
+        <li><a href="./feeds/storage.xml">Storage</a></li>
+        <li><a href="./feeds/system-tools.xml">System Tools</a></li>
+        <li><a href="./feeds/text-tools.xml">Text Tools</a></li>
+        <li><a href="./feeds/torrenting.xml">Torrenting</a></li>
+        <li><a href="./feeds/unsafe.xml">Unsafe</a></li>
+        <li><a href="./feeds/video.xml">Video</a></li>
+        <li><a href="./feeds/video-tools.xml">Video Tools</a></li>
+      </ul>
+    </main>
+  </body>
+</html>

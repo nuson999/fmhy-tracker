@@ -47,10 +47,11 @@ jobs:
             exit 1
           fi
           mkdir -p public
-          cp index.html history.html feed.xml fmhy_data.json monthly_commits.json public/
+          cp index.html history.html feeds.html feed.xml fmhy_data.json monthly_commits.json public/
           mkdir -p public/data
           cp data/link_history.json public/data/
           cp -r favicon_io public/favicon_io
+          cp -r feeds public/feeds
           cp -r static public/static
           printf '{"requested_sha":"%s","deployed_sha":"%s"}\n' \
             "$EXPECTED_SHA" "$DEPLOYED_SHA" > public/deployment-revision.json

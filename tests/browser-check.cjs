@@ -40,7 +40,31 @@ async function checkHistory(page) {
   await page.locator('.link').first().waitFor();
   assert.match(page.url(), /link=/);
   assert.equal(await page.locator('.history-name').first().textContent(), title);
-  await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
+  await page.goto('http://fmhy.test/feeds.html');
+  for (const href of await page.locator('main a').evaluateAll(links => links.map(link => link.getAttribute('href')))) {
+    assert.equal(fs.existsSync(path.join(root, href)), true, `${href} is missing`);
+  }
+  for (const [theme, width] of [['dark', 375], ['light', 320]]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.emulateMedia({ colorScheme: theme, reducedMotion: 'reduce' });
+    await page.goto('http://fmhy.test/feeds.html');
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `feeds overflow at ${width}`);
+    await assertTextContrast(page, `feeds ${theme} ${width}`);
+    await page.screenshot({ path: path.join(output, `after-feeds-${theme}-${width}.png`) });
+    // A returning visitor: everything that landed after the third newest commit is marked.
+    await page.goto('http://fmhy.test/?starred=0');
+    await page.evaluate(() => {
+      const landed = window.fmhyData.commits.map(landedAt).sort((a, b) => b - a);
+      localStorage.setItem('fmhy-last-visit', JSON.stringify({ seen: landed[2], at: landed[2], since: null }));
+    });
+    await page.reload();
+    await page.locator('.visit-badge').first().waitFor();
+    assert.match(await page.locator('#visit-summary').textContent(), /\d+ changes? here since your last visit/);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `visit marks overflow at ${width}`);
+    await assertTextContrast(page, `visit ${theme} ${width}`);
+    await page.screenshot({ path: path.join(output, `after-visit-${theme}-${width}.png`) });
+    await page.evaluate(() => localStorage.clear());
+  }
 }
 
 (async () => {

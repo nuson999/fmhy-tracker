@@ -448,8 +448,11 @@ def test_dashboard_links_work_under_github_pages_project_path(temp_directory):
         if attributes.get("class") == "header-rss"
         or attributes.get("type") == "application/rss+xml"
     ]
-    assert len(rss_links) == 2
-    assert all(urljoin(base, href) == base + "feed.xml" for href in rss_links)
+    assert [urljoin(base, href) for href in rss_links] == [
+        base + "feed.xml",
+        base + "feeds/major.xml",
+        base + "feeds.html",
+    ]
     for _, attributes in parser.links:
         href = attributes.get("href", "")
         if "favicon_io" in href:
@@ -544,3 +547,21 @@ def test_history_page_is_generated_and_kept_out_of_search_engines(temp_directory
     )
     assert len(assets) == 3
     assert all((temp_directory / asset).is_file() for asset in assets)
+
+
+def test_feeds_page_lists_every_category_feed(temp_directory):
+    folder = temp_directory / "feeds"
+    folder.mkdir()
+    for name in ("major", "video", "linux-macos"):
+        (folder / f"{name}.xml").write_text("<rss/>")
+    HTMLGenerator().generate({"commits": []}, str(temp_directory / "index.html"))
+
+    page = (temp_directory / "feeds.html").read_text(encoding="utf-8")
+    assert "{{" not in page
+    assert re.findall(r'href="\./(feed[^"]*\.xml)"', page) == [
+        "feed.xml",
+        "feeds/major.xml",
+        "feeds/linux-macos.xml",
+        "feeds/video.xml",
+    ]
+    assert "Linux / macOS" in page

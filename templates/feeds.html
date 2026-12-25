@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RSS feeds - FMHY Tracker</title>
+    <meta
+      name="description"
+      content="RSS feeds of changes in the FMHY wiki: everything, major changes only, or one category."
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./favicon_io/favicon-32x32.png"
+    />
+    <script>
+      try {
+        var theme = localStorage.getItem("fmhy-theme") || "auto";
+      } catch (_) {
+        theme = "auto";
+      }
+      document.documentElement.dataset.theme =
+        theme === "auto"
+          ? matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light"
+          : theme;
+    </script>
+    <link rel="stylesheet" href="{{ css_url }}" />
+  </head>
+  <body>
+    <header role="banner">
+      <h1>RSS feeds</h1>
+      <a href="./">← Latest changes</a>
+    </header>
+    <main>
+      <p>Copy a feed's address into your RSS reader.</p>
+      <ul class="feed-list">
+        <li><a href="./feed.xml">All changes</a>, minor ones included</li>
+        <li>
+          <a href="./feeds/major.xml">Major changes</a>: links added, removed or
+          moved to a new address, and stars gained or lost
+        </li>
+      </ul>
+      <h2>Major changes in one category</h2>
+      <ul class="feed-list feed-columns">
+{{ category_feeds }}
+      </ul>
+    </main>
+  </body>
+</html>

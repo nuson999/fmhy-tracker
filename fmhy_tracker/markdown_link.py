@@ -1,6 +1,7 @@
 """Read names and URLs out of one FMHY wiki line."""
 
 import re
+from typing import NamedTuple
 
 from .change_level import STAR_TOKENS
 
@@ -51,11 +52,19 @@ def parse_markdown_link(markdown_link: str) -> dict[str, str]:
     }
 
 
-def listed_sites(line: str) -> list[tuple[str, str]]:
-    """The sites a line lists, main one first, as (name, url).
+class ListedSite(NamedTuple):
+    name: str
+    url: str
+    # In a starred line, FMHY sets the sites the star is for in bold.
+    bold: bool
 
-    `[A](..), [2](..) or [B](..) - text / [Discord](..)` lists A and B: numbered
-    mirrors and everything after the first " - " or " / " belong to those sites.
+
+def listed_sites(line: str) -> list[ListedSite]:
+    """The sites a line lists, main one first.
+
+    `[A](..), [2](..) / [Discord](..) or [B](..) / [GitHub](..) - text` lists A
+    and B. Numbered mirrors and extras such as Discord belong to the site before
+    them. The list ends at " - ", or at a " / " that starts anything else.
     """
     if "↪" in line:
         return []
@@ -67,19 +76,24 @@ def listed_sites(line: str) -> list[tuple[str, str]]:
         or name.lower() in ("note", "notes")
     ):
         return []
-    sites = [(name, main["url"])]
+    sites = [ListedSite(name, main["url"], True)]
     end = 0
     for index, match in enumerate(MARKDOWN_LINK.finditer(line)):
         between = line[end : match.start()]
-        if (index or match.start() > 60) and re.search(r"\s[-/|]\s", between):
+        label, url = clean_name(match.group(1)), match.group(2).strip()
+        extra = bool(_EXTRA_LABEL.fullmatch(label))
+        if (index or match.start() > 60) and (
+            re.search(r"\s[-|]\s", between)
+            or (not extra and re.search(r"\s/\s", between))
+        ):
             break
         end = match.end()
-        label, url = clean_name(match.group(1)), match.group(2).strip()
         if (
             index
-            and not _EXTRA_LABEL.fullmatch(label)
+            and not extra
             and re.match(r"https?://", url, re.I)
             and not _WIKI_POINTER.search(url)
         ):
-            sites.append((label, url))
+            bold = line.count("**", 0, match.start()) % 2 == 1
+            sites.append(ListedSite(label, url, bold))
     return sites

@@ -1,5 +1,6 @@
 """Tests for RSS feed generation."""
 
+from email.utils import formatdate
 import pytest
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -629,3 +630,58 @@ def test_naive_feed_dates_are_utc(rss_generator):
     assert rss_generator._format_rfc822_date("2026-09-29T12:00:00") == (
         "Tue, 29 Sep 2026 12:00:00 GMT"
     )
+
+
+def _split_feeds(folder, commits, categories=("audio", "video")):
+    RSSGenerator().generate_split_feeds({"commits": commits}, folder, categories)
+    return {path.stem: ET.parse(path).getroot() for path in folder.glob("*.xml")}
+
+
+def test_split_feeds_hold_major_changes_of_their_category(tmp_path):
+    def row(name, source="video", **extra):
+        link = f"* [{name}](https://{name.lower()}.example)"
+        return {"link": link, "source": source, "type": "new", **extra}
+
+    minor = row("Minor", type="updated", level="minor", relatedLink="* [Minor](x)")
+    commit = {
+        "sha": "a" * 40,
+        "date": "2026-12-01T00:00:00Z",
+        "message": "m",
+        "added": [row("Alpha"), minor],
+        "removed": [row("Beta", "audio", type="removed")],
+    }
+    quiet = {**commit, "sha": "b" * 40, "added": [minor], "removed": []}
+    feeds = _split_feeds(tmp_path / "feeds", [commit, quiet], ("audio", "video", "ai"))
+
+    texts = {
+        name: "".join(i.findtext("description") for i in root.iter("item"))
+        for name, root in feeds.items()
+    }
+    assert [len(list(feeds[n].iter("item"))) for n in ("major", "video", "audio")] == [
+        1,
+        1,
+        1,
+    ]
+    assert "Alpha" in texts["major"] and "Beta" in texts["major"]
+    assert "Alpha" in texts["video"] and "Beta" not in texts["video"]
+    assert "Beta" in texts["audio"] and "Alpha" not in texts["audio"]
+    assert "Minor" not in "".join(texts.values())
+    # A category without news keeps a valid, empty feed.
+    assert texts["ai"] == ""
+    assert feeds["ai"].findtext("channel/title") == "FMHY Tracker - AI"
+    self_link = feeds["ai"].find("channel/{http://www.w3.org/2005/Atom}link")
+    assert self_link.get("href").endswith("/feeds/ai.xml")
+
+
+def test_split_feeds_do_not_change_without_news(tmp_path):
+    """27 files rewritten on every run would only fill the repository."""
+    link = {"link": "* [A](https://a.example)", "source": "video", "type": "new"}
+    commit = {"sha": "a" * 40, "date": "2026-12-01T00:00:00Z", "added": [link]}
+    _split_feeds(tmp_path / "one", [commit])
+    with patch("fmhy_tracker.rss_generator.formatdate") as clock:
+        clock.side_effect = lambda *a, **k: formatdate(*a, **k) if a else "now"
+        _split_feeds(tmp_path / "two", [commit])
+    for name in ("major", "video", "audio"):
+        one, two = ((tmp_path / d / f"{name}.xml").read_text() for d in ("one", "two"))
+        assert one.replace("/one/", "/two/") == two
+        assert "now" not in two

@@ -88,9 +88,8 @@ class LinkHistory:
         page = page_name(source)
         if not page:
             return
-        for index, (name, url) in enumerate(listed_sites(link)):
-            starred = index == 0 and is_starred(link)
-            yield normalize_url(url), (page, name, url, starred)
+        for name, url, bold in listed_sites(link):
+            yield normalize_url(url), (page, name, url, bold and is_starred(link))
 
     def apply(self, commit: dict) -> None:
         changes: list[tuple[str, str, int]] = []
@@ -169,8 +168,8 @@ class LinkHistory:
         """Old URL -> new URL where one line kept a site's name and swapped its URL."""
         pairs = set()
         for previous, current in swaps:
-            old = {name.lower(): normalize_url(u) for name, u in listed_sites(previous)}
-            new = {name.lower(): normalize_url(u) for name, u in listed_sites(current)}
+            old = {s.name.lower(): normalize_url(s.url) for s in listed_sites(previous)}
+            new = {s.name.lower(): normalize_url(s.url) for s in listed_sites(current)}
             pairs |= {(old[name], new[name]) for name in old.keys() & new.keys()}
         pairs = {(a, b) for a, b in pairs if a in gone and b in fresh}
         olds = Counter(a for a, _ in pairs)

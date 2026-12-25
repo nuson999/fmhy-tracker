@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Developer Tools</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/developer-tools.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
+      <link>https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</link>
+      <pubDate>Thu, 24 Dec 2026 06:56:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41">cc0ac5be</a></p>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[developer-tools] <a href="https://libraries.io/">Libraries.io</a> - Package, Framework &amp; Tool Search</li>
+<li>[developer-tools] <a href="https://supermaven.com/">Supermaven</a> - Tab Completion Coding AI / No Sign-Up / <a href="https://discord.com/invite/QQpqBmQH3w">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0604000829e376f001dd98e76adca674b6f349d4</guid>
+      <link>https://github.com/fmhy/edit/commit/0604000829e376f001dd98e76adca674b6f349d4</link>
+      <pubDate>Wed, 23 Dec 2026 07:08:11 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 3 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0604000829e376f001dd98e76adca674b6f349d4">06040008</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[developer-tools] 🌐 <a href="https://rentry.co/an-eye"><strong>⁠an-eye</strong></a> - AI Agent Skill Indexes</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[developer-tools] 🌐 <a href="https://skills.sh/"><strong>Skills</strong></a> or <a href="https://rentry.co/an-eye"><strong>⁠an-eye</strong></a> - AI Agent Skill Indexes</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</guid>
+      <link>https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</link>
+      <pubDate>Tue, 22 Dec 2026 12:37:39 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b">f3eb4432</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[developer-tools] <a href="https://t.me/GameDevUE">GameDevUE</a> - Free Game Assets</li>
+<li>[developer-tools] <a href="https://t.me/Unreal_Engine_Free">UE Free</a> - Free Game Assets</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846</guid>
+      <link>https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846</link>
+      <pubDate>Tue, 22 Dec 2026 04:27:12 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846">919d73d4</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://github.com/cline/cline">Cline</a> / <a href="https://discord.gg/cline">Discord</a> or <a href="https://github.com/Zoo-Code-Org/Zoo-Code/">⁠Zoo Code</a> / <a href="https://www.reddit.com/r/ZooCode/">Subreddit</a> - Autonomous VS Code Agents<br/><strong>Before:</strong> <a href="https://cline.bot/">Cline</a> / <a href="https://discord.gg/cline">Discord</a> / <a href="https://github.com/cline/cline">GitHub</a> or <a href="https://github.com/Zoo-Code-Org/Zoo-Code/">⁠Zoo Code</a> / <a href="https://www.reddit.com/r/ZooCode/">Subreddit</a> - Autonomous VS Code Agents<br/><strong>After:</strong> <a href="https://github.com/cline/cline">Cline</a> / <a href="https://discord.gg/cline">Discord</a> or <a href="https://github.com/Zoo-Code-Org/Zoo-Code/">⁠Zoo Code</a> / <a href="https://www.reddit.com/r/ZooCode/">Subreddit</a> - Autonomous VS Code Agents</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1</guid>
+      <link>https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1</link>
+      <pubDate>Sat, 19 Dec 2026 19:57:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 7 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/42436f5c4213ea171486ad2b327b7185f113b8e1">42436f5c</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://command-not-found.com/">Command Not Found</a> - Install Missing Commands</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de</guid>
+      <link>https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de</link>
+      <pubDate>Sat, 19 Dec 2026 13:01:48 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de">b0641549</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://www.fab.com/search?is_free=1">⁠Fab</a> - Free Game Assets</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</guid>
+      <link>https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</link>
+      <pubDate>Tue, 15 Dec 2026 13:03:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1">1f1000a8</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://freecode.sh/">⁠freecode</a> - DeepSeek 4.1 / Gemini 4 Neon / Sign-Up</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</guid>
+      <link>https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</link>
+      <pubDate>Mon, 14 Dec 2026 09:17:56 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc">b2074f99</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://github.com/mr-karan/doggo">⁠doggo</a> - Command-line DNS Client</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 3 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[developer-tools] <a href="https://jmcrafter26.github.io/badges/">⁠Fancy Badges</a> - Custom GitHub Badges / <a href="https://github.com/JMcrafter26/badges">GitHub</a></li>
+<li>[developer-tools] <a href="https://intelligence.ai/">Intelligence</a> - Multiple Models / No Direct Mode / Reset Limits / w Temp Mail / <a href="https://discord.com/invite/Bw9Ajcb3pR">Discord</a></li>
+</ul>
+<h3>Removed Links (3)</h3>
+<ul>
+<li>[developer-tools] <a href="https://forthebadge.com/">For the Badge</a> or <a href="https://jmcrafter26.github.io/badges/">⁠Fancy Badges</a> / <a href="https://github.com/JMcrafter26/badges">GitHub</a> - Custom GitHub Badges</li>
+<li>[developer-tools] <a href="https://www.designarena.ai/">Design Arena</a> - Multiple Models / No Direct Mode / Reset Limits / w Temp Mail / <a href="https://discord.com/invite/Bw9Ajcb3pR">Discord</a></li>
+<li>[developer-tools] <a href="https://www.val.town/">⁠Val Town</a> - Serverless Scripting and Sharing</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</guid>
+      <link>https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</link>
+      <pubDate>Mon, 07 Dec 2026 14:42:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190">f3542c54</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://cyberarsenal.org/">⁠CyberArsenal</a> - Cybersecurity Community / Forum</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</guid>
+      <link>https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</link>
+      <pubDate>Sun, 06 Dec 2026 10:07:27 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff">0f25e604</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://pocket-id.org/">Pocket ID</a> - Self-Hosted OIDC Provider with Passkeys / <a href="https://github.com/pocket-id/pocket-id">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</guid>
+      <link>https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</link>
+      <pubDate>Sat, 05 Dec 2026 10:30:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b">80e5afb7</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[developer-tools] 🌐 <a href="https://frontaid.ch/web/ui/libraries.html"><strong>Awesome CSS Frameworks</strong></a> - CSS Frameworks Index / <a href="https://github.com/troxler/awesome-css-frameworks">GitHub</a><br/><strong>Before:</strong> 🌐 <a href="https://github.com/troxler/awesome-css-frameworks"><strong>Awesome CSS Frameworks</strong></a> - CSS Frameworks Index<br/><strong>After:</strong> 🌐 <a href="https://frontaid.ch/web/ui/libraries.html"><strong>Awesome CSS Frameworks</strong></a> - CSS Frameworks Index / <a href="https://github.com/troxler/awesome-css-frameworks">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://interfaceingame.com/">⁠Interface In Game</a> - Game Interface Design Inspiration</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[developer-tools] 🌐 <a href="https://fronkongames.github.io/"><strong>Awesome Game Dev</strong></a> - Game Dev Resources / <a href="https://github.com/Calinou/awesome-gamedev">GitHub</a><br/><strong>Before:</strong> 🌐 <a href="https://github.com/Calinou/awesome-gamedev"><strong>Awesome Game Dev</strong></a> - Game Dev Resources<br/><strong>After:</strong> 🌐 <a href="https://fronkongames.github.io/"><strong>Awesome Game Dev</strong></a> - Game Dev Resources / <a href="https://github.com/Calinou/awesome-gamedev">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6</guid>
+      <link>https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6</link>
+      <pubDate>Thu, 03 Dec 2026 23:49:22 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6">1461670f</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[developer-tools] ⭐ <a href="https://xed-editor.app/"><strong>Xed-Editor</strong></a> - Android Code Editor / <a href="https://github.com/Xed-Editor/Xed-Editor">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/Xed-Editor/Xed-Editor"><strong>Xed-Editor</strong></a> - Android Code Editor<br/><strong>After:</strong> ⭐ <a href="https://xed-editor.app/"><strong>Xed-Editor</strong></a> - Android Code Editor / <a href="https://github.com/Xed-Editor/Xed-Editor">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</guid>
+      <link>https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</link>
+      <pubDate>Thu, 03 Dec 2026 07:58:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919">697eeb26</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[developer-tools] 🌐 <a href="https://ossinsight.io/"><strong>OSS Insight</strong></a> - GitHub Project Indexes</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</guid>
+      <link>https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</link>
+      <pubDate>Mon, 30 Nov 2026 06:12:15 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249">9999b47d</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://orca.dev/">Orca</a> - Agentic Development Environment / Parallel Agents / <a href="https://discord.gg/fzjDKHxv8Q">Discord</a> / <a href="https://github.com/stablyai/orca">GitHub</a><br/><strong>Before:</strong> <a href="https://onorca.dev/">Orca</a> - Agentic Development Environment / Parallel Agents / <a href="https://github.com/stablyai/orca">GitHub</a><br/><strong>After:</strong> <a href="https://orca.dev/">Orca</a> - Agentic Development Environment / Parallel Agents / <a href="https://discord.gg/fzjDKHxv8Q">Discord</a> / <a href="https://github.com/stablyai/orca">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</guid>
+      <link>https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</link>
+      <pubDate>Thu, 26 Nov 2026 01:37:14 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08">05305b2a</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://gitstar-ranking.com/">Gitstar Ranking</a> - Git Repo Star Rankings</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
+      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
+      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[developer-tools] <a href="https://chromewebstore.google.com/detail/ux-check/giekhiebdpmljgchjojblnekkcgpdobp">UX Check</a> - Site Heuristic Evaluation</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

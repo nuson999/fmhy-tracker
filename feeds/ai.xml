@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - AI</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/ai.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 19 Dec 2026 09:07:10 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>1 added, 2 updated, 3 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672</guid>
+      <link>https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672</link>
+      <pubDate>Sat, 19 Dec 2026 09:07:10 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> Revise AI model sites and descriptions (#7984)
+
+Updated AI model listings with new features and links.</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672">768f07da</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://aigallery.app/">AI Gallery</a> / <a href="https://t.me/aigalleryapp">Telegram</a> - Krea-2-Turbo / Z-Image Turbo / Unlimited / No Sign-Up</li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[ai] <a href="https://indus.sarvam.ai/token-factory/models">Sarvam</a> - GLM 5.3 / DeepSeek V4.1 Flash 1214 / Sign-Up<br/><strong>Before:</strong> <a href="https://dashboard.sarvam.ai/chat">Sarvam</a> - GLM 5.3 / DeepSeek V4.1 Flash 1017 / Sign-Up<br/><strong>After:</strong> <a href="https://indus.sarvam.ai/token-factory/models">Sarvam</a> - GLM 5.3 / DeepSeek V4.1 Flash 1214 / Sign-Up</li>
+<li>[ai] <a href="https://create.wan.video/explore/video/generate?model=wan3.0">Wan AI</a> - Wan 3 / Image to Video / 10 Credits Daily (Fast Credit Based, Slow Unlimited) / <a href="https://github.com/Wan-Video/Wan2.1">GitHub</a><br/><strong>Before:</strong> <a href="https://create.wan.video/explore/video/generate?model=wan2.7">Wan AI</a> - Wan 2.7 / Image to Video / 10 Credits Daily (Fast Credit Based, Slow Unlimited) / <a href="https://github.com/Wan-Video/Wan2.1">GitHub</a><br/><strong>After:</strong> <a href="https://create.wan.video/explore/video/generate?model=wan3.0">Wan AI</a> - Wan 3 / Image to Video / 10 Credits Daily (Fast Credit Based, Slow Unlimited) / <a href="https://github.com/Wan-Video/Wan2.1">GitHub</a></li>
+</ul>
+<h3>Removed Links (3)</h3>
+<ul>
+<li>[ai] <a href="https://pixverse.ai/">PixVerse</a> - 3 Daily / <a href="https://discord.com/invite/MXHErdJHMg">Discord</a></li>
+<li>[ai] <a href="https://opensourcegen.com/">OpenSourceGen</a> - Hunyuan Image 3.0 / Z-Image Turbo / 1500 Credits Per Day / Sign-Up / <a href="https://discord.gg/W4Svx2QhHb">Discord</a></li>
+<li>[ai] <a href="https://photogpt.io/">⁠PhotoGPT</a> - 8 Daily / Multiple Generators / Reset Limits w/ VPN</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</guid>
+      <link>https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</link>
+      <pubDate>Fri, 18 Dec 2026 06:59:55 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472">1562f5ef</a></p>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[ai] <a href="https://www.nomic.ai/gpt4all">GPT4All</a> - Self-Hosted / <a href="https://discord.com/invite/myY5YDR8z8">Discord</a> / <a href="https://github.com/nomic-ai/gpt4all">GitHub</a></li>
+<li>[ai] <a href="https://arena.ai/video">Arena</a> - 2 Daily / Sign-Up / Random Models / End-Watermark / <a href="https://x.com/arena">X</a> / <a href="https://discord.com/invite/lmarena">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added, 2 updated, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</guid>
+      <link>https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</link>
+      <pubDate>Mon, 14 Dec 2026 09:17:56 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc">b2074f99</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[ai] <a href="https://longcat.ai/chat/">⁠Longcat AI Video</a> - 10 Daily / Sign-Up</li>
+<li>[ai] <strong>Note</strong> - Bypassing chatbot safeguards (aka jailbreaking / abliteration) is against the TOS of most AI services, so use them at your own risk.</li>
+<li>[ai] <a href="https://lucid-toolkit.org/">⁠Lucid Toolkit</a> - Abliteration Toolkit ⁠/ <a href="https://github.com/fakerybakery/lucid">GitHub</a></li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[ai] ⭐ <a href="https://www.meta.ai/"><strong>Meta AI</strong></a> - Muse Spark 1.3 / Muse Glimmer 30B / May Require Meta Account / Unlimited<br/><strong>Before:</strong> <a href="https://www.meta.ai/">Meta AI</a> - Muse Spark 1.3 / Muse Glimmer 30B / May Require Sign-Up / Unlimited<br/><strong>After:</strong> ⭐ <a href="https://www.meta.ai/"><strong>Meta AI</strong></a> - Muse Spark 1.3 / Muse Glimmer 30B / May Require Meta Account / Unlimited</li>
+<li>[ai] ⭐ <a href="https://www.meta.ai/"><strong>Meta AI</strong></a> - Muse Image / Generating + Editing / Unlimited / Meta Sign-Up<br/><strong>Before:</strong> <a href="https://www.meta.ai/">Meta AI</a> - Muse Image / Generating + Editing / Unlimited / Meta Sign-Up<br/><strong>After:</strong> ⭐ <a href="https://www.meta.ai/"><strong>Meta AI</strong></a> - Muse Image / Generating + Editing / Unlimited / Meta Sign-Up</li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[ai] <a href="https://home.eapy.io/">Eapy</a> - MIDI Sample Generator</li>
+<li>[ai] <strong>Note</strong> - Bypassing chatbot safeguards (aka jailbreaking) is against the TOS of most AI services, so use them at your own risk.</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/e5ce8bd6bcae2009440aa6c438b63edb37c79d7b</guid>
+      <link>https://github.com/fmhy/edit/commit/e5ce8bd6bcae2009440aa6c438b63edb37c79d7b</link>
+      <pubDate>Sun, 13 Dec 2026 09:09:45 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 2 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/e5ce8bd6bcae2009440aa6c438b63edb37c79d7b">e5ce8bd6</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[ai] ⭐ <a href="https://vibes.ai/"><strong>Vibes</strong></a> - Unlimited / Meta Sign-Up<br/><strong>Before:</strong> <a href="https://vibes.ai/">Vibes</a> - Unlimited / Meta Sign-Up<br/><strong>After:</strong> ⭐ <a href="https://vibes.ai/"><strong>Vibes</strong></a> - Unlimited / Meta Sign-Up</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[ai] <a href="https://intelligence.ai/">Intelligence</a> - Multiple Models / Video Editing / Random Models / Reset Limits / w/ Temp Mail / <a href="https://x.com/designarena">X</a> / <a href="https://discord.com/invite/Bw9Ajcb3pR">Discord</a></li>
+<li>[ai] <a href="https://intelligence.ai/">Intelligence</a> - Multiple Generators / Editing / Sign-Up / Random Models / Reset Limits / w/ Temp Mail / <a href="https://discord.com/invite/Bw9Ajcb3pR">Discord</a></li>
+<li>[ai] <a href="https://mooshieui.com/">⁠MooshieUI</a></li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[ai] <a href="https://www.designarena.ai/">Design Arena</a> - Multiple Models / Video Editing / Random Models / Reset Limits / w/ Temp Mail / <a href="https://x.com/designarena">X</a> / <a href="https://discord.com/invite/Bw9Ajcb3pR">Discord</a></li>
+<li>[ai] <a href="https://www.designarena.ai/">Design Arena</a> - Multiple Generators / Editing / Sign-Up / Random Models / Reset Limits / w/ Temp Mail / <a href="https://discord.com/invite/Bw9Ajcb3pR">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/c5465ad3c14b92af6eb5936fa949f2dffacaf3ee</guid>
+      <link>https://github.com/fmhy/edit/commit/c5465ad3c14b92af6eb5936fa949f2dffacaf3ee</link>
+      <pubDate>Thu, 10 Dec 2026 17:48:17 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 6 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/c5465ad3c14b92af6eb5936fa949f2dffacaf3ee">c5465ad3</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://arena.ai/search/direct">Arena</a> - Multiple Models / Sign-Up / <a href="https://x.com/arena">X</a> / <a href="https://discord.com/invite/lmarena">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f</guid>
+      <link>https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f</link>
+      <pubDate>Thu, 10 Dec 2026 15:39:30 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/c5b3faaaf74f39eb3b537865cf3eb9181051b65f">c5b3faaa</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://dreamina.capcut.com/ai-tool/home?type=image">Dreamina </a> - Seedream 5.0 Flash / Seedream 5.0 Lite / 120 Credits Per Day</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://www.ecosia.org/ai-chat">⁠Ecosia AI</a> - Flux.2 Dev / Unlimited</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</guid>
+      <link>https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</link>
+      <pubDate>Wed, 09 Dec 2026 14:13:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 15 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32">30817f12</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[ai] ⭐ <a href="https://google.com/aimode"><strong>Google AI Mode</strong></a> - Nano Banana 3 / 30 Per Day / Editing+ Generating / Google Login / <a href="https://discord.com/invite/googlelabs">Discord</a><br/><strong>Before:</strong> <a href="https://google.com/aimode">Google AI Mode</a> / <a href="https://discord.com/invite/googlelabs">Discord</a> - Nano Banana 2 Lite / 20 Per Day / Google Login<br/><strong>After:</strong> ⭐ <a href="https://google.com/aimode"><strong>Google AI Mode</strong></a> - Nano Banana 3 / 30 Per Day / Editing+ Generating / Google Login / <a href="https://discord.com/invite/googlelabs">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</guid>
+      <link>https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</link>
+      <pubDate>Mon, 07 Dec 2026 14:42:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190">f3542c54</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://imagefree.net/">ImageFree</a>, <a href="https://freegen.app/">Freegen</a>, <a href="https://muryou-aigazou.com/">AIGazou</a> / <a href="https://discord.gg/v6KzUbPeKh">Discord</a> or <a href="https://aifreeforever.com/image-generators">AIFreeForever</a> - Z-Image Turbo</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://z-gen-turbo.vercel.app/">Z-GEN TURBO</a>, <a href="https://imagefree.net/">ImageFree</a>, <a href="https://freegen.app/">Freegen</a>, <a href="https://muryou-aigazou.com/">AIGazou</a> / <a href="https://discord.gg/v6KzUbPeKh">Discord</a> or <a href="https://aifreeforever.com/image-generators">AIFreeForever</a> - Z-Image Turbo</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</guid>
+      <link>https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</link>
+      <pubDate>Sun, 06 Dec 2026 10:07:27 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff">0f25e604</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://github.com/Vinay-Umrethe/heretic">⁠Heretic</a> - AI Jailbreak / Anti-Censorship Tool / <a href="https://discord.gg/gdXc48gSyT">Discord</a><br/><strong>Before:</strong> <a href="https://github.com/p-e-w/heretic">⁠Heretic</a> - AI Jailbreak / Anti-Censorship Tool / <a href="https://discord.gg/gdXc48gSyT">Discord</a><br/><strong>After:</strong> <a href="https://github.com/Vinay-Umrethe/heretic">⁠Heretic</a> - AI Jailbreak / Anti-Censorship Tool / <a href="https://discord.gg/gdXc48gSyT">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</guid>
+      <link>https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b</link>
+      <pubDate>Sat, 05 Dec 2026 10:30:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/80e5afb73a71e339b086bb2e099d72b73d247f2b">80e5afb7</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[ai] <a href="https://chat.z.ai/">⁠Z.ai</a> - GLM 5.3 Flash / Agent / Slides / Sign-Up / <a href="https://discord.gg/QR7SARHRxK">Discord</a> / <a href="https://github.com/zai-org">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://chat.z.ai/"><strong>⁠Z.ai</strong></a> - GLM 5.3 Flash / Agent / Slides / Sign-Up / <a href="https://discord.gg/QR7SARHRxK">Discord</a> / <a href="https://github.com/zai-org">GitHub</a><br/><strong>After:</strong> <a href="https://chat.z.ai/">⁠Z.ai</a> - GLM 5.3 Flash / Agent / Slides / Sign-Up / <a href="https://discord.gg/QR7SARHRxK">Discord</a> / <a href="https://github.com/zai-org">GitHub</a></li>
+<li>[ai] ⭐ <a href="https://koboldcpp.net/"><strong>KoboldCpp</strong></a> - llama.cpp with API + GUI / <a href="https://github.com/YellowRoseCx/koboldcpp-rocm">ROCm</a> / <a href="https://colab.research.google.com/github/LostRuins/koboldcpp/blob/concedo/colab.ipynb">Colab</a> / <a href="https://github.com/LostRuins/koboldcpp">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/LostRuins/koboldcpp"><strong>KoboldCpp</strong></a> - llama.cpp with API + GUI / <a href="https://github.com/YellowRoseCx/koboldcpp-rocm">ROCm</a> / <a href="https://colab.research.google.com/github/LostRuins/koboldcpp/blob/concedo/colab.ipynb">Colab</a><br/><strong>After:</strong> ⭐ <a href="https://koboldcpp.net/"><strong>KoboldCpp</strong></a> - llama.cpp with API + GUI / <a href="https://github.com/YellowRoseCx/koboldcpp-rocm">ROCm</a> / <a href="https://colab.research.google.com/github/LostRuins/koboldcpp/blob/concedo/colab.ipynb">Colab</a> / <a href="https://github.com/LostRuins/koboldcpp">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[ai] <a href="https://studio.stepfun.ai/">⁠StepFun</a> - Step 5 / Unlimited</li>
+<li>[ai] <a href="https://agentcraft.dev/en/prompts/">⁠AgentCraft</a> - Prompt Directory</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6</guid>
+      <link>https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6</link>
+      <pubDate>Thu, 03 Dec 2026 23:49:22 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6">1461670f</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://www.amuse-ai.com/">⁠Amuse</a> - Desktop App / Local Models / <a href="https://github.com/saddam213/AmuseAI">GitHub</a> / <a href="https://x.com/Amuse_AI">X</a><br/><strong>Before:</strong> <a href="https://github.com/saddam213/AmuseAI">⁠Amuse</a> - Desktop App / Local Models / <a href="https://x.com/Amuse_AI">X</a><br/><strong>After:</strong> <a href="https://www.amuse-ai.com/">⁠Amuse</a> - Desktop App / Local Models / <a href="https://github.com/saddam213/AmuseAI">GitHub</a> / <a href="https://x.com/Amuse_AI">X</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</guid>
+      <link>https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</link>
+      <pubDate>Wed, 02 Dec 2026 16:51:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be">bbfce7aa</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://removevocals.app/">⁠Remove Vocals</a></li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[ai] ⭐ <a href="https://aistudio.tencent.ai/"><strong>Tencent AI Studio</strong></a> - Hy4 / Unlimited / Sign-Up<br/><strong>Before:</strong> <a href="https://aistudio.tencent.ai/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up<br/><strong>After:</strong> ⭐ <a href="https://aistudio.tencent.ai/"><strong>Tencent AI Studio</strong></a> - Hy4 / Unlimited / Sign-Up</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://paper2gal.com/">⁠Paper2Gal</a> - Turn Academic Papers into Visual Novels via AI</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5</guid>
+      <link>https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5</link>
+      <pubDate>Tue, 01 Dec 2026 09:30:42 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> small fix</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5">f8f05344</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[ai] ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>Before:</strong> <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3</guid>
+      <link>https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3</link>
+      <pubDate>Tue, 01 Dec 2026 09:21:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 4 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3">dcd139c2</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>After:</strong> <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 3 updated, 4 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</guid>
+      <link>https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</link>
+      <pubDate>Tue, 01 Dec 2026 04:42:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c">6974b665</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[ai] ⭐ <a href="https://www.vals.ai/"><strong>Vals AI</strong></a> - AI Leaderboards / Real-World Benchmarks / Coding</li>
+<li>[ai] <a href="https://www.swebench.com/">SWE-bench</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/princeton-nlp/SWE-bench">GitHub</a></li>
+</ul>
+<h3>Updated Links (3)</h3>
+<ul>
+<li>[ai] <a href="https://aistudio.tencent.ai/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up<br/><strong>Before:</strong> <a href="https://aistudio.tencent.com/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up<br/><strong>After:</strong> <a href="https://aistudio.tencent.ai/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up</li>
+<li>[ai] ⭐ <a href="https://arena.ai/leaderboard/code/webdev"><strong>WebDev Arena</strong></a> - Web Development AI Leaderboard / Benchmarks<br/><strong>Before:</strong> <a href="https://arena.ai/leaderboard/code/webdev">WebDev Arena</a> - Coding AI Leaderboard / Benchmarks<br/><strong>After:</strong> ⭐ <a href="https://arena.ai/leaderboard/code/webdev"><strong>WebDev Arena</strong></a> - Web Development AI Leaderboard / Benchmarks</li>
+<li>[ai] <a href="https://deepswe.datacurve.ai/">DeepSWE</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://deepswe.datacurve.ai/"><strong>DeepSWE</strong></a> - Coding AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a><br/><strong>After:</strong> <a href="https://deepswe.datacurve.ai/">DeepSWE</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a></li>
+</ul>
+<h3>Removed Links (4)</h3>
+<ul>
+<li>[ai] <a href="https://github.com/fofr/waveformer">Waveformer</a></li>
+<li>[ai] ⭐ <a href="https://www.swebench.com/"><strong>SWEBench</strong></a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/princeton-nlp/SWE-bench">GitHub</a></li>
+<li>[ai] <a href="https://aider.chat/docs/leaderboards/">Aider LLM Leaderboards</a> - Coding AI Leaderboard / Benchmarks</li>
+<li>[ai] <a href="https://www.vals.ai/">⁠Vals AI</a> - Coding AI Leaderboard / Benchmarks</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</guid>
+      <link>https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</link>
+      <pubDate>Mon, 30 Nov 2026 10:58:07 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf">b529e683</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://models.dev/">Models.dev</a> - AI Model Database / Pricing / <a href="https://github.com/anomalyco/models.dev">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991</guid>
+      <link>https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991</link>
+      <pubDate>Fri, 27 Nov 2026 09:40:08 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991">739c35d7</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[ai] ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>Before:</strong> <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a></li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

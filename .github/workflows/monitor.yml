@@ -122,12 +122,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python main.py --generate-history
 
+      # GitHub skips many scheduled runs, so the first run after a week ends reports it.
+      - name: Prepare weekly summary
+        id: weekly
+        continue-on-error: true
+        run: python -m fmhy_tracker.weekly_summary --prepare
+
       - name: Commit and push last commit SHA and generated files
         id: publish
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add last_commit_sha.txt fmhy_data.json index.html history.html feed.xml monthly_commits.json data/ static/dist/
+          git add last_commit_sha.txt fmhy_data.json index.html history.html feeds.html feeds/ feed.xml monthly_commits.json data/ static/dist/
           if ! git diff --staged --quiet; then
             git commit -m "Update tracker data and webpage"
             git push
@@ -150,3 +156,12 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -m fmhy_tracker.telegram_notifier
+
+      # The week is already marked as reported in the pushed commit, so a retry can't post twice.
+      - name: Send weekly Telegram summary
+        if: ${{ steps.weekly.outputs.due == 'true' }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m fmhy_tracker.weekly_summary --send

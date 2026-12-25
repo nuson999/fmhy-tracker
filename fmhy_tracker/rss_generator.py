@@ -7,16 +7,25 @@ import xml.etree.ElementTree as ET
 from xml.dom import minidom
 from datetime import datetime, timezone
 from email.utils import formatdate
-from typing import Dict
+from typing import Dict, Iterable
 from urllib.parse import quote, urljoin, urlparse
 from pathlib import Path
 
+from .change_level import item_level, with_levels
 from .config import config
 from .storage import atomic_write_text
 
 logger = logging.getLogger(__name__)
 # Title, GUID, link, date and tags around each description.
 ITEM_OVERHEAD_BYTES = 600
+FEED_FOLDER = "feeds"
+MAJOR_FEED = "major"
+
+
+def feed_label(category: str) -> str:
+    """`gaming-tools` -> `Gaming Tools`."""
+    label = category.replace("-", " ").title()
+    return {"Ai": "AI", "Linux Macos": "Linux / macOS"}.get(label, label)
 
 
 class RSSGenerator:
@@ -245,12 +254,57 @@ class RSSGenerator:
         """
         return f"<![CDATA[{text}]]>"
 
-    def generate(self, data: Dict, output_file: str = "feed.xml") -> None:
+    def generate_split_feeds(
+        self, data: Dict, folder: Path, categories: Iterable[str]
+    ) -> None:
+        """Write feeds of major changes only: one for everything, one per category.
+
+        Their build date is the newest item's date, so a run without news leaves
+        the files (and Git) untouched.
+        """
+        folder.mkdir(parents=True, exist_ok=True)
+        commits = []
+        for commit in with_levels(data.get("commits", [])):
+            added = [i for i in commit.get("added", []) if item_level(i) == "major"]
+            commits.append({**commit, "added": added})
+
+        for name in [MAJOR_FEED, *sorted(categories)]:
+            chosen = []
+            for commit in commits:
+                rows = {
+                    key: [
+                        item
+                        for item in commit.get(key, [])
+                        if name in (MAJOR_FEED, item.get("source"))
+                    ]
+                    for key in ("added", "removed")
+                }
+                if rows["added"] or rows["removed"]:
+                    chosen.append({**commit, **rows})
+            label = "Major changes" if name == MAJOR_FEED else feed_label(name)
+            newest = max((commit.get("date", "") for commit in chosen), default="")
+            self.generate(
+                {"commits": chosen, "lastUpdated": newest},
+                str(folder / f"{name}.xml"),
+                title=f"FMHY Tracker - {label}",
+                url_path=f"{folder.name}/{name}.xml",
+            )
+
+    def generate(
+        self,
+        data: Dict,
+        output_file: str = "feed.xml",
+        title: str = None,
+        url_path: str = None,
+    ) -> None:
         """Generate RSS feed from tracker data.
 
         Args:
-            data: Dictionary containing tracker data
+            data: Dictionary containing tracker data; an empty lastUpdated leaves
+                the build date out
             output_file: Path to output RSS file
+            title: Channel title, when not the configured one
+            url_path: Address of the feed below the site's root
         """
         try:
             # Create root RSS element
@@ -259,7 +313,7 @@ class RSSGenerator:
 
             # Add channel metadata
             title_elem = ET.SubElement(channel, "title")
-            title_elem.text = self.title
+            title_elem.text = title or self.title
 
             link_elem = ET.SubElement(channel, "link")
             link_elem.text = self.link
@@ -273,7 +327,8 @@ class RSSGenerator:
                 channel,
                 f"{{{atom_namespace}}}link",
                 href=urljoin(
-                    self.link.rstrip("/") + "/", Path(self.config.rss_file).name
+                    self.link.rstrip("/") + "/",
+                    url_path or Path(self.config.rss_file).name,
                 ),
                 rel="self",
                 type="application/rss+xml",
@@ -284,10 +339,11 @@ class RSSGenerator:
                 "lastUpdated",
                 datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
             )
-            build_date_elem = ET.SubElement(channel, "lastBuildDate")
-            build_date_elem.text = self._format_rfc822_date(last_updated) or formatdate(
-                usegmt=True
-            )
+            if last_updated != "":
+                build_date_elem = ET.SubElement(channel, "lastBuildDate")
+                build_date_elem.text = self._format_rfc822_date(
+                    last_updated
+                ) or formatdate(usegmt=True)
 
             # Generator
             generator_elem = ET.SubElement(channel, "generator")

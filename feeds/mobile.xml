@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Mobile</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/mobile.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>8 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
+      <link>https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</link>
+      <pubDate>Thu, 24 Dec 2026 06:56:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41">cc0ac5be</a></p>
+<h3>Added Links (8)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/Genymobile/scrcpy"><strong>scrcpy</strong></a> - Device Manager / Controller / <a href="https://github.com/zwc456baby/ScrcpyForAndroid">Mobile App</a> / <a href="https://www.reddit.com/r/scrcpy">Subreddit</a></li>
+<li>[mobile] <a href="https://github.com/plainhub/plain-app"><strong>PlainApp</strong></a> - Device Manager / Controller</li>
+<li>[mobile] <a href="https://adbappcontrol.com/en/">ADB AppControl</a> - Device Manager / Controller / <a href="https://rentry.co/adb101">Setup Guide</a> / <a href="https://celenity.dev/posts/resources/adb/">Cheat Sheet</a></li>
+<li>[mobile] <a href="https://app.webadb.com/">WebADB</a> - Device Manager / Controller</li>
+<li>[mobile] <a href="https://linksy.diary.mg/">⁠Linksy</a> - Device Manager / Controller / Linux / <a href="https://github.com/LinkSy-mg/linksy-desktop">GitHub</a></li>
+<li>[mobile] <a href="https://github.com/barry-ran/QtScrcpy">QtScrcpy</a> - Device Manager / Controller</li>
+<li>[mobile] <a href="https://github.com/d4rken-org/octi">Octi</a> - Device Manager / Controller</li>
+<li>[mobile] <a href="https://github.com/Alex4SSB/ADB-Explorer">ADB-Explorer</a> - Device Manager / Controller / <a href="https://80bee.com/">WebUI</a> / <a href="https://t.me/AdbAppControl_En">Telegram</a></li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://ipatool.dev/">IPATool</a> - Search / Download App Packages / <a href="https://github.com/majd/ipatool">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/majd/ipatool">IPATool</a> - Search / Download App Packages<br/><strong>After:</strong> <a href="https://ipatool.dev/">IPATool</a> - Search / Download App Packages / <a href="https://github.com/majd/ipatool">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845</guid>
+      <link>https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845</link>
+      <pubDate>Wed, 23 Dec 2026 06:02:41 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845">31382ceb</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[mobile] <a href="https://monochrome.st/download">⁠Monochrome</a> - Streaming</li>
+<li>[mobile] <a href="https://github.com/viktor-svirsky/tether">Tether</a> or <a href="https://github.com/c12n/ferry">⁠Ferry</a> - Create Mobile Hotspots</li>
+<li>[mobile] <a href="https://monochrome.st/download">⁠Monochrome</a> - Streaming</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://pairvpn.com/hotspot"><strong>PairVPN Hotspot</strong></a>, <a href="https://github.com/viktor-svirsky/tether">Tether</a> or <a href="https://github.com/c12n/ferry">⁠Ferry</a> - Create Mobile Hotspots</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>5 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</guid>
+      <link>https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</link>
+      <pubDate>Tue, 22 Dec 2026 12:37:39 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b">f3eb4432</a></p>
+<h3>Added Links (5)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/Akshayykadam/PixelBoard">⁠PixelBoard</a> - AI Voice Keyboard</li>
+<li>[mobile] <a href="https://reeflix.st/apps">⁠Reeflix</a> - Movies / TV / Anime</li>
+<li>[mobile] <a href="https://t.me/ipasignxbot">⁠IPASignX</a> - App Signer / Telegram Bot</li>
+<li>[mobile] <a href="https://github.com/akemin-dayo/AppSync">⁠Appsync Unified</a> - Unified AppSync Dynamic Library for iOS 5+</li>
+<li>[mobile] ⭐ <a href="https://pdalife.com/ios/programmy/"><strong>PDALife</strong></a> - Mobile Only / <a href="https://t.me/pdalife_official">Telegram</a> / <a href="https://discord.gg/erVkAkzGHZ">Discord</a></li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[mobile] <a href="https://gstandtv.github.io/">⁠GrandStand</a> - Sports / Code: `1189428` / <a href="https://t.me/GrandStandApp">Telegram</a></li>
+<li>[mobile] ⭐ <strong>PDALife</strong> - <a href="https://pdalife.com/ios/games">Games</a> / <a href="https://pdalife.com/ios/programmy/">Apps</a> / <a href="https://t.me/pdalife_official">Telegram</a> / <a href="https://discord.gg/erVkAkzGHZ">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846</guid>
+      <link>https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846</link>
+      <pubDate>Tue, 22 Dec 2026 04:27:12 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/919d73d46ca62cec61373ca3e28c302236fdd846">919d73d4</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/kolbicz/WQFiles">⁠WQ Files</a> - Data Manager + Cache Cleaner / iOS 15=27</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://rentry.co/sideloading-guide"><strong>Sideloading Guide</strong></a> or <a href="https://ios.cfw.guide/sideloading-apps/">ios.cfw.guide</a> - Sideloading Guides<br/><strong>Before:</strong> <a href="https://rentry.co/sideloading-guide">Sideloading Guide</a> or <a href="https://ios.cfw.guide/sideloading-apps/">ios.cfw.guide</a> - Sideloading Guides<br/><strong>After:</strong> ⭐ <a href="https://rentry.co/sideloading-guide"><strong>Sideloading Guide</strong></a> or <a href="https://ios.cfw.guide/sideloading-apps/">ios.cfw.guide</a> - Sideloading Guides</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/kolbicz/WQFiles">⁠WQFiles</a> - Data Manager + Cache Cleaner / iOS 15=27</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 3 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</guid>
+      <link>https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</link>
+      <pubDate>Mon, 21 Dec 2026 06:47:23 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2">8eb852ad</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://gstandtv.github.io/">⁠GrandStand</a> - Sports / Code: `1189428` / <a href="https://t.me/GrandStandApp">Telegram</a></li>
+</ul>
+<h3>Updated Links (3)</h3>
+<ul>
+<li>[mobile] <a href="https://eclipsemods.com/">InstaEclipse</a> - Modded Instagram Client / <a href="https://t.me/Eclipse_mods_a">Telegram</a> / <a href="https://discord.gg/DWTGnjgMYS">Discord</a> / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md">Warning</a><br/><strong>Before:</strong> <a href="https://t.me/Eclipse_mods_a">InstaEclipse</a> - Modded Instagram Client / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md">Warning</a><br/><strong>After:</strong> <a href="https://eclipsemods.com/">InstaEclipse</a> - Modded Instagram Client / <a href="https://t.me/Eclipse_mods_a">Telegram</a> / <a href="https://discord.gg/DWTGnjgMYS">Discord</a> / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md">Warning</a></li>
+<li>[mobile] <a href="https://itslevii.dev/Husk/">⁠Husk</a> - Run Android Apps on iOS / <a href="https://github.com/Leviidev/Husk">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/Leviidev/Husk">⁠Husk</a> - Run Android Apps on iOS<br/><strong>After:</strong> <a href="https://itslevii.dev/Husk/">⁠Husk</a> - Run Android Apps on iOS / <a href="https://github.com/Leviidev/Husk">GitHub</a></li>
+<li>[mobile] ⭐ <a href="https://fastsign.dev/"><strong>⁠FastSign</strong></a> - Tweaked App Library / <a href="https://discord.gg/UAYA4ZuKXD">Discord</a><br/><strong>Before:</strong> <a href="https://fastsign.dev/">⁠FastSign</a> - Tweaked App Library / <a href="https://discord.gg/UAYA4ZuKXD">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://fastsign.dev/"><strong>⁠FastSign</strong></a> - Tweaked App Library / <a href="https://discord.gg/UAYA4ZuKXD">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de</guid>
+      <link>https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de</link>
+      <pubDate>Sat, 19 Dec 2026 13:01:48 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b0641549dedd7b8f93db657ffa6c7b1ffaef71de">b0641549</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[mobile] <a href="https://fastsign.dev/">⁠FastSign</a> - Tweaked App Library / <a href="https://discord.gg/UAYA4ZuKXD">Discord</a></li>
+<li>[mobile] <a href="https://github.com/ismaeltechwastaken/KickUnblock">⁠KickUnblock</a> - Kick Client</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://sideloading.net/guides/nexstore-free-cert/"><strong>⁠NexSideloading</strong></a> - iOS Sideloading Tools / <a href="https://sideloading.net/guides/web-free-cert/">Web + Free Cert</a><br/><strong>Before:</strong> <a href="https://sideloading.net/guides/nexstore-free-cert/">⁠NexSideloading</a> - iOS Sideloading Tools / <a href="https://sideloading.net/guides/web-free-cert/">Web + Free Cert</a><br/><strong>After:</strong> ⭐ <a href="https://sideloading.net/guides/nexstore-free-cert/"><strong>⁠NexSideloading</strong></a> - iOS Sideloading Tools / <a href="https://sideloading.net/guides/web-free-cert/">Web + Free Cert</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://fastsign.dev/">⁠Alan&#x27;s Gigantic Repo</a> - Tweaked App Library / <a href="https://discord.gg/UAYA4ZuKXD">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</guid>
+      <link>https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</link>
+      <pubDate>Fri, 18 Dec 2026 06:59:55 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472">1562f5ef</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://play.google.com/store/apps/details?id=com.bookwise">ReadWise</a>- Ebook Reader</li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://vyla.cc/products/go"><strong>⁠Vyla Go</strong></a>, <a href="https://vyla.qzz.io">2</a> - Movies / TV / Anime / <a href="https://www.reddit.com/r/Vyla/">Subreddit</a> / <a href="http://discord.gg/5eqRhKeywG">Discord</a> / <a href="https://gitlab.com/vyla-entertainment/home">GitLab</a><br/><strong>Before:</strong> <a href="https://vyla.cc/products/go">⁠Vyla Go</a>, <a href="https://vyla.qzz.io">2</a> - Movies / TV / Anime / <a href="https://www.reddit.com/r/Vyla/">Subreddit</a> / <a href="http://discord.gg/5eqRhKeywG">Discord</a> / <a href="https://gitlab.com/vyla-entertainment/home">GitLab</a><br/><strong>After:</strong> ⭐ <a href="https://vyla.cc/products/go"><strong>⁠Vyla Go</strong></a>, <a href="https://vyla.qzz.io">2</a> - Movies / TV / Anime / <a href="https://www.reddit.com/r/Vyla/">Subreddit</a> / <a href="http://discord.gg/5eqRhKeywG">Discord</a> / <a href="https://gitlab.com/vyla-entertainment/home">GitLab</a></li>
+<li>[mobile] <a href="https://sideloading.net/guides/nexstore-free-cert/">⁠NexSideloading</a> - iOS Sideloading Tools / <a href="https://sideloading.net/guides/web-free-cert/">Web + Free Cert</a><br/><strong>Before:</strong> <a href="https://sideloading.net/">⁠NexSideloading</a> - iOS Sideloading Tools<br/><strong>After:</strong> <a href="https://sideloading.net/guides/nexstore-free-cert/">⁠NexSideloading</a> - iOS Sideloading Tools / <a href="https://sideloading.net/guides/web-free-cert/">Web + Free Cert</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</guid>
+      <link>https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521</link>
+      <pubDate>Thu, 17 Dec 2026 05:30:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/db6a556ef9c82955b051e1fe7706325310b9b521">db6a556e</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://xrnix.pages.dev/">Kuroha</a> - Manga Reader / <a href="https://github.com/xrnix/Kuroha">GitHub</a></li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://reseam.app/"><strong>⁠Reseam</strong></a> - App Patcher &amp; Modifier / <a href="https://x.com/reseamapp">X</a> / <a href="https://www.reddit.com/r/reseamapp/">Subreddit</a> / <a href="https://t.me/reseamapp">Telegram</a> / <a href="https://discord.com/invite/R6R6FF6K6x">Discord</a> / <a href="https://git.reseam.app/reseam/">Source Code</a> / <a href="https://github.com/orgs/Reseam/">GitHub</a><br/><strong>Before:</strong> <a href="https://reseam.app/">⁠Reseam</a> - App Patcher &amp; Modifier / <a href="https://x.com/reseamapp">X</a> / <a href="https://www.reddit.com/r/reseamapp/">Subreddit</a> / <a href="https://t.me/reseamapp">Telegram</a> / <a href="https://discord.com/invite/R6R6FF6K6x">Discord</a> / <a href="https://git.reseam.app/reseam/">Source Code</a> / <a href="https://github.com/orgs/Reseam/">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://reseam.app/"><strong>⁠Reseam</strong></a> - App Patcher &amp; Modifier / <a href="https://x.com/reseamapp">X</a> / <a href="https://www.reddit.com/r/reseamapp/">Subreddit</a> / <a href="https://t.me/reseamapp">Telegram</a> / <a href="https://discord.com/invite/R6R6FF6K6x">Discord</a> / <a href="https://git.reseam.app/reseam/">Source Code</a> / <a href="https://github.com/orgs/Reseam/">GitHub</a></li>
+<li>[mobile] <a href="https://atlantic.st/android">Atlantic</a> - Movies / TV / Anime<br/><strong>Before:</strong> <a href="https://atlantic.bz/android">Atlantic</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://atlantic.st/android">Atlantic</a> - Movies / TV / Anime</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f</guid>
+      <link>https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f</link>
+      <pubDate>Wed, 16 Dec 2026 12:03:12 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/e34309ff45487021a198eccf8df1e12f38bfa05f">e34309ff</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/dima-xd/armbat">⁠Armbat</a> - Run 32-bit Apps on 64-bit-only Devices</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone"><strong>⁠Vyla iGo</strong></a>, <a href="https://vyla.qzz.io">2</a> - Movies / TV / Anime / <a href="https://www.reddit.com/r/Vyla/">Subreddit</a> / <a href="http://discord.gg/5eqRhKeywG">Discord</a> / <a href="https://gitlab.com/vyla-entertainment/home">GitLab</a><br/><strong>Before:</strong> <a href="https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone">⁠Vyla iGo</a>, <a href="https://vyla.qzz.io">2</a> - Movies / TV / Anime / <a href="https://www.reddit.com/r/Vyla/">Subreddit</a> / <a href="http://discord.gg/5eqRhKeywG">Discord</a> / <a href="https://gitlab.com/vyla-entertainment/home">GitLab</a><br/><strong>After:</strong> ⭐ <a href="https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone"><strong>⁠Vyla iGo</strong></a>, <a href="https://vyla.qzz.io">2</a> - Movies / TV / Anime / <a href="https://www.reddit.com/r/Vyla/">Subreddit</a> / <a href="http://discord.gg/5eqRhKeywG">Discord</a> / <a href="https://gitlab.com/vyla-entertainment/home">GitLab</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>4 added, 3 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</guid>
+      <link>https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1</link>
+      <pubDate>Tue, 15 Dec 2026 13:03:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1f1000a8ff5253e72c6e5db2e1c5ce3e207515f1">1f1000a8</a></p>
+<h3>Added Links (4)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/carlelieser/shizzi">⁠Shizzi</a>, <a href="https://pairvpn.com/hotspot">PairVPN Hotspot</a>, <a href="https://github.com/pyamsoft/tetherfi">Tetherfi</a> or <a href="https://netshare.app/">NetShare</a> - Create Wi-Fi Hotspots</li>
+<li>[mobile] <a href="https://github.com/23fpsz/Quackify">⁠Quackify</a>, <a href="https://rentry.co/FMHYB64#encore">Encore</a> or <a href="https://play.google.com/store/apps/details?id=com.spotify.music">Spotify (official)</a> - Spotify Apps</li>
+<li>[mobile] <a href="https://rentry.co/sideloading-guide">Sideloading Guide</a> or <a href="https://ios.cfw.guide/sideloading-apps/">ios.cfw.guide</a> - Sideloading Guides</li>
+<li>[mobile] <a href="https://zangetsu.online/">⁠Zangetsu</a> - Movies / TV / Anime / Stremio Addons / <a href="https://discord.gg/F8wX2eN8Yw">Discord</a> / <a href="https://github.com/Spyou/Zangetsu">GitHub</a></li>
+</ul>
+<h3>Removed Links (3)</h3>
+<ul>
+<li>[mobile] <a href="https://pairvpn.com/hotspot">PairVPN Hotspot</a>, <a href="https://github.com/pyamsoft/tetherfi">Tetherfi</a> or <a href="https://netshare.app/">NetShare</a> - Create Wi-Fi Hotspots</li>
+<li>[mobile] <a href="https://rentry.co/FMHYB64#encore">Encore</a> or <a href="https://play.google.com/store/apps/details?id=com.spotify.music">Spotify (official)</a> - Spotify App</li>
+<li>[mobile] <a href="https://ios.cfw.guide/sideloading-apps/">ios.cfw.guide</a> - Sideloading Guides</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</guid>
+      <link>https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</link>
+      <pubDate>Sun, 13 Dec 2026 06:27:03 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e">91199630</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://rentry.co/FMHYB64#encore">Encore</a> or <a href="https://play.google.com/store/apps/details?id=com.spotify.music">Spotify (official)</a> - Spotify App</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://omeg4-dev.github.io/fmhy-android/">FMHY Android</a> - FMHY Android App / <a href="https://github.com/omeg4-dev/fmhy-android">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/omeg4-dev/fmhy-android">FMHY Android</a> - FMHY Android App<br/><strong>After:</strong> <a href="https://omeg4-dev.github.io/fmhy-android/">FMHY Android</a> - FMHY Android App / <a href="https://github.com/omeg4-dev/fmhy-android">GitHub</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://play.google.com/store/apps/details?id=com.spotify.music">Spotify (official)</a> - Spotify App / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/android-spotify-note.md">Warning</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831</guid>
+      <link>https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831</link>
+      <pubDate>Sat, 12 Dec 2026 08:33:33 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 5 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9e3df527b9e82209781b587d08b173d41a6d8831">9e3df527</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://leeapk.com/">⁠LeeAPK</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added, 1 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/daryan044/tessera-linux">⁠Tessera</a> - Debian-Based</li>
+<li>[mobile] <a href="https://t.me/riftysipalibrary">⁠Rifty IPA Library</a> - Tweaked Apps</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://apkvision.org/"><strong>ApkVision</strong></a> / <a href="https://apkvision.org/request/">Request</a> / <a href="https://t.me/apkvision">Telegram</a> or <a href="https://www.apkbomb.com/">APKBomb</a><br/><strong>Before:</strong> <a href="https://apkvision.org/">APKVision</a> / <a href="https://apkvision.org/request/">Request</a> / <a href="https://t.me/apkvision">Telegram</a> or <a href="https://www.apkbomb.com/">APKBomb</a><br/><strong>After:</strong> ⭐ <a href="https://apkvision.org/"><strong>ApkVision</strong></a> / <a href="https://apkvision.org/request/">Request</a> / <a href="https://t.me/apkvision">Telegram</a> or <a href="https://www.apkbomb.com/">APKBomb</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://cinehd.dev/">CineHD</a> - Movies / TV / Anime / Drama / Live TV</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</guid>
+      <link>https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</link>
+      <pubDate>Wed, 09 Dec 2026 14:13:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 15 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32">30817f12</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[mobile] <a href="https://andarium.net/">⁠Andarium</a> - Run Android &amp; Linux Apps on iOS / <a href="https://github.com/imxieyi/Kernarium">GitHub</a></li>
+<li>[mobile] <a href="https://vyla.cc/products/go#how-to-install-on-ios-igo-for-iphone">⁠Vyla iGo</a>, <a href="https://vyla.qzz.io">2</a> - Movies / TV / Anime / <a href="https://www.reddit.com/r/Vyla/">Subreddit</a> / <a href="http://discord.gg/5eqRhKeywG">Discord</a> / <a href="https://gitlab.com/vyla-entertainment/home">GitLab</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>5 added, 4 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</guid>
+      <link>https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</link>
+      <pubDate>Mon, 07 Dec 2026 14:42:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190">f3542c54</a></p>
+<h3>Added Links (5)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/caruno-git/Revera">⁠Revera</a> - Multi-Platform Streaming / Plugin-Based</li>
+<li>[mobile] <a href="https://mochy.fun/">⁠Mochy Music</a> - Streaming / <a href="https://github.com/realidkroo/Mochy-Music">GitHub</a></li>
+<li>[mobile] <a href="https://github.com/caruno-git/Revera">⁠Revera</a> - Audio Downloader / Plugin-Based</li>
+<li>[mobile] <a href="https://cinephile.gregoryam.com/">⁠Cinephile</a> - Movies / TV / Anime</li>
+<li>[mobile] <a href="https://apps.apple.com/ro/app/nemu-manga-reader/id6808391831">⁠nemu</a> - Manga Reader / <a href="https://github.com/nemu-pm/nemu">GitHub</a></li>
+</ul>
+<h3>Removed Links (4)</h3>
+<ul>
+<li>[mobile] <a href="https://octavestreaming.com/download">Octave</a> - Streaming / Lossless / Requires Discord / <a href="https://discord.gg/5cZAbW3Tbg">Discord</a></li>
+<li>[mobile] ⭐ <a href="https://impactor.claration.dev/"><strong>Impactor</strong></a> - WiFi Sideloading (Weekly Refresh) / iOS 9.0 &amp; Above</li>
+<li>[mobile] ⭐ <a href="https://avieshek.wordpress.com/2024/06/11/how-to-sideload-on-ios/"><strong>Avieshek&#x27;s Sideloading Guide</strong></a>, <a href="https://justpaste.it/sideload">2</a> - DNS Sideloading Guide / <a href="https://github.com/jailbreakdotparty/Omega">Omega</a> (Lift Certificate Blacklisting)</li>
+<li>[mobile] <a href="https://octavestreaming.com/download">Octave</a> - Streaming / Lossless / Requires Discord / <a href="https://discord.gg/5cZAbW3Tbg">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>6 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</guid>
+      <link>https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</link>
+      <pubDate>Sun, 06 Dec 2026 10:07:27 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff">0f25e604</a></p>
+<h3>Updated Links (6)</h3>
+<ul>
+<li>[mobile] 🌐 <a href="https://offa.github.io/android-foss/"><strong>Android FOSS</strong></a> / <a href="https://github.com/offa/android-foss">GitHub</a> or <a href="https://github.com/Psyhackological/AAA">AAA</a> - FOSS App Indexes<br/><strong>Before:</strong> 🌐 <a href="https://github.com/offa/android-foss"><strong>Android FOSS</strong></a> or <a href="https://github.com/Psyhackological/AAA">AAA</a> - FOSS App Indexes<br/><strong>After:</strong> 🌐 <a href="https://offa.github.io/android-foss/"><strong>Android FOSS</strong></a> / <a href="https://github.com/offa/android-foss">GitHub</a> or <a href="https://github.com/Psyhackological/AAA">AAA</a> - FOSS App Indexes</li>
+<li>[mobile] ⭐ <a href="https://abdurazaaqmohammed.github.io/mpmanager"><strong>MP Manager</strong></a> - Merge Split APKs / <a href="https://github.com/AbdurazaaqMohammed/MP-Manager">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/AbdurazaaqMohammed/MP-Manager"><strong>MP Manager</strong></a> - Merge Split APKs<br/><strong>After:</strong> ⭐ <a href="https://abdurazaaqmohammed.github.io/mpmanager"><strong>MP Manager</strong></a> - Merge Split APKs / <a href="https://github.com/AbdurazaaqMohammed/MP-Manager">GitHub</a></li>
+<li>[mobile] ⭐ <a href="https://iacobionut01.github.io/ReFra/"><strong>ReFra</strong></a> - Photo / Video Gallery / <a href="https://github.com/IacobIonut01/ReFra">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/IacobIonut01/ReFra"><strong>ReFra</strong></a> - Photo / Video Gallery<br/><strong>After:</strong> ⭐ <a href="https://iacobionut01.github.io/ReFra/"><strong>ReFra</strong></a> - Photo / Video Gallery / <a href="https://github.com/IacobIonut01/ReFra">GitHub</a></li>
+<li>[mobile] ⭐ <a href="https://github.com/itzzace/ytkace"><strong>⁠YTKACE</strong></a> - Modded YouTube App<br/><strong>Before:</strong> <a href="https://github.com/itzzace/ytkace">⁠YTKACE</a> - Modded YouTube App<br/><strong>After:</strong> ⭐ <a href="https://github.com/itzzace/ytkace"><strong>⁠YTKACE</strong></a> - Modded YouTube App</li>
+<li>[mobile] ⭐ <a href="https://github.com/Mark02-2012/MaxTube"><strong>MaxTube</strong></a> - Modded YouTube App<br/><strong>Before:</strong> <a href="https://github.com/Mark02-2012/MaxTube">MaxTube</a> - Modded YouTube App<br/><strong>After:</strong> ⭐ <a href="https://github.com/Mark02-2012/MaxTube"><strong>MaxTube</strong></a> - Modded YouTube App</li>
+<li>[mobile] <a href="https://github.com/yattee/yattee">Yattee</a> - YouTube Player<br/><strong>Before:</strong> ⭐ <a href="https://github.com/yattee/yattee"><strong>Yattee</strong></a> - YouTube Player<br/><strong>After:</strong> <a href="https://github.com/yattee/yattee">Yattee</a> - YouTube Player</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>5 added, 3 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Added Links (5)</h3>
+<ul>
+<li>[mobile] <a href="https://omega-destroyer.github.io/PairFree/">⁠PairFree</a> / <a href="https://github.com/Omega-Destroyer/PairFree">GitHub</a> or <a href="https://github.com/spizganed/QuickBuds">⁠QuickBuds</a> - Wireless Earbud Managers + Equalizers</li>
+<li>[mobile] <a href="https://github.com/swipt-automation/Swipterm">⁠Swipterm</a> - Linux Environment &amp; Ghostty-Based Terminal</li>
+<li>[mobile] <a href="https://github.com/hugeBlack/GetMoreRam">⁠GetMoreRam</a> - Enables Increased Memory Limit for Sideloaded Apps</li>
+<li>[mobile] <a href="https://sideloading.net/nexstore/">NexStore</a> - App Signer / Fork of Feather / <a href="https://github.com/NexSideloading/NexStore">GitHub</a></li>
+<li>[mobile] <a href="https://apps.apple.com/en/app/dnsecure/id1533413232">DNSecure</a> - Adblocker / <a href="https://github.com/kkebo/DNSecure">GitHub</a></li>
+</ul>
+<h3>Removed Links (3)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/kodjodevf/mangayomi">Mangayomi</a> - Manga Reader / <a href="https://discord.com/invite/EjfBuYahsP">Discord</a></li>
+<li>[mobile] <a href="https://github.com/spizganed/QuickBuds">⁠QuickBuds</a> - Wireless Earbud Manager + Equalizer</li>
+<li>[mobile] <a href="https://github.com/kodjodevf/mangayomi">Mangayomi</a> - Manga Reader / <a href="https://discord.com/invite/EjfBuYahsP">Discord</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6</guid>
+      <link>https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6</link>
+      <pubDate>Thu, 03 Dec 2026 23:49:22 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1461670f829fb7699d34a48c77b689abb008a5a6">1461670f</a></p>
+<h3>Updated Links (3)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://kawaiidango.github.io/pano-scrobbler/"><strong>Pano Scrobbler</strong></a> - Android Scrobbler / <a href="https://github.com/kawaiiDango/pano-scrobbler">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/kawaiiDango/pano-scrobbler"><strong>Pano Scrobbler</strong></a> - Android Scrobbler<br/><strong>After:</strong> ⭐ <a href="https://kawaiidango.github.io/pano-scrobbler/"><strong>Pano Scrobbler</strong></a> - Android Scrobbler / <a href="https://github.com/kawaiiDango/pano-scrobbler">GitHub</a></li>
+<li>[mobile] <a href="https://skystream.site/">⁠SkyStream</a> - Movies / TV / Anime / <a href="https://discord.gg/73XGA8Mxn9">Discord</a> / <a href="https://github.com/akashdh11/skystream">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/akashdh11/skystream">⁠SkyStream</a> - Movies / TV / Anime / <a href="https://discord.gg/73XGA8Mxn9">Discord</a><br/><strong>After:</strong> <a href="https://skystream.site/">⁠SkyStream</a> - Movies / TV / Anime / <a href="https://discord.gg/73XGA8Mxn9">Discord</a> / <a href="https://github.com/akashdh11/skystream">GitHub</a></li>
+<li>[mobile] <a href="https://skystream.site/">⁠SkyStream</a> - Movies / TV / Anime / <a href="https://discord.gg/73XGA8Mxn9">Discord</a> / <a href="https://github.com/akashdh11/skystream">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/akashdh11/skystream">⁠SkyStream</a> - Movies / TV / Anime / <a href="https://discord.gg/73XGA8Mxn9">Discord</a><br/><strong>After:</strong> <a href="https://skystream.site/">⁠SkyStream</a> - Movies / TV / Anime / <a href="https://discord.gg/73XGA8Mxn9">Discord</a> / <a href="https://github.com/akashdh11/skystream">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</guid>
+      <link>https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</link>
+      <pubDate>Thu, 03 Dec 2026 07:58:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919">697eeb26</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://mpvex.vercel.app/"><strong>⁠mpvEx</strong></a> / <a href="https://github.com/marlboro-advance/mpvEx">GitHub</a>, <a href="https://github.com/mpvRex/REX-Player">REX Player</a> or <a href="https://github.com/Riteshp2001/mpvRx">mpvRx</a> - Free Open Source Video Players<br/><strong>Before:</strong> ⭐ <a href="https://github.com/marlboro-advance/mpvEx"><strong>⁠mpvEx</strong></a>, <a href="https://github.com/mpvRex/REX-Player">REX Player</a> or <a href="https://github.com/Riteshp2001/mpvRx">mpvRx</a> - Free Open Source Video Players<br/><strong>After:</strong> ⭐ <a href="https://mpvex.vercel.app/"><strong>⁠mpvEx</strong></a> / <a href="https://github.com/marlboro-advance/mpvEx">GitHub</a>, <a href="https://github.com/mpvRex/REX-Player">REX Player</a> or <a href="https://github.com/Riteshp2001/mpvRx">mpvRx</a> - Free Open Source Video Players</li>
+<li>[mobile] ⭐ <a href="https://pipepipe.dev/"><strong>PipePipe</strong></a> - Ad-Free YouTube / Peertube / media.ccc.de / BiliBili / NikoNiko / SponsorBlock / ReturnYTDislikes / <a href="https://convert.pipepipe.dev/">Converter</a> / <a href="https://github.com/InfinityLoop1308/awesome-pipepipe-plugins">Plugins</a> / <a href="https://github.com/InfinityLoop1308/PipePipe">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/InfinityLoop1308/PipePipe"><strong>PipePipe</strong></a> - Ad-Free YouTube / Peertube / media.ccc.de / BiliBili / NikoNiko / SponsorBlock / ReturnYTDislikes / <a href="https://convert.pipepipe.dev/">Converter</a> / <a href="https://github.com/InfinityLoop1308/awesome-pipepipe-plugins">Plugins</a><br/><strong>After:</strong> ⭐ <a href="https://pipepipe.dev/"><strong>PipePipe</strong></a> - Ad-Free YouTube / Peertube / media.ccc.de / BiliBili / NikoNiko / SponsorBlock / ReturnYTDislikes / <a href="https://convert.pipepipe.dev/">Converter</a> / <a href="https://github.com/InfinityLoop1308/awesome-pipepipe-plugins">Plugins</a> / <a href="https://github.com/InfinityLoop1308/PipePipe">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</guid>
+      <link>https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</link>
+      <pubDate>Wed, 02 Dec 2026 16:51:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be">bbfce7aa</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/techflyers/Prism-File-Explorer">Prism File Explorer +</a> - File Manager</li>
+<li>[mobile] <a href="https://beatboss.thevolecitor.qzz.io/">BeatBoss</a> - YouTube Music Player / <a href="https://discord.gg/85jnfZGfV5">Discord</a> / <a href="https://github.com/TheVolecitor/BeatBoss">GitHub</a></li>
+<li>[mobile] <a href="https://beatboss.thevolecitor.qzz.io/">BeatBoss</a> - Plugin-Based Streaming / <a href="https://discord.gg/85jnfZGfV5">Discord</a> / <a href="https://github.com/TheVolecitor/BeatBoss">GitHub</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/Raival-e/Prism-File-Explorer">Prism File Explorer</a> - File Manager</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</guid>
+      <link>https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</link>
+      <pubDate>Mon, 30 Nov 2026 10:58:07 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf">b529e683</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://www.netguard.me/">NetGuard</a> - Block Internet Access Per App / <a href="https://github.com/M66B/NetGuard">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</guid>
+      <link>https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</link>
+      <pubDate>Sun, 29 Nov 2026 06:49:17 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5">f8402eed</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://nexa.mov/apps">Nexa App</a> - Movies / TV / Anime</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://t.me/zarzelworkshop">zarzel&#x27;s workshop</a> - Tweaked Apps</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</guid>
+      <link>https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</link>
+      <pubDate>Sat, 28 Nov 2026 06:25:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154">450c6b3d</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/OffGridPete/Fieldwatch">⁠Fieldwatch</a> - Receive-Only Wi-Fi &amp; Bluetooth LE Observer</li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[mobile] 🌐 <a href="https://fdroid.tabler.dev/"><strong>Awesome F-Droid</strong></a> / <a href="https://github.com/moneytoo/awesome-fdroid">GitHub</a></li>
+<li>[mobile] <a href="https://arslan4k1390.github.io/cherrygram">Cherrygram</a> - Advanced Client / <a href="https://github.com/arsLan4k1390/Cherrygram">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added, 1 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991</guid>
+      <link>https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991</link>
+      <pubDate>Fri, 27 Nov 2026 09:40:08 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991">739c35d7</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/MohamadOday/iris-gallery">⁠Iris Gallery</a> - Photo / Video Gallery</li>
+<li>[mobile] <a href="https://github.com/sakusaku3939/DA-Translator">DA Translator</a>, <a href="https://github.com/davidventura/firefox-translator">Offline Translator</a>, <a href="https://github.com/niedev/RTranslator">RTranslator</a> or <a href="https://github.com/you-apps/TranslateYou">TranslateYou</a> - Translation Apps</li>
+<li>[mobile] <a href="https://github.com/spizganed/QuickBuds">⁠QuickBuds</a> - Wireless Earbud Manager + Equalizer</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://metrolist.cc/"><strong>Metrolist</strong></a> - YouTube Music Player / <a href="https://www.reddit.com/r/metrolist/">Subreddit</a> / <a href="https://t.me/metrolistapp">Telegram</a> / <a href="https://discord.com/invite/zrdbeRG2Mt">Discord</a> / <a href="https://github.com/MetrolistGroup/Metrolist">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://metrolist.meowery.eu/"><strong>Metrolist</strong></a> - YouTube Music Player / <a href="https://www.reddit.com/r/metrolist/">Subreddit</a> / <a href="https://t.me/metrolistapp">Telegram</a> / <a href="https://discord.com/invite/zrdbeRG2Mt">Discord</a> / <a href="https://github.com/MetrolistGroup/Metrolist">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://metrolist.cc/"><strong>Metrolist</strong></a> - YouTube Music Player / <a href="https://www.reddit.com/r/metrolist/">Subreddit</a> / <a href="https://t.me/metrolistapp">Telegram</a> / <a href="https://discord.com/invite/zrdbeRG2Mt">Discord</a> / <a href="https://github.com/MetrolistGroup/Metrolist">GitHub</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/sakusaku3939/DeepLAndroid">DeepLAndroid</a>, <a href="https://github.com/davidventura/firefox-translator">Offline Translator</a>, <a href="https://github.com/niedev/RTranslator">RTranslator</a> or <a href="https://github.com/you-apps/TranslateYou">TranslateYou</a> - Translation Apps</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
+      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
+      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/spananide/spanani-store">⁠spanani Store</a> - WiFi Sideloading (Weekly Refresh) / iOS I 17.0 &amp; Above</li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/Sav22999/sav-pdf-viewer-pro">Sav PDF Viewer Pro</a> - PDF Reader<br/><strong>Before:</strong> <a href="https://www.savpdfviewer.com">Sav PDF Viewer Pro</a> - PDF Reader / <a href="https://github.com/Sav22999/sav-pdf-viewer-pro">GitHub</a><br/><strong>After:</strong> <a href="https://github.com/Sav22999/sav-pdf-viewer-pro">Sav PDF Viewer Pro</a> - PDF Reader</li>
+<li>[mobile] <a href="https://github.com/owngoal-dev/TrollRecorder">TrollRecorder</a> - Call Recorder / <strong>Check Local Call Recording Laws</strong><br/><strong>Before:</strong> <a href="https://github.com/Lessica/TrollRecorder">TrollRecorder</a> - Call Recorder / <strong>Check Local Call Recording Laws</strong><br/><strong>After:</strong> <a href="https://github.com/owngoal-dev/TrollRecorder">TrollRecorder</a> - Call Recorder / <strong>Check Local Call Recording Laws</strong></li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

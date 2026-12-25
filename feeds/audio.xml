@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>FMHY Tracker - Audio</title>
+    <link>https://nuson999.github.io/fmhy-tracker</link>
+    <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
+    <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/audio.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <generator>FMHY Tracker</generator>
+    <language>en-us</language>
+    <item>
+      <title>3 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
+      <link>https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</link>
+      <pubDate>Thu, 24 Dec 2026 06:56:04 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41">cc0ac5be</a></p>
+<h3>Removed Links (3)</h3>
+<ul>
+<li>[audio] <a href="https://intmusic.net/">IntMusic</a> - MP3 / FLAC</li>
+<li>[audio] <a href="https://www.rockdownload.org/">RockDownload</a> - 320kb / MP3</li>
+<li>[audio] <a href="https://www.idmdiscovery.com/">IDM Discovery</a> - IDM Artist Archive</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845</guid>
+      <link>https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845</link>
+      <pubDate>Wed, 23 Dec 2026 06:02:41 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/31382cebac417125cbca87cd60e75a592eb5c845">31382ceb</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://audioalter.com/"><strong>Audioalter</strong></a>, <a href="https://wavacity.com/"><strong>WavaCity</strong></a>, <a href="https://www.riffle.studio/">⁠Riffle</a>, <a href="https://humnom.net/apps/boscaceoil/">Bosca Ceoil</a>, <a href="https://www.audiotool.com/">⁠Audiotool</a>, <a href="https://github.com/pkalogiros/audiomass">AudioMass</a>, <a href="https://editor.audio/">editor.audio</a>, <a href="https://twistedwave.com/online">TwistedWave</a> or <a href="https://www.xaudiopro.com/en/">xAudioPro</a> - Online Editors / Web DAWs</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://www.bandlab.com/"><strong>BandLab</strong></a>, <a href="https://audioalter.com/"><strong>Audioalter</strong></a>, <a href="https://wavacity.com/"><strong>WavaCity</strong></a>, <a href="https://www.riffle.studio/">⁠Riffle</a>, <a href="https://humnom.net/apps/boscaceoil/">Bosca Ceoil</a>, <a href="https://www.audiotool.com/">⁠Audiotool</a>, <a href="https://github.com/pkalogiros/audiomass">AudioMass</a>, <a href="https://editor.audio/">editor.audio</a>, <a href="https://twistedwave.com/online">TwistedWave</a> or <a href="https://www.xaudiopro.com/en/">xAudioPro</a> - Online Editors / Web DAWs</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</guid>
+      <link>https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b</link>
+      <pubDate>Tue, 22 Dec 2026 12:37:39 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3eb443219557a0480c0618898c36bd0224e9f3b">f3eb4432</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://melo-foundation.github.io/melo/">⁠melo</a> - YouTube Music Client / Windows, Linux / <a href="https://github.com/melo-foundation/melo">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</guid>
+      <link>https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2</link>
+      <pubDate>Mon, 21 Dec 2026 06:47:23 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 23 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/8eb852ad307bdfe584ac4ce72420f76ebc6680a2">8eb852ad</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://aerimusic.app/"><strong>⁠Aeri</strong></a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://grapedjuice.github.io/ytm-rs/"><strong>⁠ytm-rs</strong></a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</guid>
+      <link>https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472</link>
+      <pubDate>Fri, 18 Dec 2026 06:59:55 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/1562f5ef617bbdeaa5566e6826dbc1cef1181472">1562f5ef</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://cyan-dl.pages.dev/"><strong>⁠cyan-dl</strong></a> - Amazon Music / FLAC / Atmos / 360RA / OPUS<br/><strong>Before:</strong> <a href="https://cyan-dl.pages.dev/">⁠cyan-dl</a> - Amazon Music / FLAC / Atmos / 360RA / OPUS<br/><strong>After:</strong> ⭐ <a href="https://cyan-dl.pages.dev/"><strong>⁠cyan-dl</strong></a> - Amazon Music / FLAC / Atmos / 360RA / OPUS</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>4 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</guid>
+      <link>https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc</link>
+      <pubDate>Mon, 14 Dec 2026 09:17:56 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 16 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b2074f992ccbb2c1d06ee7641e1728a14bb514dc">b2074f99</a></p>
+<h3>Added Links (4)</h3>
+<ul>
+<li>[audio] <a href="https://www.arte.tv/en/arte-concert/">ARTE Concert</a> - Full Concerts / Festivals / Opera / Regional &amp; Time Restrictions</li>
+<li>[audio] <a href="https://ambientmodern.com/">Ambient Modern</a> or <a href="https://amambient.com/">a.m. Ambient</a> - Contemporary / Uplifting Ambient Radio</li>
+<li>[audio] <a href="https://github.com/spotbye/Flacora">⁠Flacora</a> - Deezer / Qobuz / Tidal / Amazon Music / FLAC</li>
+<li>[audio] <a href="https://kx.studio/Applications:Carla">⁠Carla</a> - Modular Audio Plugin Host / <a href="https://github.com/falkTX/Carla/">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</guid>
+      <link>https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e</link>
+      <pubDate>Sun, 13 Dec 2026 06:27:03 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/91199630d71961ab74eac2c4a5a87d5a4803c95e">91199630</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://www.worldwidefm.net/"><strong>⁠Worldwide FM</strong></a> - Independent Internet Radio<br/><strong>Before:</strong> <a href="https://www.worldwidefm.net/">⁠Worldwide FM</a> - Independent Internet Radio<br/><strong>After:</strong> ⭐ <a href="https://www.worldwidefm.net/"><strong>⁠Worldwide FM</strong></a> - Independent Internet Radio</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</guid>
+      <link>https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8</link>
+      <pubDate>Fri, 11 Dec 2026 16:44:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dff3c68abb22742d5f47366b85d2082692fad7f8">dff3c68a</a></p>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://pflix.net/music">⁠PFlix Music</a> - Browser Music</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</guid>
+      <link>https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32</link>
+      <pubDate>Wed, 09 Dec 2026 14:13:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 15 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/30817f120eeeda8ba509293cf2d17a828ef9dd32">30817f12</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[audio] <a href="https://github.com/peternaame-boop/ytm-player">⁠ytm-player</a> - YouTube Music TUI</li>
+<li>[audio] <a href="https://music.ak1ra.de5.net/">⁠am-hook</a> - Browser Music / <a href="https://github.com/itouakirai/am-hook">GitHub</a></li>
+<li>[audio] ⭐ <a href="https://www.nts.live/infinite-mixtapes/slow-focus"><strong>NTS Slow Focus</strong></a> or <a href="https://musicforprogramming.net/latest/"><strong>Music For Programming</strong></a> - Ambient / Concentration Mixes</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://xacnio.github.io/radiocove/"><strong>⁠Radiocove</strong></a> or <a href="https://github.com/zaps166/QMPlay2">QMPlay2</a> - Desktop Radio Clients<br/><strong>Before:</strong> <a href="https://xacnio.github.io/radiocove/">⁠Radiocove</a> or <a href="https://github.com/zaps166/QMPlay2">QMPlay2</a> - Desktop Radio Clients<br/><strong>After:</strong> ⭐ <a href="https://xacnio.github.io/radiocove/"><strong>⁠Radiocove</strong></a> or <a href="https://github.com/zaps166/QMPlay2">QMPlay2</a> - Desktop Radio Clients</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</guid>
+      <link>https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190</link>
+      <pubDate>Mon, 07 Dec 2026 14:42:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f3542c547a146a17689cd5bcfcf12b0308fad190">f3542c54</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://www.sputnikmusic.com/"><strong>Sputnikmusic</strong></a> - Ratings / Reviews<br/><strong>Before:</strong> <a href="https://www.sputnikmusic.com/">Sputnikmusic</a> - Staff &amp; User Album Reviews<br/><strong>After:</strong> ⭐ <a href="https://www.sputnikmusic.com/"><strong>Sputnikmusic</strong></a> - Ratings / Reviews</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>10 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</guid>
+      <link>https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff</link>
+      <pubDate>Sun, 06 Dec 2026 10:07:27 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0f25e604d04991b85455265312b7de0c5ed616ff">0f25e604</a></p>
+<h3>Added Links (10)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://www.reaper.fm/"><strong>Reaper</strong></a> / <a href="https://www.reapertips.com/">Tips</a> / <a href="https://www.realinks.net/">Resources</a> / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/reaper-note.md">Note</a></li>
+<li>[audio] <a href="https://www.audacityteam.org/">Audacity</a> / <a href="https://discord.com/invite/audacity">Discord</a> / <a href="https://github.com/audacity/audacity">GitHub</a></li>
+<li>[audio] <a href="https://www.ocenaudio.com/">ocenaudio</a></li>
+<li>[audio] <a href="https://septabee.nekoweb.org/">⁠septabee</a></li>
+<li>[audio] <a href="https://kirastudio.org/">KiraStudio</a> / <a href="https://github.com/BleuBleu/KiraStudioPublic">GitHub</a></li>
+<li>[audio] <a href="https://www.zrythm.org/en/index.html">Zrythm</a> / <a href="https://gitlab.zrythm.org/zrythm/zrythm">GitLab</a></li>
+<li>[audio] <a href="https://www.tracktion.com/products/waveform-free">Waveform</a></li>
+<li>[audio] <a href="https://lmms.io/">LMMS</a> / <a href="https://discord.com/invite/PruNxpG">Discord</a> / <a href="https://github.com/LMMS">GitHub</a></li>
+<li>[audio] <a href="https://qtractor.org/">Qtractor</a> / Linux</li>
+<li>[audio] <a href="https://apps.apple.com/us/app/garageband/id682658836?mt=12">Garageband</a> / macOS</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</guid>
+      <link>https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36</link>
+      <pubDate>Fri, 04 Dec 2026 13:50:24 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 21 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b033ec6b5c5c9944c4737f6629b7c6d6fee6cf36">b033ec6b</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[audio] <a href="https://loudl.top/">⁠loudl</a> - Tidal / Bandcamp / SoundCloud</li>
+<li>[audio] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/misc#wiki_.25B7_music_.2F_audio"><strong>Audio / Music Toys</strong></a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</guid>
+      <link>https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919</link>
+      <pubDate>Thu, 03 Dec 2026 07:58:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/697eeb267bc67628649d57ac5cebe2abc3b59919">697eeb26</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://xacnio.github.io/radiocove/">⁠Radiocove</a> or <a href="https://github.com/zaps166/QMPlay2">QMPlay2</a> - Desktop Radio Clients</li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[audio] <a href="https://github.com/zaps166/QMPlay2">QMPlay2</a> - Desktop Media / Radio Player</li>
+<li>[audio] <a href="https://github.com/ncmpcpp/ncmpcpp">ncmpc++</a> - Terminal-Based / macOS, Linux</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</guid>
+      <link>https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</link>
+      <pubDate>Wed, 02 Dec 2026 16:51:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be">bbfce7aa</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://aniplaylist.com/">AniPlaylist</a>, <a href="https://www.sakuraost.com/">SakuraOST</a>, <a href="https://osanime.com/">OSAnime</a>, <a href="https://vgmdb.net/">VGMdb</a>, <a href="https://discord.gg/hCw8VqJV8J">JMAX</a> or <a href="https://osanime.com/">OSAnime</a> - Anime Soundtracks</li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[audio] <a href="https://musicdex.org/">MusicDex</a>, <a href="https://aniplaylist.com/">AniPlaylist</a>, <a href="https://www.sakuraost.com/">SakuraOST</a>, <a href="https://osanime.com/">OSAnime</a>, <a href="https://vgmdb.net/">VGMdb</a>, <a href="https://discord.gg/hCw8VqJV8J">JMAX</a> or <a href="https://osanime.com/">OSAnime</a> - Anime Soundtracks</li>
+<li>[audio] <a href="https://vgm.mmosvc.com/">VGM</a> - Game Music Radio</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</guid>
+      <link>https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</link>
+      <pubDate>Tue, 01 Dec 2026 15:02:35 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561">157ebec5</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://gtamusic.fun/">GTA Music</a>, <a href="https://gtaradio.net/">⁠GTA Radio</a> or <a href="https://gtav-radio-nine.vercel.app/">GTA Radio Nine</a> - GTA Radio Stations</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://gtaradio.net/">⁠GTA Radio</a> or <a href="https://gtav-radio-nine.vercel.app/">GTA Radio Nine</a> - GTA Radio Stations</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</guid>
+      <link>https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</link>
+      <pubDate>Tue, 01 Dec 2026 04:42:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c">6974b665</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[audio] <a href="https://hostrider.com/">Coding Cat</a> - Lofi Radio / Nyan Cat&#x27;s Cousin</li>
+<li>[audio] <a href="https://github.com/haroldalan/singable">Singable</a> - Romanization, Translation &amp; Fetching for Spotify Web Player Lyrics</li>
+<li>[audio] <a href="https://github.com/haroldalan/singable">⁠Singable</a> - Word-by-Word Synced Lyrics, Romanization &amp; Translation for Spotify Web Player</li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[audio] <a href="https://github.com/haroldalan/spotify-karaoke">⁠Spotify Karaoke</a> - Fetching, Romanization &amp; Translation for Web Player Lyrics</li>
+<li>[audio] <a href="https://github.com/haroldalan/spotify-karaoke">⁠Spotify Karaoke</a> - Karaoke, Romanization + Translation for Spotify Web Player Lyrics</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</guid>
+      <link>https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</link>
+      <pubDate>Mon, 30 Nov 2026 06:12:15 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249">9999b47d</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://github.com/tonieninja/zenith-player">⁠Zenith</a> - YouTube Music Client / Windows, macOS, Linux</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://hostrider.com/">Coding Cat</a> - Lofi Radio / Nyan Cat&#x27;s Cousin</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>2 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</guid>
+      <link>https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</link>
+      <pubDate>Sun, 29 Nov 2026 06:49:17 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5">f8402eed</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[audio] <a href="https://thelisteningroom.net/">⁠The Listening Room</a> - DJ Mixes / Compilations</li>
+<li>[audio] <a href="https://rox.music/">⁠rox</a> - Audio Player / Windows, macOS, Linux / <a href="https://github.com/zealsprince/rox">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12</guid>
+      <link>https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12</link>
+      <pubDate>Sat, 28 Nov 2026 23:29:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 6 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12">0245ac6b</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[audio] ⭐ <a href="https://grapedjuice.github.io/ytm-rs/"><strong>⁠ytm-rs</strong></a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a><br/><strong>Before:</strong> <a href="https://grapedjuice.github.io/ytm-rs/">⁠ytm-rs</a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://grapedjuice.github.io/ytm-rs/"><strong>⁠ytm-rs</strong></a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>1 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991</guid>
+      <link>https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991</link>
+      <pubDate>Fri, 27 Nov 2026 09:40:08 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991">739c35d7</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://github.com/robbert-vdh/yabridge">⁠yabridge</a> - Run VST2, VST3 &amp; CLAP Plugins on Linux</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://metrolist.cc/">⁠Metrolist</a> - YouTube Music Client / Windows, macOS, Linux<br/><strong>Before:</strong> <a href="https://metrolist.meowery.eu/">⁠Metrolist</a> - YouTube Music Client / Windows, macOS, Linux<br/><strong>After:</strong> <a href="https://metrolist.cc/">⁠Metrolist</a> - YouTube Music Client / Windows, macOS, Linux</li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>3 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
+      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
+      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[audio] <a href="https://metrolist.meowery.eu/">⁠Metrolist</a> - YouTube Music Client / Windows, macOS, Linux</li>
+<li>[audio] <a href="https://hearhear.fm/">⁠HearHear</a>, <a href="https://www.concertarchives.org/">ConcertArchives</a> or <a href="https://www.entertainme.fun/">⁠EntertainMe</a> - Concert Tracking / Databases</li>
+<li>[audio] <a href="https://www.mixcloud.com/LateNightTalesOfficial/">⁠Late Night Tales</a> - Artist-Curated DJ Mixes</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://www.concertarchives.org/">ConcertArchives</a> or <a href="https://www.entertainme.fun/">⁠EntertainMe</a> - Concert Tracking / Database</li>
+</ul>]]></description>
+    </item>
+  </channel>
+</rss>

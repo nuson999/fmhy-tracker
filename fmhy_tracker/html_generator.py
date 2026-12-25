@@ -13,6 +13,7 @@ from rjsmin import jsmin
 
 from .change_level import with_levels
 from .config import config
+from .rss_generator import FEED_FOLDER, MAJOR_FEED, feed_label
 from .storage import atomic_write_text
 
 logger = logging.getLogger(__name__)
@@ -188,6 +189,26 @@ class HTMLGenerator:
                 for key, url in asset_urls.items():
                     history_html = history_html.replace("{{ " + key + "_url }}", url)
                 atomic_write_text(output_path.parent / "history.html", history_html)
+
+            feeds_path = self.template_dir / "feeds.html"
+            if feeds_path.is_file():
+                names = sorted(
+                    path.stem
+                    for path in (output_path.parent / FEED_FOLDER).glob("*.xml")
+                    if path.stem != MAJOR_FEED
+                )
+                items = "\n".join(
+                    f'        <li><a href="./{FEED_FOLDER}/{html.escape(name)}.xml">'
+                    f"{html.escape(feed_label(name))}</a></li>"
+                    for name in names
+                )
+                feeds_html = self._read_file(feeds_path).replace(
+                    "{{ category_feeds }}", items
+                )
+                feeds_html = feeds_html.replace(
+                    "{{ css_url }}", asset_urls.get("css", "")
+                )
+                atomic_write_text(output_path.parent / "feeds.html", feeds_html)
 
             if asset_urls:
                 current_assets = {Path(url).name for url in asset_urls.values()}
