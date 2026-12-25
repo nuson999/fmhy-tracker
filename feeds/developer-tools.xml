@@ -5,9 +5,21 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/developer-tools.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:02:52 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3</guid>
+      <link>https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3</link>
+      <pubDate>Fri, 25 Dec 2026 15:02:52 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3">a6074395</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[developer-tools] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_sfx_.2F_samples"><strong>Sound Effect Sites</strong></a><br/><strong>Before:</strong> ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_sfx_.2F_loops"><strong>Sound Effect Sites</strong></a><br/><strong>After:</strong> ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_sfx_.2F_samples"><strong>Sound Effect Sites</strong></a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>2 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
