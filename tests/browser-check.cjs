@@ -18,6 +18,31 @@ if (baselineHtml) {
 const launch = { headless: true };
 if (process.env.CHROME_PATH) launch.executablePath = process.env.CHROME_PATH;
 
+// The history page has its own script and data; HEAD may not have it, so no baseline.
+async function checkHistory(page) {
+  for (const [theme, width] of [['light', 1280], ['light', 320], ['dark', 375]]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.emulateMedia({ colorScheme: theme, reducedMotion: 'reduce' });
+    await page.goto('http://fmhy.test/history.html');
+    await page.locator('.link').first().waitFor();
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `history overflows at ${width}`);
+    assert.equal(await page.locator('.removed-link .history-address a').count(), 0, 'removed addresses must be plain text');
+    await assertTextContrast(page, `history ${theme} ${width}`);
+    await page.screenshot({ path: path.join(output, `after-history-${theme}-${width}.png`) });
+  }
+  await page.locator('#history-more').click();
+  assert.equal(await page.locator('#history-results > li').count(), 60);
+  await page.locator('#history-input').fill('wayback machine');
+  await page.waitForFunction(() => /match/.test(document.getElementById('history-status').textContent));
+  assert.match(page.url(), /q=wayback/);
+  const title = await page.locator('.history-name').first().textContent();
+  await page.locator('.history-name a').first().click();
+  await page.locator('.link').first().waitFor();
+  assert.match(page.url(), /link=/);
+  assert.equal(await page.locator('.history-name').first().textContent(), title);
+  await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
+}
+
 (async () => {
   fs.mkdirSync(output, { recursive: true });
   const browser = await chromium.launch(launch);
@@ -37,6 +62,8 @@ if (process.env.CHROME_PATH) launch.executablePath = process.env.CHROME_PATH;
       if (!file.startsWith(root + path.sep) || !fs.existsSync(file)) return route.fulfill({ status: 404 });
       await route.fulfill({ path: file });
     });
+    if (!baseline) await checkHistory(page);
+    await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto('http://fmhy.test/?starred=0');
     await page.locator('.link').first().waitFor();
     await page.screenshot({ path: path.join(output, baseline ? 'before-desktop.png' : 'after-desktop.png') });

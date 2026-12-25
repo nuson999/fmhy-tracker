@@ -27,6 +27,20 @@ def test_monitor_stops_on_git_publish_failure_and_checks_dispatch_response():
     assert '"sha": "${{ steps.publish.outputs.sha }}"' in dispatch_script
 
 
+def test_link_history_is_rebuilt_published_and_deployed():
+    """The page needs its data file next to it on GitHub Pages too."""
+    workflows = ROOT / ".github" / "workflows"
+    monitor = (workflows / "monitor.yml").read_text(encoding="utf-8")
+    pages = (workflows / "static.yml").read_text(encoding="utf-8")
+
+    rebuild = monitor.index("python main.py --generate-history")
+    assert monitor.index("--backfill-monthly") < rebuild
+    assert rebuild < monitor.index("- name: Commit and push last commit SHA")
+    assert "index.html history.html feed.xml monthly_commits.json data/" in monitor
+    assert "cp index.html history.html" in pages
+    assert "cp data/link_history.json public/data/" in pages
+
+
 def test_monitor_runs_queue_and_start_from_the_branch_tip():
     """A push run and a manual run once overlapped; the second push was rejected."""
     workflow = (ROOT / ".github" / "workflows" / "monitor.yml").read_text(

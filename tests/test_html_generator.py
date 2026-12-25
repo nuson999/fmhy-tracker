@@ -530,3 +530,17 @@ def test_upstream_github_link_lives_in_footer_not_header(temp_directory):
     footer = page[page.index("<footer") : page.index("</footer>")]
     assert "github.com/fmhy/edit" not in header
     assert 'href="https://github.com/fmhy/edit"' in footer
+
+
+def test_history_page_is_generated_and_kept_out_of_search_engines(temp_directory):
+    """It lists removed sites, some of them unsafe now."""
+    HTMLGenerator().generate({"commits": []}, str(temp_directory / "index.html"))
+
+    page = (temp_directory / "history.html").read_text(encoding="utf-8")
+    assert '<meta name="robots" content="noindex' in page
+    assert "{{" not in page
+    assets = re.findall(
+        r"static/dist/(?:styles|history)\.[a-f0-9]{16}\.(?:css|js)", page
+    )
+    assert len(assets) == 3
+    assert all((temp_directory / asset).is_file() for asset in assets)

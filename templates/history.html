@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Link history - FMHY Tracker</title>
+    <!-- Lists removed sites, some of them unsafe now: keep it out of search engines. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./favicon_io/favicon-32x32.png"
+    />
+    <script>
+      try {
+        var theme = localStorage.getItem("fmhy-theme") || "auto";
+      } catch (_) {
+        theme = "auto";
+      }
+      document.documentElement.dataset.theme =
+        theme === "auto"
+          ? matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light"
+          : theme;
+    </script>
+    <link rel="stylesheet" href="{{ css_url }}" />
+    <link rel="stylesheet" href="{{ history_css_url }}" />
+  </head>
+  <body>
+    <header role="banner">
+      <h1>Link history</h1>
+      <a class="history-back" href="./">← Latest changes</a>
+    </header>
+    <main>
+      <form class="history-search" id="history-form" role="search">
+        <input
+          type="search"
+          id="history-input"
+          class="search-input"
+          placeholder="Site name or address"
+          aria-label="Search every site by name or address"
+          autocomplete="off"
+        />
+      </form>
+      <p class="history-status" id="history-status" role="status">
+        Loading history…
+      </p>
+      <button type="button" class="page-btn" id="history-retry" hidden>
+        Try again
+      </button>
+      <h2 class="history-heading" id="history-heading" hidden></h2>
+      <ul class="link-list" id="history-results"></ul>
+      <button type="button" class="page-btn" id="history-more" hidden>
+        Show more
+      </button>
+    </main>
+    <footer class="footer" role="contentinfo">
+      <p>
+        Every link in the
+        <a
+          href="https://github.com/fmhy/edit"
+          target="_blank"
+          rel="noopener noreferrer"
+          >FMHY wiki</a
+        >
+        since August 2024. Past addresses are plain text: they may have changed
+        hands or been removed as unsafe.
+      </p>
+    </footer>
+    <script src="{{ history_js_url }}" defer></script>
+  </body>
+</html>

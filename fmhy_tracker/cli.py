@@ -43,6 +43,12 @@ def main():
         help="Backfill monthly data with historical commits from the current month",
     )
 
+    parser.add_argument(
+        "--generate-history",
+        action="store_true",
+        help="Rebuild the per-link history behind history.html",
+    )
+
     args = parser.parse_args()
 
     tracker = FMHYTracker(
@@ -55,6 +61,9 @@ def main():
         tracker.generate_monthly_data()
     elif args.backfill_monthly:
         tracker.backfill_monthly_data()
+    elif args.generate_history:
+        tracker.update_removal_reasons()
+        tracker.generate_link_history()
     else:
         tracker.run(
             generate_html=not args.no_html,

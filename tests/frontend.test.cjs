@@ -394,3 +394,76 @@ test("the minor setting is shared in the URL and overrides the saved preference"
   a.run("restoreStateFromUrl()");
   assert.equal(a.run("state.showMinor"), false);
 });
+
+function historyPage(data, search = "") {
+  const elements = new Map();
+  const context = vm.createContext({
+    console, URLSearchParams, AbortSignal, setTimeout, clearTimeout,
+    module: {},
+    window: { location: { search, pathname: "/history.html" } },
+    document: {
+      getElementById: (id) => {
+        if (!elements.has(id)) elements.set(id, { innerHTML: "", textContent: "", hidden: false });
+        return elements.get(id);
+      },
+    },
+    fetch: async () => {
+      if (!data) throw new Error("offline");
+      return { ok: true, json: async () => data };
+    },
+  });
+  vm.runInContext(
+    fs.readFileSync(path.join(__dirname, "../static/history.js"), "utf8"),
+    context,
+  );
+  return { run: (code) => vm.runInContext(code, context), html: (id) => elements.get(id) };
+}
+const historyData = {
+  since: "2024-08-07T12:23:35Z",
+  pages: ["video"],
+  commits: [["aaaaaaaaaa", "2024-08-07"], ["bbbbbbbbbb", "2025-03-01"], ["cccccccccc", "2026-01-02"]],
+  reasons: [["Removed Gone as it <b>shut</b> down.", "jan-2026"]],
+  sites: [
+    ["Alpha", "https://alpha.new/", 1, [0], [["a", 0], ["u", 1, "https://alpha.old/"]], ["AlphaTV"]],
+    ["Gone", "https://gone.example/", 0, [], [["a", 1], ["r", 2, 0]]],
+    ["Not Alpha", "https://x.example/", 0, [0], [["a", 2]]],
+  ],
+};
+
+test("removed addresses are plain text and stated reasons are escaped with their source", async () => {
+  const page = historyPage(historyData, "?link=gone.example");
+  await page.run("load()");
+  const html = page.html("history-results").innerHTML;
+  assert.doesNotMatch(html, /href="https:\/\/gone\.example/);
+  assert.match(html, /Removed Jan 2, 2026/);
+  assert.match(html, /it &lt;b&gt;shut/);
+  assert.match(html, /href="https:\/\/fmhy\.net\/posts\/jan-2026"/);
+});
+
+test("history finds a site by old name or old address and ranks exact names first", async () => {
+  const page = historyPage(historyData, "?link=https%3A%2F%2Falpha.old");
+  await page.run("load()");
+  const html = page.html("history-results").innerHTML;
+  assert.match(html, /https:\/\/alpha\.old\/ → https:\/\/alpha\.new\//);
+  assert.match(html, /Already listed when tracking began/);
+  assert.doesNotMatch(html, /href="https:\/\/alpha\.old/);
+  assert.equal(page.run('searchSites(view.sites, "alphatv")[0].name'), "Alpha");
+  assert.equal(page.run('searchSites(view.sites, "alpha").map((s) => s.name).join()'), "Alpha,Not Alpha");
+  assert.equal(page.run('searchSites(view.sites, "  ").length'), 0);
+});
+
+test("history offers a retry when its data cannot be loaded", async () => {
+  const page = historyPage(null);
+  await page.run("load()");
+  assert.equal(page.html("history-retry").hidden, false);
+  assert.match(page.html("history-status").textContent, /Could not load/);
+});
+
+test("dashboard rows link to history only when the link has one", () => {
+  const a = app({ commits: [] });
+  const href = (item) => a.run(`renderHistoryLink(${JSON.stringify(item)})`);
+  assert.match(href(link("alpha")), /history\.html\?link=example\.com%2Falpha"/);
+  assert.equal(href(link("alpha", "new", "unsafe")), "");
+  assert.equal(href({ link: "* **Note** - text", source: "video" }), "");
+  assert.equal(href({ link: "* ↪️ **[Anime](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video)**", source: "video" }), "");
+});

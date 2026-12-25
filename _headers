@@ -1,0 +1,7 @@
+# Cloudflare Pages: keep stored link data out of search engines.
+/data/*
+  X-Robots-Tag: noindex, nofollow
+/history
+  X-Robots-Tag: noindex, nofollow
+/history.html
+  X-Robots-Tag: noindex, nofollow

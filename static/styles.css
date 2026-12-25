@@ -1264,6 +1264,12 @@ mark {
   margin-bottom: 4px;
 }
 
+.link .history-link {
+  margin-left: auto;
+  color: var(--md-text-secondary);
+  font-size: 0.75rem;
+}
+
 .resource-meta .source-badge,
 .resource-meta .link-badge {
   margin: 0;

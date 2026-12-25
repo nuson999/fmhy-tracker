@@ -641,6 +641,17 @@ function dedupeLinks(links) {
   });
 }
 
+// Pages whose links have no history: site pages, posts and the warning list.
+const UNTRACKED_SOURCE = /\/|^(feedback|index|posts|sandbox|startpage|unsafe)$/;
+// Lines that only point to another part of the wiki.
+const WIKI_POINTER = /↪|^\*\s*(⭐\s*)?(\*\*)?\[[^\]]+\]\([^)]*(freemediaheckyeah\/wiki|\/\/(www\.)?fmhy\.net)/i;
+function renderHistoryLink(item) {
+  const url = String(item.link ?? "").match(/\]\((https?:[^)]+)\)/i)?.[1];
+  if (!url || UNTRACKED_SOURCE.test(item.source) || WIKI_POINTER.test(item.link)) return "";
+  const address = url.trim().replace(/^https?:\/\//i, "").replace(/\/+$/, "");
+  return `<a class="history-link" href="./history.html?link=${encodeURIComponent(address)}">History</a>`;
+}
+
 // Render a single commit
 function renderCommit(commit) {
   const filteredAdded = commit.added;
@@ -693,7 +704,7 @@ function renderCommit(commit) {
             return `<li class="link added-link ${typeClass}">
             <div class="resource-meta"><span class="source-badge">${escapeHtml(
               item.source,
-            )}</span> ${badge}</div><div class="resource-content">${renderCachedLink(item, commit)}</div>
+            )}</span> ${badge}${renderHistoryLink(item)}</div><div class="resource-content">${renderCachedLink(item, commit)}</div>
             ${item.type === "updated" && item.relatedLink ? `<details class="change-details" data-change-id="${escapeAttribute(changeIdentity(item, commit))}" ${expandedChanges.has(changeIdentity(item, commit)) || previousLinkMatches ? 'open' : ''}><summary>What changed?</summary><div class="change-before"><strong>Before</strong> ${renderPreviousLink(item, commit)}</div><div><strong>After</strong> ${renderCachedLink(item, commit)}</div></details>` : ""}
           </li>`;
           })
@@ -713,7 +724,7 @@ function renderCommit(commit) {
             return `<li class="link removed-link">
             <div class="resource-meta"><span class="source-badge">${escapeHtml(
               item.source,
-            )}</span> <span class="link-badge removed-badge">Removed</span></div><div class="resource-content">${renderCachedLink(item, commit, true)}</div>
+            )}</span> <span class="link-badge removed-badge">Removed</span>${renderHistoryLink(item)}</div><div class="resource-content">${renderCachedLink(item, commit, true)}</div>
           </li>`;
           })
           .join("")}
@@ -921,9 +932,13 @@ function updateSummaryStats() {
 // Quiet stretches can hold only minor updates: say so instead of looking broken.
 function renderEmptyState() {
   const hidden = state.showMinor ? 0 : getFilterView().minorCount;
+  const query = state.searchQuery.trim();
+  const history = query
+    ? `<p><a href="./history.html?q=${encodeURIComponent(query)}">Search all link history for “${escapeHtml(query)}”</a></p>`
+    : "";
   return hidden
-    ? `<div class="no-changes"><p>No major changes match. ${hidden} minor ${hidden === 1 ? "update is" : "updates are"} hidden.</p><button type="button" class="page-btn" data-show-minor>Show minor updates</button></div>`
-    : '<div class="no-changes">No matching changes found. Try removing a filter or changing your search.</div>';
+    ? `<div class="no-changes"><p>No major changes match. ${hidden} minor ${hidden === 1 ? "update is" : "updates are"} hidden.</p><button type="button" class="page-btn" data-show-minor>Show minor updates</button>${history}</div>`
+    : `<div class="no-changes">No matching changes found. Try removing a filter or changing your search.${history}</div>`;
 }
 // Render all commits
 function renderCommits({ syncUrl = true } = {}) {

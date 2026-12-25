@@ -22,6 +22,7 @@ It's particularly useful for staying up-to-date with new resources added to the 
 - Generates RSS 2.0 feed for tracking changes
 - RSS feed includes all commits with detailed link changes
 - Autodiscovery support for RSS readers
+- Link history page: search every site listed since August 2024 and see when it was added, moved, starred or removed
 - Optional Telegram notification when starred (⭐ or 🌟) links are added, updated or removed
 - Avoids advancing the stored commit SHA when new commit processing fails
 - Warns in the run log after 10 consecutive upstream commits produce no classified link changes
@@ -129,6 +130,30 @@ The tracker automatically generates an RSS 2.0 feed at `feed.xml`.
 python main.py --no-rss
 ```
 
+### Link history
+
+`history.html` searches every site the wiki has listed since August 2024, by name or address, and shows
+when it was added, changed address, gained or lost its star, was removed or came back. Each site has a
+shareable `?link=` address, and dashboard rows link to it.
+
+- `data/archive/YYYY-MM.json` keeps every past month's commits. `python main.py --generate-history`
+  (run by the monitor workflow) replays them with the current month into `data/link_history.json`.
+- A site is identified by its address. A new address joins the same history only when one line kept the
+  name and swapped the address; unclear cases stay separate. Moves between pages, second listings and
+  removals undone within a day are not events.
+- Removal reasons are quoted only when one of FMHY's monthly posts states them, with a link to the post
+  (`data/removal_reasons.json`). They are never inferred.
+- Only addresses FMHY lists today are clickable; past ones are plain text. The page is `noindex`, and
+  `_headers` says the same for its data on Cloudflare Pages.
+- Site pages, posts, the unsafe-sites list and the adult page FMHY dropped in 2024 are not tracked.
+
+To rebuild all archives from scratch, use a clone (the GitHub API leaves out large patches):
+
+```bash
+git clone --bare --single-branch https://github.com/fmhy/edit.git ../fmhy-edit.git
+python -m fmhy_tracker.history_backfill ../fmhy-edit.git
+```
+
 ### Telegram notifications
 
 After each scheduled run publishes, the workflow sends one Telegram message listing the starred
@@ -207,7 +232,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Expanded change details survive filtering and page navigation during the current visit.
 - The “Historical” toggle sits above the list, opposite the update time; its accessible name gives the archive's month. Month history is merged with recent commits and loaded only on request. Failed requests offer Retry.
 - The “Minor” switch beside it adds updates that only touch secondary links or the description. It is off by default, its count follows the other filters, the choice is remembered and shared as `minor` in the URL, and an empty list offers to show the minor updates it hides.
-- When a month ends, its commits move to `data/archive/YYYY-MM.json` and the month file starts over; the RSS feed reads both.
+- When a month ends, its commits move to `data/archive/YYYY-MM.json` and the month file starts over; the RSS feed and the link history read both.
+- “History” on a row, “All link history” beside the update time and an empty search result lead to `history.html`, which loads its own script and data only there.
 - The generator embeds the available archive month before download. Filters reset through their own controls (the All chip, All categories, the search clear button); there is no separate clear-all button or result count.
 - Search is debounced by 120 ms; normalized text, rendered link markup, sorted commits, and row collections are cached in memory.
 - Facet counts and matching rows are computed together and reused during pagination. Unchanged category controls retain their DOM; off-screen resource layout is deferred by the browser.

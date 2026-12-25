@@ -1,5 +1,6 @@
 """FMHY Tracker - Monitor changes in the FMHY repository."""
 
+import base64
 import json
 import logging
 import re
@@ -15,6 +16,7 @@ from .change_level import change_level, with_levels
 from .html_generator import HTMLGenerator
 from .rss_generator import RSSGenerator
 from .config import config
+from .link_history import parse_reasons, post_month, write_index
 from .storage import atomic_write_text
 
 logger = logging.getLogger(__name__)
@@ -293,6 +295,9 @@ class FMHYTracker:
             identifier = self.extract_link_identifier(item["link"])
             unpaired.setdefault(identifier, []).append(index)
 
+        # Needed to know which page lost the line when an update moves it.
+        previous_sources = {}
+
         def url_of(item):
             match = re.search(r"\]\(([^)]+)\)", item["link"])
             return match.group(1) if match else item["link"]
@@ -315,6 +320,7 @@ class FMHYTracker:
                 for candidate in candidates:
                     if is_close(item, removed_links[candidate]):
                         previous[index] = removed_links[candidate]["link"]
+                        previous_sources[index] = removed_links[candidate]["source"]
                         candidates.remove(candidate)
                         break
 
@@ -325,6 +331,8 @@ class FMHYTracker:
                 categorized_item["type"] = "updated"
                 categorized_item["relatedLink"] = previous[index]
                 categorized_item["level"] = change_level(item["link"], previous[index])
+                if previous_sources[index] != item["source"]:
+                    categorized_item["relatedSource"] = previous_sources[index]
             else:
                 categorized_item["type"] = "new"
             categorized_added.append(categorized_item)
@@ -712,6 +720,7 @@ class FMHYTracker:
                 "added": added,
                 "removed": removed,
                 "isMonthlyHistorical": True,
+                **self._landing_time(commit),
             }
 
             existing_commits.append(commit_data)
@@ -723,7 +732,7 @@ class FMHYTracker:
         )
 
     @staticmethod
-    def _archive_path(output_file: str, month: str) -> Path:
+    def archive_path(output_file: str, month: str) -> Path:
         return Path(output_file).parent / "data" / "archive" / f"{month}.json"
 
     def _archive_past_months(self, output_file: str, current_month: str) -> None:
@@ -742,7 +751,7 @@ class FMHYTracker:
             is_kept = commit_month in past or (
                 commit_month
                 and commit_month < current_month
-                and self._archive_path(output_file, commit_month).is_file()
+                and self.archive_path(output_file, commit_month).is_file()
             )
             if is_kept:
                 entry = {**commit, "isMonthlyHistorical": True}
@@ -750,7 +759,7 @@ class FMHYTracker:
                 past.setdefault(commit_month, []).append(entry)
 
         for month, commits in past.items():
-            path = self._archive_path(output_file, month)
+            path = self.archive_path(output_file, month)
             stored = self.load_existing_monthly_data(str(path)).get("commits", [])
             merged = {commit.get("sha"): commit for commit in stored}
             for commit in commits:
@@ -817,7 +826,16 @@ class FMHYTracker:
         }
 
         try:
-            content = json.dumps(data, indent=2, ensure_ascii=False)
+            if Path(output_file).parent.name == "archive":
+                # Finished months hardly change: one commit per line, no indent.
+                rows = ",\n".join(
+                    json.dumps(commit, ensure_ascii=False) for commit in sorted_commits
+                )
+                data.pop("commits")
+                head = json.dumps(data, ensure_ascii=False)[:-1]
+                content = f'{head}, "commits": [\n{rows}\n]}}\n'
+            else:
+                content = json.dumps(data, indent=2, ensure_ascii=False)
             atomic_write_text(Path(output_file), content)
             logger.info(
                 "Monthly data saved to %s (%s total commits, %s new)",
@@ -845,7 +863,16 @@ class FMHYTracker:
             "added": added,
             "removed": removed,
             "isHistorical": is_historical,
+            **self._landing_time(commit),
         }
+
+    @staticmethod
+    def _landing_time(commit: Dict) -> Dict:
+        """When the commit landed, if that differs from when it was written."""
+        details = commit.get("commit", {})
+        landed = (details.get("committer") or {}).get("date")
+        written = (details.get("author") or {}).get("date")
+        return {"committed": landed} if landed and landed != written else {}
 
     def _process_historical_commits(
         self, count: int, exclude_shas: List[str] = None
@@ -1086,6 +1113,40 @@ class FMHYTracker:
                     zero_change_streak,
                 )
 
+    def generate_link_history(self) -> None:
+        """Rebuild the per-link history behind history.html from the stored months."""
+        output = write_index(self.config.monthly_output_file)
+        logger.info("Link history saved to %s", output)
+
+    def update_removal_reasons(self) -> None:
+        """Read new or edited monthly posts, where FMHY explains some removals.
+
+        Optional detail: when GitHub fails, keep what is stored and try next run.
+        """
+        path = Path(self.config.monthly_output_file).parent / "data"
+        path = path / "removal_reasons.json"
+        posts = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+        url = f"https://api.github.com/repos/{self.repo}/contents/docs/posts"
+        try:
+            changed = False
+            for post in self._github_get(url).json():
+                name = post["name"]
+                stored = posts.get(name, {})
+                if not post_month(name) or stored.get("sha") == post["sha"]:
+                    continue
+                blob = self._github_get(post["git_url"]).json()["content"]
+                text = base64.b64decode(blob).decode("utf-8")
+                posts[name] = {"sha": post["sha"], "reasons": parse_reasons(text)}
+                changed = True
+        except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+            logger.warning("Could not refresh removal reasons: %s", e)
+            return
+        if changed:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            atomic_write_text(
+                path, json.dumps(posts, ensure_ascii=False, indent=1) + "\n"
+            )
+
     def generate_html(self, output_file: str = "index.html") -> bool:
         """Generate HTML report from the latest data.
 
@@ -1115,7 +1176,7 @@ class FMHYTracker:
         now = datetime.now(timezone.utc)
         since = (now - timedelta(days=self.config.rss_days)).isoformat()
         monthly_file = self.config.monthly_output_file
-        archives = self._archive_path(monthly_file, since[:7]).parent.glob("*.json")
+        archives = self.archive_path(monthly_file, since[:7]).parent.glob("*.json")
         files = [monthly_file] + sorted(
             str(path) for path in archives if path.stem >= since[:7]
         )

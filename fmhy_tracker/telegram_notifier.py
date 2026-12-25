@@ -21,8 +21,9 @@ from typing import Any
 
 import requests
 
-from .change_level import STAR_TOKENS, is_starred, item_level
+from .change_level import is_starred, item_level
 from .config import config
+from .markdown_link import parse_markdown_link
 
 logger = logging.getLogger(__name__)
 
@@ -132,38 +133,6 @@ def collect_starred_link_changes(data: dict[str, Any]) -> list[dict[str, str]]:
                     change["previous_link"] = previous
                 changes.append(change)
     return changes
-
-
-MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
-
-
-def parse_markdown_link(markdown_link: str) -> dict[str, str]:
-    """Extract the display name, main URL and description from one FMHY line.
-
-    Only the main (first) link keeps its URL. Every other link in the line,
-    such as mirrors, GitHub or Discord, is reduced to its label (owner's
-    choice: one URL per entry). A bold plain-text name such as
-    `**Electron Tools** - [App Store](...)` names the entry instead of the
-    first link's label.
-    """
-    text = re.sub(r"^\*\s*", "", markdown_link.strip())
-    text = re.sub(rf"^(?:{'|'.join(STAR_TOKENS)})\s*", "", text)
-    bold_name = re.match(r"\*\*([^*\[\]]+)\*\*", text)
-    text = re.sub(r"\*\*([^*]+)\*\*", r"\1", text)
-
-    match = MARKDOWN_LINK.search(text)
-    if not match:
-        return {"name": text, "url": "", "description": ""}
-
-    description = MARKDOWN_LINK.sub(r"\1", text[match.end() :].strip())
-    description = re.sub(r"^[-/,]\s*", "", description)
-    description = " ".join(description.split()).replace(" /", " |")
-    name = bold_name.group(1) if bold_name else match.group(1)
-    return {
-        "name": name.strip(),
-        "url": match.group(2).strip(),
-        "description": description,
-    }
 
 
 def format_notification_message(changes: list[dict[str, str]]) -> str:

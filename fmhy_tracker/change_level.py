@@ -19,10 +19,14 @@ def is_starred(link: str) -> bool:
     return any(star in link for star in STAR_TOKENS)
 
 
+def normalize_url(url: str) -> str:
+    """The form used to compare addresses: no scheme, no trailing slash."""
+    return re.sub(r"^https?://", "", url.strip(), flags=re.IGNORECASE).rstrip("/")
+
+
 def _main_url(link: str) -> str:
     match = _URL.search(link)
-    url = match.group(1) if match else ""
-    return re.sub(r"^https?://", "", url.strip(), flags=re.IGNORECASE).rstrip("/")
+    return normalize_url(match.group(1)) if match else ""
 
 
 def change_level(link: str, previous: str) -> str:

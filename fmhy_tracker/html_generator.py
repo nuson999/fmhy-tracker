@@ -124,18 +124,28 @@ class HTMLGenerator:
 
             # Content hashes let browsers reuse unchanged assets across data updates.
             output_path = Path(output_file)
+            history_path = self.template_dir / "history.html"
             asset_urls = {}
             if "{{ css_url }}" in template or "{{ js_url }}" in template:
                 asset_dir = output_path.parent / "static" / "dist"
                 asset_dir.mkdir(parents=True, exist_ok=True)
-                for name, extension, content in (
+                assets = [
                     ("styles", "css", cssmin(css_content)),
                     ("app", "js", jsmin(js_content)),
-                ):
+                ]
+                if history_path.is_file():
+                    history_css = self._read_file(self.static_dir / "history.css")
+                    history_js = self._read_file(self.static_dir / "history.js")
+                    assets += [
+                        ("history", "css", cssmin(history_css)),
+                        ("history", "js", jsmin(history_js)),
+                    ]
+                for name, extension, content in assets:
                     digest = hashlib.sha256(content.encode("utf-8")).hexdigest()[:16]
                     filename = f"{name}.{digest}.{extension}"
                     atomic_write_text(asset_dir / filename, content)
-                    asset_urls[extension] = f"static/dist/{filename}"
+                    key = f"history_{extension}" if name == "history" else extension
+                    asset_urls[key] = f"static/dist/{filename}"
 
             # Embed only archive metadata so the label is useful before download.
             data = dict(data)
@@ -168,16 +178,21 @@ class HTMLGenerator:
             html_content = html_content.replace("{{ js_content }}", js_content)
             html_content = html_content.replace("{{ data_json }}", data_json)
             html_content = self._apply_telegram_link(html_content)
-            for extension, url in asset_urls.items():
-                html_content = html_content.replace("{{ " + extension + "_url }}", url)
+            for key, url in asset_urls.items():
+                html_content = html_content.replace("{{ " + key + "_url }}", url)
 
             # Write output file
             atomic_write_text(output_path, html_content)
+            if "history_js" in asset_urls:
+                history_html = self._read_file(history_path)
+                for key, url in asset_urls.items():
+                    history_html = history_html.replace("{{ " + key + "_url }}", url)
+                atomic_write_text(output_path.parent / "history.html", history_html)
 
             if asset_urls:
                 current_assets = {Path(url).name for url in asset_urls.values()}
                 generated_asset = re.compile(
-                    r"(?:styles|app)\.[a-f0-9]{16}\.(?:css|js)\Z"
+                    r"(?:styles|app|history)\.[a-f0-9]{16}\.(?:css|js)\Z"
                 )
                 for asset_path in asset_dir.iterdir():
                     if (

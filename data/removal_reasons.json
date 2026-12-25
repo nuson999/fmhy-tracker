@@ -1,0 +1,1140 @@
+{
+ "Nov-2025.md": {
+  "sha": "56fee67da17e265e0999afb1936d49763d417f49",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "DramaGo",
+    "text": "Removed DramaGo as they seem to have shut down."
+   },
+   {
+    "kind": "n",
+    "subject": "Character.AI",
+    "text": "Unstarred Character.AI due to the ongoing removal of popular characters and user dissatisfaction with increasing restrictions/filters."
+   }
+  ]
+ },
+ "april-2023.md": {
+  "sha": "fd679fedd06179dafa66c8f8035a391d0a8bbff9",
+  "reasons": []
+ },
+ "april-2024.md": {
+  "sha": "db6ca52a5d984b70d7a068a5c482969b093f6bc8",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "free-mp3-download",
+    "text": "Removed free-mp3-download as they've shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "HolyUnblocker",
+    "text": "Removed HolyUnblocker as they've"
+   },
+   {
+    "kind": "r",
+    "subject": "WSA",
+    "text": "Removed WSA as support for it has been dropped."
+   }
+  ]
+ },
+ "april-2025.md": {
+  "sha": "71c2d18fec552d50dd1dc7423d5269a7c7f02f11",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "star for Bark",
+    "text": "Removed star for Bark as it's limited, and star for Tortoise TTS as it doesn't sound good, and instead starred TTS Online, which sounds better and has a 10k daily character limit."
+   },
+   {
+    "kind": "r",
+    "subject": "The Last Disaster",
+    "text": "Removed The Last Disaster from Audio DDL as they've shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "TOTV",
+    "text": "Removed TOTV from Live TV as every channel seems to be YouTube videos now."
+   },
+   {
+    "kind": "n",
+    "subject": "Plex",
+    "text": "Unstarred Plex as they've made remote streaming paid only, and increased their prices at the same time."
+   },
+   {
+    "kind": "n",
+    "subject": "PSArips",
+    "text": "Unstarred PSArips as their download process is very annoying."
+   },
+   {
+    "kind": "n",
+    "subject": "Bookracy",
+    "text": "Unstarred Bookracy as it's been having issues for a while now."
+   }
+  ]
+ },
+ "april-2026.md": {
+  "sha": "7bcc7110e97e34510c1a287fbbceb7f8cc21e44f",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "P-Stream",
+    "text": "Removed P-Stream as their owners have decided to step back from the project."
+   },
+   {
+    "kind": "r",
+    "subject": "Tampermonkey",
+    "text": "Removed Tampermonkey as it's had various issues over the years with things like their privacy policy, going closed-source, updates causing data loss, etc. and there's better options anyways (ScriptCat, Violentmonkey, Firemonkey)."
+   },
+   {
+    "kind": "r",
+    "subject": "RTINGS",
+    "text": "Removed RTINGS as they've gone fully paid."
+   },
+   {
+    "kind": "n",
+    "subject": "ReVanced",
+    "text": "Unstarred ReVanced as Morphe is now stable enough to replace it + has more active development."
+   },
+   {
+    "kind": "n",
+    "subject": "Trakt",
+    "text": "Unstarred Trakt as they're now forcing users onto v3 design which is missing many features compared to previous version."
+   }
+  ]
+ },
+ "aug-2023.md": {
+  "sha": "75a72cc4adab1db14ef0cb5c0d5cb2eb91dc246f",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Bromite",
+    "text": "Removed Bromite as they've stopped updates,"
+   },
+   {
+    "kind": "r",
+    "subject": "AI Text Detectors",
+    "text": "Removed AI Text Detectors as they're known for"
+   },
+   {
+    "kind": "n",
+    "subject": "SoftArchive",
+    "text": "Unstarred SoftArchive in Software as people have become annoyed with their"
+   },
+   {
+    "kind": "n",
+    "subject": "LookMovie",
+    "text": "Unstarred LookMovie in Streaming as people don't like the fact 1080p is behind"
+   },
+   {
+    "kind": "n",
+    "subject": "QuickBoost",
+    "text": "Unstarred QuickBoost in Tweaking as the app doesn't give details as to what"
+   },
+   {
+    "kind": "n",
+    "subject": "Sockshare",
+    "text": "Unstarred Sockshare in Streaming as their original domain died, and it doesn't"
+   },
+   {
+    "kind": "r",
+    "subject": "AnimeKaizoku",
+    "text": "Removed AnimeKaizoku from Anime Streaming as they've shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "DeepFloyd",
+    "text": "Removed DeepFloyd from Image Generators as it's been paused for over a month."
+   }
+  ]
+ },
+ "aug-2024.md": {
+  "sha": "df5c2413f8922f6040707a7f9ee992fe0f7260ce",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Fmovies",
+    "text": "Removed Fmovies as it's been offline for weeks. We've replaced it with"
+   },
+   {
+    "kind": "r",
+    "subject": "Cipher Files",
+    "text": "Removed Cipher Files as they've shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "Homeworkify",
+    "text": "Removed Homeworkify as they've shut down."
+   }
+  ]
+ },
+ "aug-2025.md": {
+  "sha": "57c853af0468eb04770e61c5a8c71135650d2998",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "nsw2u, nswdl, ps4pkg, and game-2u",
+    "text": "Removed nsw2u, nswdl, ps4pkg, and game-2u as they've been targeted and shut down by the FBI."
+   },
+   {
+    "kind": "r",
+    "subject": "InstallGentoo Wiki",
+    "text": "Removed InstallGentoo Wiki as it's been taken over by trolls. As of now the site should be avoided (NSFL content), but we'll consider re-adding if the situation ever gets handled."
+   },
+   {
+    "kind": "r",
+    "subject": "HuggingChat",
+    "text": "Removed HuggingChat as it's shut down. Note that HuggingFace still works; it's only chat that's gone."
+   },
+   {
+    "kind": "r",
+    "subject": "Cobalt",
+    "text": "Removed Cobalt from YT downloaders as it no longer supports YouTube. Note that it still supports other video sites, so we've kept it in other sections it fits in."
+   },
+   {
+    "kind": "r",
+    "subject": "Masquerade Repacks",
+    "text": "Removed Masquerade Repacks as they've called it quits; note that Kaos itself is still going strong."
+   }
+  ]
+ },
+ "aug-2026.md": {
+  "sha": "bd46d7d986aa9c46cf09533fbe18be4867683d1e",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Cromite",
+    "text": "Removed Cromite as its now 3 major chromium versions behind, has many bugs, and the dev has said they're taking a break, we'll re-add in the future if it makes a comeback."
+   }
+  ]
+ },
+ "dec-2023.md": {
+  "sha": "d1e589cf76a9f51390be088ce427d39da7ab2707",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "NovaAI",
+    "text": "Removed NovaAI as they've"
+   },
+   {
+    "kind": "r",
+    "subject": "both LocalCDN and Decentraleyes",
+    "text": "Removed both LocalCDN and Decentraleyes as they're redundant with"
+   },
+   {
+    "kind": "n",
+    "subject": "12ft.io",
+    "text": "Unstarred 12ft.io as it can no longer bypass non-JavaScript based paywalls."
+   },
+   {
+    "kind": "r",
+    "subject": "FileListing",
+    "text": "Removed FileListing as they've shut down their servers."
+   },
+   {
+    "kind": "r",
+    "subject": "GreaseMonkey",
+    "text": "Removed GreaseMonkey as it hasn't been updated in 3 years + has a possible"
+   }
+  ]
+ },
+ "dec-2024.md": {
+  "sha": "2b3e5352fb077e172e5f78f8a368339982b3697d",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "free WARP keys",
+    "text": "Removed free WARP keys as they're being revoked now."
+   },
+   {
+    "kind": "r",
+    "subject": "DramaCool",
+    "text": "Removed DramaCool as they're shutting down. We're aware GogoAnime has also stopped updates, but we're waiting for more news before removing them."
+   },
+   {
+    "kind": "r",
+    "subject": "both SusFlix and BFlix",
+    "text": "Removed both SusFlix and BFlix as they've been offline for over a week."
+   },
+   {
+    "kind": "n",
+    "subject": "multiple streaming sites",
+    "text": "Unstarred multiple streaming sites as we had so many stars they became meaningless. Before vs. After."
+   },
+   {
+    "kind": "n",
+    "subject": "Claude",
+    "text": "Unstarred Claude as the free tier is too limited now."
+   },
+   {
+    "kind": "n",
+    "subject": "ClearURLs",
+    "text": "Unstarred ClearURLs as it's mostly redundant with adblockers like uBO."
+   }
+  ]
+ },
+ "dec-2025.md": {
+  "sha": "0f1e7183a6b6508dff59cfc02b5a2e497e666ece",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Anadius",
+    "text": "Removed Anadius as they've decided to step down. It may be re-added in the future if someone new steps up to maintain it."
+   },
+   {
+    "kind": "r",
+    "subject": "ContextSearch",
+    "text": "Removed ContextSearch as it's been removed by Firefox. It seems to be causing issues, and in some cases flooding sites with requests. We're unsure if it's purposefully malicious or a mistake by its developer, but regardless, it's…"
+   }
+  ]
+ },
+ "dec-2026.md": {
+  "sha": "61eb05dad8ad4dabe040108ab18ce9a05136b2c2",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "ReVanced",
+    "text": "Removed ReVanced as people have moved onto other options now."
+   },
+   {
+    "kind": "r",
+    "subject": "Ova Games",
+    "text": "Removed Ova Games as they now have fake redirects on every single file link."
+   },
+   {
+    "kind": "r",
+    "subject": "Sober",
+    "text": "Removed Sober as it has many long-standing issues and isn't updated frequently."
+   }
+  ]
+ },
+ "feb-2024.md": {
+  "sha": "cb25633f908c40b6409edf8d3dbcacd4955f433f",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Tachiyomi",
+    "text": "Removed Tachiyomi as it is"
+   },
+   {
+    "kind": "r",
+    "subject": "ReVanced Extended",
+    "text": "Removed ReVanced Extended in YouTube Apps as it's been"
+   },
+   {
+    "kind": "r",
+    "subject": "Nitter",
+    "text": "Removed Nitter in Frontends as the lead dev decided to"
+   },
+   {
+    "kind": "r",
+    "subject": "Erai-Raws",
+    "text": "Removed Erai-Raws in Anime DDL as they're closing registrations."
+   },
+   {
+    "kind": "r",
+    "subject": "WorldCinema",
+    "text": "Removed WorldCinema in Video DDL as they've gone premium only."
+   },
+   {
+    "kind": "r",
+    "subject": "/r/ApkApps Megathread",
+    "text": "Removed /r/ApkApps Megathread as it's no longer updated."
+   },
+   {
+    "kind": "r",
+    "subject": "Lunar Client",
+    "text": "Removed Lunar Client in Minecraft Launchers as it's closed-source and their"
+   },
+   {
+    "kind": "n",
+    "subject": "LibreWolf",
+    "text": "Unstarred LibreWolf as Mullvad Browser is a similar project with"
+   },
+   {
+    "kind": "n",
+    "subject": "Zoo",
+    "text": "Unstarred Zoo in AI Chatbots as it's no longer unlimited."
+   },
+   {
+    "kind": "n",
+    "subject": "Phind",
+    "text": "Unstarred Phind in AI Chatbots as it no longer offers free GPT-4."
+   }
+  ]
+ },
+ "feb-2025.md": {
+  "sha": "f49a7856902ed86110f655e2d0cbba017af4e317",
+  "reasons": [
+   {
+    "kind": "n",
+    "subject": "Firehawk52",
+    "text": "Unstarred Firehawk52 as Deezer ARLs are being nuked instantly now."
+   },
+   {
+    "kind": "n",
+    "subject": "IPALibrary and replaced it with CodeVN",
+    "text": "Unstarred IPALibrary and replaced it with CodeVN, as this is where IPALibrary sources its apps."
+   }
+  ]
+ },
+ "feb-2026.md": {
+  "sha": "5f30ee5bbd42f029b0dc12a849ef2a5d1ee4b182",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "BATO.to",
+    "text": "Removed BATO.to as their staff has been threatened, and they've been forced to shut down the site."
+   },
+   {
+    "kind": "r",
+    "subject": "EeveeSpotifyReborn",
+    "text": "Removed EeveeSpotifyReborn as it's been archived."
+   },
+   {
+    "kind": "r",
+    "subject": "MangaPark",
+    "text": "Removed MangaPark as their site is redirecting to ads now."
+   }
+  ]
+ },
+ "jan-2024.md": {
+  "sha": "1a102f6d9ad9fd07907cbae6dc2476ef47303aa3",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "SevenGamers",
+    "text": "Removed SevenGamers as they've"
+   },
+   {
+    "kind": "r",
+    "subject": "YasDL",
+    "text": "Removed YasDL as they uploaded a version of StarDock with the same malware"
+   },
+   {
+    "kind": "r",
+    "subject": "Torrentz2",
+    "text": "Removed Torrentz2 as they've stopped indexing new torrents."
+   },
+   {
+    "kind": "n",
+    "subject": "LookMovie",
+    "text": "Unstarred LookMovie as they've added a"
+   },
+   {
+    "kind": "n",
+    "subject": "Ideogram",
+    "text": "Unstarred Ideogram as it's no longer unlimited."
+   },
+   {
+    "kind": "r",
+    "subject": "EveryNoiseAtOnce",
+    "text": "Removed EveryNoiseAtOnce as the dev has been"
+   },
+   {
+    "kind": "r",
+    "subject": "CryptoStorm",
+    "text": "Removed CryptoStorm as it's possibly unsafe."
+   }
+  ]
+ },
+ "jan-2025.md": {
+  "sha": "b4376839dae40aaff74926d026ebb9bf5ddd7f84",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Filehaus",
+    "text": "Removed Filehaus as they've shut down."
+   },
+   {
+    "kind": "n",
+    "subject": "GoGoAnime",
+    "text": "Unstarred GoGoAnime as they're no longer adding new content."
+   }
+  ]
+ },
+ "jan-2026.md": {
+  "sha": "c6dd194a550bfedc9e0250e177a3beb5a7fbd3a5",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "CrocDB",
+    "text": "Removed CrocDB as they've been hit by DMCA."
+   },
+   {
+    "kind": "r",
+    "subject": "the IcebergCharts website",
+    "text": "Removed the IcebergCharts website as they've been hacked a few times now, and can't figure out why it's happening. We may re-add it in the future if they figure it out. Note that we'll keep the subreddit in its place for now."
+   },
+   {
+    "kind": "r",
+    "subject": "CanvasBlocker",
+    "text": "Removed CanvasBlocker as it's Firefox-only, and FF has this built-in now; it can also apparently make fingerprinting worse in some cases and isn't maintained well anymore."
+   },
+   {
+    "kind": "r",
+    "subject": "FTV and WAC",
+    "text": "Removed FTV and WAC from Live Sports as both are now gone."
+   },
+   {
+    "kind": "r",
+    "subject": "Foxified",
+    "text": "Removed Foxified as it's suddenly filling results with ads."
+   },
+   {
+    "kind": "n",
+    "subject": "OnTheSpot",
+    "text": "Unstarred OnTheSpot as it will be losing Spotify support soon."
+   },
+   {
+    "kind": "n",
+    "subject": "Windsurf",
+    "text": "Unstarred Windsurf in Coding AIs as its limits and free models aren't as good anymore."
+   }
+  ]
+ },
+ "july-2023.md": {
+  "sha": "4aaf76bc0210d25f78008b0ee2883fde34fe0386",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Soap2Day",
+    "text": "Removed Soap2Day in Streaming Sites as they've shut down."
+   },
+   {
+    "kind": "n",
+    "subject": "JustChill",
+    "text": "Unstarred JustChill in Streaming Sites as they've been dealing with DDoS"
+   },
+   {
+    "kind": "r",
+    "subject": "Rinzry",
+    "text": "Removed Rinzry in Video Download as drive generators no longer work."
+   },
+   {
+    "kind": "r",
+    "subject": "Mudome",
+    "text": "Removed Mudome in Audio Streaming as it turned into a NSFW site."
+   },
+   {
+    "kind": "r",
+    "subject": "Demonoid",
+    "text": "Removed Demonoid as they've gone private."
+   },
+   {
+    "kind": "n",
+    "subject": "Imgur",
+    "text": "Unstarred Imgur in Image Hosts as they've mass-deleted everything not tied to"
+   },
+   {
+    "kind": "n",
+    "subject": "IVPN",
+    "text": "Unstarred IVPN as they've decided to remove"
+   },
+   {
+    "kind": "r",
+    "subject": "Chromium",
+    "text": "Removed Chromium from the Unsafe List, as some people feel strongly that"
+   }
+  ]
+ },
+ "july-2024.md": {
+  "sha": "51d371942c841de5ef8f88385eedf9da1b32f28b",
+  "reasons": [
+   {
+    "kind": "n",
+    "subject": "XDM + Motrix; neither is updated",
+    "text": "Unstarred XDM + Motrix; neither is updated as often as other big download managers"
+   }
+  ]
+ },
+ "july-2025.md": {
+  "sha": "72e28f8dddca818739ed808c5399ce2c4a0765b8",
+  "reasons": [
+   {
+    "kind": "n",
+    "subject": "G-MEH",
+    "text": "Unstarred G-MEH as it tends to have outdated plugins, disabled pages, and people feel there are better options."
+   },
+   {
+    "kind": "n",
+    "subject": "SystemRequirementsLab",
+    "text": "Unstarred SystemRequirementsLab as people don't feel it's very useful anymore."
+   },
+   {
+    "kind": "n",
+    "subject": "Comfy Online",
+    "text": "Unstarred Comfy Online as it has older / more limited models than other starred options."
+   },
+   {
+    "kind": "r",
+    "subject": "Awesome Piracy",
+    "text": "Removed Awesome Piracy as it's no longer maintained very well. No disrespect intended - Awesome Piracy is older than FMHY and inspired us in a lot of ways early on; if it starts getting maintained better, we'll consider re-adding it."
+   }
+  ]
+ },
+ "july-2026.md": {
+  "sha": "b884cf168f8837538e30e3c3b52aac64d0d942dc",
+  "reasons": [
+   {
+    "kind": "n",
+    "subject": "GOG-Games",
+    "text": "Unstarred GOG-Games as they're shutting down in 90 days."
+   }
+  ]
+ },
+ "jun-2023.md": {
+  "sha": "f3ff4d68b7f010bf5dc87f107252b6c54ca327ec",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "and unstarred RARBG",
+    "text": "Removed and unstarred RARBG as they have decided to"
+   },
+   {
+    "kind": "n",
+    "subject": "Mullvad",
+    "text": "Unstarred Mullvad in VPNs as they are"
+   },
+   {
+    "kind": "n",
+    "subject": "MagicBrush",
+    "text": "Unstarred MagicBrush in AI Image Generators. Not quite as good as other free"
+   },
+   {
+    "kind": "n",
+    "subject": "Authy",
+    "text": "Unstarred Authy in Privacy Tools as it's not open-source."
+   },
+   {
+    "kind": "n",
+    "subject": "Awesome ChatGPT",
+    "text": "Unstarred Awesome ChatGPT as it's no longer updated."
+   }
+  ]
+ },
+ "june-2024.md": {
+  "sha": "a239797926b133919143d47720e88758ee3e7169",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "both moo and media drives",
+    "text": "Removed both moo and media drives as neither work anymore."
+   },
+   {
+    "kind": "r",
+    "subject": "The Movie Archive",
+    "text": "Removed The Movie Archive as it's shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "Subscene",
+    "text": "Removed Subscene as they've closed."
+   },
+   {
+    "kind": "r",
+    "subject": "neofetch",
+    "text": "Removed neofetch as it's been archived."
+   },
+   {
+    "kind": "n",
+    "subject": "Bloxstrap",
+    "text": "Unstarred Bloxstrap as the"
+   },
+   {
+    "kind": "n",
+    "subject": "NextDNS",
+    "text": "Unstarred NextDNS as their filter lists include negligent ones (like energized) which cause a bunch of issues, including fmhy.net getting blocked."
+   }
+  ]
+ },
+ "june-2025.md": {
+  "sha": "cf61b80c8e54a8c28bbac41a248777e2466659e9",
+  "reasons": [
+   {
+    "kind": "n",
+    "subject": "OOMoye",
+    "text": "Unstarred OOMoye as their library seems a lot smaller now, and their search is still broken."
+   }
+  ]
+ },
+ "june-2026.md": {
+  "sha": "b3752fb1e24a0cc62490f200403a29fb1eac3e25",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "AnimeKai (and yflix)",
+    "text": "Removed AnimeKai (and yflix) as their datacenter caught fire and they're no longer able to continue the projects."
+   },
+   {
+    "kind": "r",
+    "subject": "Fluxy Repacks",
+    "text": "Removed Fluxy Repacks as they're shutting down."
+   },
+   {
+    "kind": "r",
+    "subject": "AnimeTosho",
+    "text": "Removed AnimeTosho as they're shutting down."
+   }
+  ]
+ },
+ "mar-2025.md": {
+  "sha": "b0bcbaed3c0256c444b4e9b0f24b9d380421f7a3",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Malwarebytes crack",
+    "text": "Removed Malwarebytes crack as it no longer works."
+   },
+   {
+    "kind": "n",
+    "subject": "Go Speed",
+    "text": "Unstarred Go Speed as people don't feel it's as good as other options anymore."
+   }
+  ]
+ },
+ "mar-2026.md": {
+  "sha": "b59ef8a8639ab13b1d1ff040c4fa15f628aebf06",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Duolingo",
+    "text": "Removed Duolingo as it has bad privacy, and has gained a rep for being a poor way to learn a language."
+   },
+   {
+    "kind": "r",
+    "subject": "Pollinations",
+    "text": "Removed Pollinations from AI sections as they're restricting their best models to paid users only now."
+   }
+  ]
+ },
+ "march-2024.md": {
+  "sha": "98e16cfec66fc158cc2a03d20ea430688860502d",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Vendetta",
+    "text": "Removed Vendetta from Android as the devs have"
+   },
+   {
+    "kind": "r",
+    "subject": "TTV LOL",
+    "text": "Removed TTV LOL as it stopped working."
+   },
+   {
+    "kind": "n",
+    "subject": "bypass.vip and FastForward",
+    "text": "Unstarred bypass.vip and FastForward as they"
+   },
+   {
+    "kind": "n",
+    "subject": "Claude",
+    "text": "Unstarred Claude in chatbots as it requires email + phone number and doesn't"
+   },
+   {
+    "kind": "n",
+    "subject": "Harmonoid",
+    "text": "Unstarred Harmonoid as it's no longer being updated and has 100+ issues on"
+   }
+  ]
+ },
+ "may-2023.md": {
+  "sha": "62506a05d187313cf9d9da08780cb08fb08a8c46",
+  "reasons": [
+   {
+    "kind": "n",
+    "subject": "Soft98",
+    "text": "Unstarred Soft98 in Software as most downloads are dead."
+   },
+   {
+    "kind": "r",
+    "subject": "Midjourney",
+    "text": "Removed Midjourney in Image Gen as it's"
+   }
+  ]
+ },
+ "may-2024.md": {
+  "sha": "50e884445b1e5b735ee56913a505e51a65cd1470",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "MrGamingStreams",
+    "text": "Removed MrGamingStreams as they've shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "IDM Activation Script",
+    "text": "Removed IDM Activation Script as it's been archived."
+   }
+  ]
+ },
+ "may-2025.md": {
+  "sha": "2dfa31fa60b115764f7687120131c5e32e12fc29",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "ReVanced MMT",
+    "text": "Removed ReVanced MMT as it's no longer maintained."
+   }
+  ]
+ },
+ "may-2026.md": {
+  "sha": "ed72074b4e77c5cc90c761ed82b3c089c06bd90f",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "GenP",
+    "text": "Removed GenP as they are stepping down. Thank you to their team for all the years of hard work."
+   },
+   {
+    "kind": "r",
+    "subject": "Myrient",
+    "text": "Removed Myrient as it's officially closed now. Rest in peace, it will be sorely missed. Thank you to their team for running it for so long."
+   },
+   {
+    "kind": "r",
+    "subject": "NekoGram + added to our unsafe list",
+    "text": "Removed NekoGram + added to our unsafe list as it seems they were transmitting peoples account-phone numbers to one of their TG bots via a hidden backdoor. Their devs are claiming they had no malicious intention, but the situation is…"
+   },
+   {
+    "kind": "r",
+    "subject": "BlockTheSpot",
+    "text": "Removed BlockTheSpot as it's been archived."
+   },
+   {
+    "kind": "r",
+    "subject": "both Soft98 + DownloadHa",
+    "text": "Removed both Soft98 + DownloadHa as no one can get either to work anymore. We'll keep an eye on them and re-add if either ever starts working again in the future."
+   },
+   {
+    "kind": "n",
+    "subject": "Grok",
+    "text": "Unstarred Grok in Official Model Sites since its limits have been getting worse for free users (they are trying to push users towards paid plans) and they are actively blocking many email domain names including those used for temp mail.…"
+   },
+   {
+    "kind": "n",
+    "subject": "Arena",
+    "text": "Unstarred Arena as they've removed some of their better models."
+   }
+  ]
+ },
+ "nov-2023.md": {
+  "sha": "b43808cf55484bf616168be465b705bb3963465b",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "CrackHub",
+    "text": "Removed CrackHub as they've sadly decided to"
+   },
+   {
+    "kind": "n",
+    "subject": "PromptJungle",
+    "text": "Unstarred PromptJungle in Online Image Generators as their bot is broken and"
+   },
+   {
+    "kind": "n",
+    "subject": "Photopea",
+    "text": "Unstarred Photopea as they caused a bunch of drama in the privacy community by"
+   },
+   {
+    "kind": "r",
+    "subject": "Privacy Pass",
+    "text": "Removed Privacy Pass from extensions as it no longer works."
+   }
+  ]
+ },
+ "nov-2024.md": {
+  "sha": "da2ff5cbe64b1b01c29f41c0c0516f7eda341348",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Mutaz",
+    "text": "Removed Mutaz as they no longer host cracked software."
+   },
+   {
+    "kind": "r",
+    "subject": "Fey",
+    "text": "Removed Fey as the free tier is too limited now."
+   },
+   {
+    "kind": "n",
+    "subject": "BetterDiscord",
+    "text": "Unstarred BetterDiscord as it runs poorly for many people due to bad optimization, and there are better options like Vencord."
+   },
+   {
+    "kind": "n",
+    "subject": "OlaMovies",
+    "text": "Unstarred OlaMovies as they now require Google logins."
+   },
+   {
+    "kind": "n",
+    "subject": "PDALife",
+    "text": "Unstarred PDALife as many apps are outdated, their official app isn't maintained, and there are better sites."
+   },
+   {
+    "kind": "n",
+    "subject": "Not Diamond",
+    "text": "Unstarred Not Diamond as it isn't unlimited anymore."
+   },
+   {
+    "kind": "n",
+    "subject": "ElevenLabs",
+    "text": "Unstarred ElevenLabs as it's capped at 10 mins, limiting its usefulness."
+   }
+  ]
+ },
+ "nov-2026.md": {
+  "sha": "a5fa9744830aa0d598eaf18d86a6d105669583e7",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "SpotiFLAC (desktop)",
+    "text": "Removed SpotiFLAC (desktop) as Spotify is threatening legal action on them."
+   },
+   {
+    "kind": "r",
+    "subject": "Streamed",
+    "text": "Removed Streamed as its shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "APKCombo",
+    "text": "Removed APKCombo as its been down for 3 weeks now, if it ever makes a comeback we'll re add it."
+   },
+   {
+    "kind": "n",
+    "subject": "Gemini",
+    "text": "Unstarred Gemini as Flash + Pro were paywalled on Oct 9th."
+   }
+  ]
+ },
+ "oct-2023.md": {
+  "sha": "f81e5129e9f17d78940447787c844d6306328a2c",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "RSLOAD",
+    "text": "Removed RSLOAD, as they have uploaded a version of Malwarebytes bundled with"
+   },
+   {
+    "kind": "r",
+    "subject": "marin.moe",
+    "text": "Removed marin.moe from Anime Streaming as it is redirecting to an unrelated"
+   },
+   {
+    "kind": "r",
+    "subject": "AdGuard Extra and other adblock defenders",
+    "text": "Removed AdGuard Extra and other adblock defenders as they are"
+   },
+   {
+    "kind": "r",
+    "subject": "SteamSkins",
+    "text": "Removed SteamSkins as Steam dropped support for them in the latest update."
+   },
+   {
+    "kind": "r",
+    "subject": "Saikou",
+    "text": "Removed Saikou from Android Anime as their GitHub repository has been DMCA'd."
+   },
+   {
+    "kind": "r",
+    "subject": "Uptobox",
+    "text": "Removed Uptobox from File Hosts as their data center was"
+   }
+  ]
+ },
+ "oct-2024.md": {
+  "sha": "3137da70efd4498e39fd18e0a35211348a04afc3",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Essential",
+    "text": "Removed Essential from Minecraft mods as they have a history of malicious practices and there are better options anyway."
+   },
+   {
+    "kind": "r",
+    "subject": "Slider",
+    "text": "Removed Slider as they've been shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "AnimeOut",
+    "text": "Removed AnimeOut as they've closed signups."
+   },
+   {
+    "kind": "n",
+    "subject": "LookMovie",
+    "text": "Unstarred LookMovie as they've locked 720p behind a paywall."
+   },
+   {
+    "kind": "n",
+    "subject": "Modyolo and LiteAPKs",
+    "text": "Unstarred Modyolo and LiteAPKs as both mislabel releases from other groups as their own and tag apps as newer versions than actually exist in order to get more downloads."
+   },
+   {
+    "kind": "n",
+    "subject": "Gemini",
+    "text": "Unstarred Gemini as many people consider it less useful than other AI."
+   },
+   {
+    "kind": "n",
+    "subject": "Duolingo",
+    "text": "Unstarred Duolingo as there are better ways to learn languages."
+   },
+   {
+    "kind": "n",
+    "subject": "Tixati",
+    "text": "Unstarred Tixati as it's closed-source and there are better options like qBit, Transmission, and Deluge."
+   }
+  ]
+ },
+ "oct-2025.md": {
+  "sha": "c0b296c6ef4e8203df2ab0a209c16799d1a6463c",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "ComicK",
+    "text": "Removed ComicK as they had to remove all of their content. Such a huge amount of material, both popular and obscure, has been ripped from the internet. Truly unfortunate. They will be very missed. Thank you to ComicK for all the years of…"
+   },
+   {
+    "kind": "r",
+    "subject": "ReVanced",
+    "text": "Removed ReVanced in Android Audio as it no longer blocks Spotify ads, and instead moved it to YouTube Music, as it still works fine for that."
+   },
+   {
+    "kind": "n",
+    "subject": "Cobalt (in audio ripping, not video)",
+    "text": "Unstarred Cobalt (in audio ripping, not video) as it's SoundCloud + Newgrounds only, making it less useful than it was."
+   },
+   {
+    "kind": "n",
+    "subject": "Koalageddon",
+    "text": "Unstarred Koalageddon in DLC unlockers, as V1/V2 are both archived and no longer updated."
+   }
+  ]
+ },
+ "oct-2026.md": {
+  "sha": "b07982f4250b941b2d34244cd875540cc0c8affc",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "GOG Games",
+    "text": "Removed GOG Games as it's now officially offline. Huge thank you and respect to their team for maintaining such a uniquely high-quality site for so long."
+   },
+   {
+    "kind": "r",
+    "subject": "UnTrap (Distraction-Free YouTube Extension)",
+    "text": "Removed UnTrap (Distraction-Free YouTube Extension) as they seem to of put many useful features behind a paywall."
+   },
+   {
+    "kind": "r",
+    "subject": "UnionCrax",
+    "text": "Removed UnionCrax as they're stepping down."
+   }
+  ]
+ },
+ "sept-2023.md": {
+  "sha": "75e5c3e2abff352a7b4ecc9423e3cc8e7b1133cd",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "FileCR",
+    "text": "Removed FileCR as they've been"
+   },
+   {
+    "kind": "r",
+    "subject": "AnonFiles",
+    "text": "Removed AnonFiles as they've decided to quit due to people"
+   },
+   {
+    "kind": "n",
+    "subject": "WinRAR",
+    "text": "Unstarred WinRAR in File Archivers. People feel it's not as useful anymore"
+   },
+   {
+    "kind": "r",
+    "subject": "RVX",
+    "text": "Removed RVX from the ReVanced section as it's been"
+   },
+   {
+    "kind": "r",
+    "subject": "PDF Drive",
+    "text": "Removed PDF Drive in PDF Sites as downloads no longer work."
+   },
+   {
+    "kind": "r",
+    "subject": "Poe",
+    "text": "Removed Poe in AI Chatbots as it's now limited to 10 daily messages (or 100 in"
+   },
+   {
+    "kind": "r",
+    "subject": "the \"Everything I Know\" wiki",
+    "text": "Removed the \"Everything I Know\" wiki from Indexes as they've gone"
+   }
+  ]
+ },
+ "sept-2024.md": {
+  "sha": "2fe273f52c1bfe5748a9e7b28a1af5bd17272a9e",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "SusFlix",
+    "text": "Removed SusFlix as it's been down for over a week."
+   },
+   {
+    "kind": "r",
+    "subject": "Lantern",
+    "text": "Removed Lantern as its limit is low (250mb daily) and it's closed-source."
+   },
+   {
+    "kind": "r",
+    "subject": "Lexica",
+    "text": "Removed Lexica as they're removing the free tier."
+   },
+   {
+    "kind": "n",
+    "subject": "APKPure",
+    "text": "Unstarred APKPure due to their poor privacy policy and low-quality apps."
+   },
+   {
+    "kind": "n",
+    "subject": "ROMhacking",
+    "text": "Unstarred ROMhacking as they're going archive-only."
+   },
+   {
+    "kind": "n",
+    "subject": "Morphic",
+    "text": "Unstarred Morphic as they will no longer be using paid models for searching."
+   },
+   {
+    "kind": "n",
+    "subject": "sdk.vercel",
+    "text": "Unstarred sdk.vercel as it requires an account for the better models."
+   }
+  ]
+ },
+ "sept-2025.md": {
+  "sha": "f4fe214f976a635de31bad5ee14b6ec5e8e39679",
+  "reasons": []
+ },
+ "sept-2026.md": {
+  "sha": "6add447d8479270f6126f354f5c78ceb6c14669f",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "nitter + xcancel",
+    "text": "Removed nitter + xcancel as both have been forced to shut down by X."
+   },
+   {
+    "kind": "n",
+    "subject": "Netlify",
+    "text": "Unstarred Netlify as they no longer provide their 10GB / 100GB bandwidth plan, and have instead switched to a credit system that gives much less."
+   },
+   {
+    "kind": "n",
+    "subject": "squid(wtf)",
+    "text": "Unstarred squid(wtf) as it it now only supports KHInsider & JioSaavn."
+   }
+  ]
+ }
+}

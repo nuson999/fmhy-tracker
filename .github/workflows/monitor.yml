@@ -114,12 +114,20 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python main.py --backfill-monthly
 
+      # After every step that writes commits, so the page covers this run too.
+      # Non-fatal: the last good history stays, and the tracker's own data still publishes.
+      - name: Rebuild link history
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python main.py --generate-history
+
       - name: Commit and push last commit SHA and generated files
         id: publish
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add last_commit_sha.txt fmhy_data.json index.html feed.xml monthly_commits.json data/ static/dist/
+          git add last_commit_sha.txt fmhy_data.json index.html history.html feed.xml monthly_commits.json data/ static/dist/
           if ! git diff --staged --quiet; then
             git commit -m "Update tracker data and webpage"
             git push
