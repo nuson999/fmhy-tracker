@@ -300,17 +300,5 @@
 <li>[reading] <a href="https://www.rivestream.app/manga">Rive Manga</a>, <a href="https://rivestream.ru/manga">2</a> / <a href="https://rentry.co/rivestream">Status</a> / <a href="https://discord.gg/6xJmJja8fV">Discord</a></li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</guid>
-      <link>https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6</link>
-      <pubDate>Wed, 25 Nov 2026 13:15:49 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/ce8a8d73cb393c5b341186980d6dfe5c2403b5b6">ce8a8d73</a></p>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[reading] <a href="https://bmanga.dedyn.io/">⁠bManga</a> - Multi-Site Manga Aggregator</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>
