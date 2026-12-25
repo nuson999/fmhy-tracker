@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 22:49:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:54:02 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/516b35ae44169eca73c1d780aceba48f05f6cf0a</guid>
+      <link>https://github.com/fmhy/edit/commit/516b35ae44169eca73c1d780aceba48f05f6cf0a</link>
+      <pubDate>Fri, 25 Dec 2026 00:09:56 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/516b35ae44169eca73c1d780aceba48f05f6cf0a">516b35ae</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://7movies.mn/"><strong>7Movies</strong></a>, <a href="https://7shows.st/">2</a>, <a href="https://7movies.la/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7movies.fyi/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a><br/><strong>Before:</strong> 🌟 <a href="https://7movies.mn/"><strong>7Movies</strong></a>, <a href="https://7shows.st/">2</a>, <a href="https://7movies.la/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7movies.fyi/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a><br/><strong>After:</strong> 🌟 <a href="https://7movies.mn/"><strong>7Movies</strong></a>, <a href="https://7shows.st/">2</a>, <a href="https://7movies.la/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7movies.fyi/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a></li>
+<li>[video] ⭐ <a href="https://moanatv.live/"><strong>moanatv.</strong></a>, <a href="https://moanatv.lfmx.app/beta">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/moanatv">Status</a> / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://moanatv.live/"><strong>moanatv.</strong></a>, <a href="https://moanatv.lfmx.app/beta">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/moanatv">Status</a> / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://moanatv.live/"><strong>moanatv.</strong></a>, <a href="https://moanatv.lfmx.app/beta">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/moanatv">Status</a> / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>23 added, 77 updated, 40 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>
@@ -250,19 +263,6 @@
 <li>[mobile] ⭐ <a href="https://pairvpn.com/hotspot"><strong>PairVPN Hotspot</strong></a>, <a href="https://github.com/viktor-svirsky/tether">Tether</a> or <a href="https://github.com/c12n/ferry">⁠Ferry</a> - Create Mobile Hotspots</li>
 <li>[reading] <a href="https://vdoc.pub/">VDOC.PUB</a></li>
 <li>[video] <a href="https://dramanice.boo/">⁠DramaNice</a> - TV / Movies</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>2 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/eefe9aa90b24516b85017f87a4d39bdc123c26f8</guid>
-      <link>https://github.com/fmhy/edit/commit/eefe9aa90b24516b85017f87a4d39bdc123c26f8</link>
-      <pubDate>Wed, 23 Dec 2026 00:09:53 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/eefe9aa90b24516b85017f87a4d39bdc123c26f8">eefe9aa9</a></p>
-<h3>Updated Links (2)</h3>
-<ul>
-<li>[video] 🌟 <a href="http://movy.sc/"><strong>Movy</strong></a> or <a href="http://www.racz.to">Racz</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="http://movy.sc/"><strong>Movy</strong></a> or <a href="http://www.racz.to">Racz</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="http://movy.sc/"><strong>Movy</strong></a> or <a href="http://www.racz.to">Racz</a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
-<li>[video] ⭐ <a href="https://chillflix.lol/"><strong>Chillflix</strong></a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://chillflix.lol/"><strong>Chillflix</strong></a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://chillflix.lol/"><strong>Chillflix</strong></a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a></li>
 </ul>]]></description>
     </item>
   </channel>
