@@ -1,8 +1,39 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-25T23:32:57.779084Z",
-  "totalCommits": 85,
+  "generatedAt": "2026-12-26T05:46:16.614352Z",
+  "totalCommits": 87,
   "commits": [
+    {
+      "sha": "007e2e38ee9a3d7b6afd321f0a8183d98bd65081",
+      "date": "2026-12-26T04:00:52Z",
+      "message": "fix(nfo): toggle & search bugs, banner order, wave SVG & styling polish (#8006)",
+      "added": [],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
+    {
+      "sha": "d99f5113305814fdd7055c4ab2cb7c31010b26f5",
+      "date": "2026-12-26T00:09:35Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/bpjvTntjz)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/bpjvTntjz)",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[Cuebox](https://cuebox.tv/)** or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Cuebox](https://cuebox.tv/)** or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "a60743956e8919bcb8dc6ed6befd911cef658fd3",
       "date": "2026-12-25T15:02:52Z",

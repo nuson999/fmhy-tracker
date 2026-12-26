@@ -5,9 +5,31 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 23:32:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:46:13 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>No changes</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/007e2e38ee9a3d7b6afd321f0a8183d98bd65081</guid>
+      <link>https://github.com/fmhy/edit/commit/007e2e38ee9a3d7b6afd321f0a8183d98bd65081</link>
+      <pubDate>Sat, 26 Dec 2026 04:00:52 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> fix(nfo): toggle &amp; search bugs, banner order, wave SVG &amp; styling polish (#8006)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/007e2e38ee9a3d7b6afd321f0a8183d98bd65081">007e2e38</a></p>
+<p>No link changes in this commit.</p>]]></description>
+    </item>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/d99f5113305814fdd7055c4ab2cb7c31010b26f5</guid>
+      <link>https://github.com/fmhy/edit/commit/d99f5113305814fdd7055c4ab2cb7c31010b26f5</link>
+      <pubDate>Sat, 26 Dec 2026 00:09:35 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/d99f5113305814fdd7055c4ab2cb7c31010b26f5">d99f5113</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://catflix.mov/"><strong>Catflix</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/bpjvTntjz">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://catflix.mov/"><strong>Catflix</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/bpjvTntjz">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://catflix.mov/"><strong>Catflix</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/bpjvTntjz">Discord</a></li>
+<li>[video] ⭐ <a href="https://cuebox.tv/"><strong>Cuebox</strong></a> or <a href="https://reelix.ac/">Reelix</a> - 4K / External Subs / Ad-Toggle<br/><strong>Before:</strong> ⭐ <a href="https://cuebox.tv/"><strong>Cuebox</strong></a> or <a href="https://reelix.ac/">Reelix</a> - 4K / External Subs / Ad-Toggle<br/><strong>After:</strong> ⭐ <a href="https://cuebox.tv/"><strong>Cuebox</strong></a> or <a href="https://reelix.ac/">Reelix</a> - 4K / External Subs / Ad-Toggle</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>10 added, 38 updated, 5 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3</guid>

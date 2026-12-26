@@ -1,11 +1,42 @@
 {
-  "lastUpdated": "2026-12-25T23:32:57.306224Z",
-  "totalAdded": 0,
+  "lastUpdated": "2026-12-26T05:46:13.491002Z",
+  "totalAdded": 2,
   "totalRemoved": 0,
   "totalNew": 0,
-  "totalUpdated": 0,
+  "totalUpdated": 2,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "d99f5113305814fdd7055c4ab2cb7c31010b26f5",
+      "date": "2026-12-26T00:09:35Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/bpjvTntjz)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/bpjvTntjz)",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[Cuebox](https://cuebox.tv/)** or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Cuebox](https://cuebox.tv/)** or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isHistorical": false
+    },
+    {
+      "sha": "007e2e38ee9a3d7b6afd321f0a8183d98bd65081",
+      "date": "2026-12-26T04:00:52Z",
+      "message": "fix(nfo): toggle & search bugs, banner order, wave SVG & styling polish (#8006)",
+      "added": [],
+      "removed": [],
+      "isHistorical": false
+    },
     {
       "sha": "a60743956e8919bcb8dc6ed6befd911cef658fd3",
       "date": "2026-12-25T15:02:52Z",
@@ -1245,61 +1276,8 @@
         }
       ],
       "isHistorical": true
-    },
-    {
-      "sha": "5f8cddd4f73f2616168c7be4436f7587ea16955a",
-      "date": "2026-12-24T00:10:00Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "level": "cosmetic"
-        },
-        {
-          "link": "* ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)",
-          "level": "cosmetic"
-        }
-      ],
-      "removed": [],
-      "isHistorical": true
-    },
-    {
-      "sha": "0604000829e376f001dd98e76adca674b6f349d4",
-      "date": "2026-12-23T07:08:11Z",
-      "message": "updated 3 pages",
-      "added": [
-        {
-          "link": "* 🌐 **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
-          "source": "developer-tools",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Awesome Billionaire Wealth Simulators](https://github.com/rarelygoeshere/Awesome-Billionaire-Wealth-Sim) - Billionaire Wealth Simulators",
-          "source": "misc",
-          "type": "new"
-        },
-        {
-          "link": "* [⁠Fieldwatch](https://github.com/OffGridPete/Fieldwatch) - Receive-Only Wi-Fi & Bluetooth LE Observer / [X](https://x.com/OGridPete)",
-          "source": "privacy",
-          "type": "new"
-        }
-      ],
-      "removed": [
-        {
-          "link": "* 🌐 **[Skills](https://skills.sh/)** or **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
-          "source": "developer-tools",
-          "type": "removed"
-        }
-      ],
-      "isHistorical": true
     }
   ],
-  "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "a60743956e8919bcb8dc6ed6befd911cef658fd3"
+  "zeroChangeStreak": 1,
+  "zeroChangeStreakThroughSha": "007e2e38ee9a3d7b6afd321f0a8183d98bd65081"
 }

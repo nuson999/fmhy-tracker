@@ -254,22 +254,5 @@
 <li>[file-tools] <a href="https://new.fileditch.com/">FileDitch</a> - 150GB / 45 Days / <a href="https://discord.gg/gACnap5kKx">Discord</a></li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>2 added, 1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</guid>
-      <link>https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08</link>
-      <pubDate>Thu, 26 Nov 2026 01:37:14 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/05305b2a5ae5efc8fe4624298d03984231a40c08">05305b2a</a></p>
-<h3>Added Links (2)</h3>
-<ul>
-<li>[file-tools] <a href="https://www.filesmd.com/">⁠FilesMD</a> or <a href="https://www.metadata2go.com/">Metadata2Go</a> - Metadata Viewers / Editors</li>
-<li>[file-tools] <a href="https://fixmypdfs.cc/">⁠FixMyPDFs</a> - Client-Side</li>
-</ul>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[file-tools] <a href="https://www.extractmetadata.com/">ExtractMetadata</a>, <a href="https://www.filesmd.com/">⁠FilesMD</a> or <a href="https://www.metadata2go.com/">Metadata2Go</a> - Metadata Viewers / Editors</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>
