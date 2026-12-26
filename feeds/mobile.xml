@@ -5,9 +5,29 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/mobile.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 15:02:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>4 added, 2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>
+      <link>https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</link>
+      <pubDate>Sat, 26 Dec 2026 11:51:09 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd">5e710d9f</a></p>
+<h3>Added Links (4)</h3>
+<ul>
+<li>[mobile] <a href="https://github.com/thtbee/nectarlink">⁠NectarLink</a> - Device Manager / Controller</li>
+<li>[mobile] <a href="https://kdeconnect.kde.org/">KDE Connect</a> - Device Manager / Controller</li>
+<li>[mobile] <a href="https://mercuryrepo.dev/">⁠MercuryRepo</a> - Tweaked Apps</li>
+<li>[mobile] <a href="https://apps.apple.com/app/id6823711193">Tsuzuki</a> - Light Novel Reader / <a href="https://testflight.apple.com/join/UY1zBs2J">TestFlight</a> / <a href="https://www.lnreader.app/plugins">Plugins</a></li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[mobile] ⭐ <a href="https://plainapp.app/"><strong>PlainApp</strong></a> - Device Manager / Controller / <a href="https://github.com/plainhub/plain-app">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/plainhub/plain-app"><strong>PlainApp</strong></a> - Device Manager / Controller<br/><strong>After:</strong> ⭐ <a href="https://plainapp.app/"><strong>PlainApp</strong></a> - Device Manager / Controller / <a href="https://github.com/plainhub/plain-app">GitHub</a></li>
+<li>[mobile] <a href="https://github.com/vega-org/vega-app">Vega App</a> - Movies / TV / Anime / <a href="https://github.com/Zenda-Cross/vega-providers">Plugins</a> / <a href="https://discord.com/invite/cr42m6maWy">Discord</a><br/><strong>Before:</strong> <a href="https://github.com/Zenda-Cross/vega-app">Vega App</a> - Movies / TV<br/><strong>After:</strong> <a href="https://github.com/vega-org/vega-app">Vega App</a> - Movies / TV / Anime / <a href="https://github.com/Zenda-Cross/vega-providers">Plugins</a> / <a href="https://discord.com/invite/cr42m6maWy">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added, 4 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3</guid>

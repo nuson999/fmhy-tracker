@@ -5,9 +5,27 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/non-english.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 06:56:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 added, 2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>
+      <link>https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</link>
+      <pubDate>Sat, 26 Dec 2026 11:51:09 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd">5e710d9f</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[non-english] <a href="https://pomfy.my/">Pomfy</a>, <a href="https://pomfy.stream/">2</a> - Movies / TV / Anime</li>
+<li>[non-english] <a href="https://hackstore.is/">⁠Hackstore</a> - Movies / TV</li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[non-english] ⭐ <a href="https://screenscape.me/"><strong>Screenscape</strong></a> - Movies / TV / Anime<br/><strong>Before:</strong> <a href="https://screenscape.me/">Screenscape</a> - Movies / TV / Anime<br/><strong>After:</strong> ⭐ <a href="https://screenscape.me/"><strong>Screenscape</strong></a> - Movies / TV / Anime</li>
+<li>[non-english] <a href="https://github.com/vega-org/vega-app">Vega App</a> - Movies / TV / Anime / Android App / <a href="https://github.com/Zenda-Cross/vega-providers">Plugins</a> / <a href="https://discord.com/invite/cr42m6maWy">Discord</a><br/><strong>Before:</strong> <a href="https://github.com/Zenda-Cross/vega-app">Vega App</a> - Movies / TV / Android App<br/><strong>After:</strong> <a href="https://github.com/vega-org/vega-app">Vega App</a> - Movies / TV / Anime / Android App / <a href="https://github.com/Zenda-Cross/vega-providers">Plugins</a> / <a href="https://discord.com/invite/cr42m6maWy">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>2 added, 2 updated, 8 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/cc0ac5be749463ac0e3cb82704ee7298193bef41</guid>

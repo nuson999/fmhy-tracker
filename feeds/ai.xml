@@ -5,9 +5,21 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/ai.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 09:07:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>
+      <link>https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</link>
+      <pubDate>Sat, 26 Dec 2026 11:51:09 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd">5e710d9f</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://img.clawhud.com/">⁠ClawHud</a> - GPT-Image-2.6 / Nano-Banana-2.1 / 10 Daily / Clear Cookies to Reset Limits</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added, 2 updated, 3 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/768f07da9eefe7dfccb8cdbd31ebedb324dfd672</guid>

@@ -5,9 +5,40 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/video.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 15:02:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>3 added, 7 updated, 4 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>
+      <link>https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</link>
+      <pubDate>Sat, 26 Dec 2026 11:51:09 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd">5e710d9f</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[video] <a href="https://hidescore.com/">⁠HideScore</a> - Spoiler-Free Sports Highlights / Ratings / Schedule</li>
+<li>[video] <a href="https://github.com/vega-org/vega-app">Vega App</a> - Streaming App / Movies / TV / Anime / <a href="https://github.com/Zenda-Cross/vega-providers">Plugins</a> / <a href="https://discord.com/invite/cr42m6maWy">Discord</a></li>
+<li>[video] <a href="https://clipbox.mov/">Clipbox</a> - Streaming App</li>
+</ul>
+<h3>Updated Links (7)</h3>
+<ul>
+<li>[video] <a href="https://onionplay.media/">OnionPlay</a> - 1080p / Switch to Dedicated First Player / <a href="https://discord.com/invite/RjJgF755Pa">Discord</a><br/><strong>Before:</strong> <a href="https://onionplay.ae/">OnionPlay</a> - 1080p / Switch to Dedicated First Player / <a href="https://discord.com/invite/RjJgF755Pa">Discord</a><br/><strong>After:</strong> <a href="https://onionplay.media/">OnionPlay</a> - 1080p / Switch to Dedicated First Player / <a href="https://discord.com/invite/RjJgF755Pa">Discord</a></li>
+<li>[video] <a href="https://heartive.watch/">Heartive</a> - 12 Sources / Ad-Toggle<br/><strong>Before:</strong> <a href="https://heartives.pages.dev/">Heartive</a> - 12 Sources / Ad-Toggle<br/><strong>After:</strong> <a href="https://heartive.watch/">Heartive</a> - 12 Sources / Ad-Toggle</li>
+<li>[video] ⭐ <a href="https://anichan.to/"><strong>⁠AniChan</strong></a> - Sub / Dub<br/><strong>Before:</strong> <a href="https://anichan.to/">⁠AniChan</a> - Sub / Dub<br/><strong>After:</strong> ⭐ <a href="https://anichan.to/"><strong>⁠AniChan</strong></a> - Sub / Dub</li>
+<li>[video] <a href="https://www.fctv33go.casa/">⁠FCTV33</a> / <a href="https://t.me/madplay77_b">Telegram</a><br/><strong>Before:</strong> <a href="https://www.fctv33go.rest/">⁠FCTV33</a> / <a href="https://t.me/madplay77_b">Telegram</a><br/><strong>After:</strong> <a href="https://www.fctv33go.casa/">⁠FCTV33</a> / <a href="https://t.me/madplay77_b">Telegram</a></li>
+<li>[video] <a href="https://timesoccer.tv/">Time Soccer TV</a> - Football Replays<br/><strong>Before:</strong> <a href="https://timesoccertv.com/">Time Soccer TV</a> - Football Replays<br/><strong>After:</strong> <a href="https://timesoccer.tv/">Time Soccer TV</a> - Football Replays</li>
+<li>[video] ⭐ <a href="https://4khdhub.lol/"><strong>⁠4KHDHub</strong></a> - Movies / TV / 4K / HEVC<br/><strong>Before:</strong> ⭐ <a href="https://4khdhub.one/"><strong>⁠4KHDHub</strong></a> - Movies / TV / 4K / HEVC<br/><strong>After:</strong> ⭐ <a href="https://4khdhub.lol/"><strong>⁠4KHDHub</strong></a> - Movies / TV / 4K / HEVC</li>
+<li>[video] <a href="https://github.com/magnolia-org/magnolia">⁠Magnolia</a> - Torrent Streaming App<br/><strong>Before:</strong> <a href="https://github.com/chwair/magnolia">⁠Magnolia</a> - Torrent Streaming App<br/><strong>After:</strong> <a href="https://github.com/magnolia-org/magnolia">⁠Magnolia</a> - Torrent Streaming App</li>
+</ul>
+<h3>Removed Links (4)</h3>
+<ul>
+<li>[video] <a href="https://www.animeparadise.moe/">AnimeParadise</a> - Sub / Dub</li>
+<li>[video] <a href="https://github.com/vega-org/vega-desktop">⁠Vega-Desktop</a> - Streaming App</li>
+<li>[video] <a href="https://clipbox.mov/">⁠ClipsBoX</a> - Streaming App</li>
+<li>[video] <a href="https://strexoplayer.onrender.com/">⁠StrexoPlayer</a> - Video Player w/ Stremio Sync</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>2 added, 2 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3</guid>

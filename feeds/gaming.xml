@@ -5,9 +5,21 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/gaming.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 15:02:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>
+      <link>https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</link>
+      <pubDate>Sat, 26 Dec 2026 11:51:09 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 20 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd">5e710d9f</a></p>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[gaming] 🌐 <a href="https://docs.google.com/document/d/17BgdKswrijiXCysCcE6Jk8fLoV8JuIzjLRxV2-MFXeo/">Game Decomps That Aren&#x27;t Vibe Coded</a> - Game Decompilations / Ports<br/><strong>Before:</strong> 🌐 <a href="https://backloggd.com/u/WumpaGem/list/game-decompsrecomps-that-arent-vibe-coded/"><strong>Game Decomps That Aren&#x27;t Vibe Coded</strong></a> / <a href="https://docs.google.com/document/d/17BgdKswrijiXCysCcE6Jk8fLoV8JuIzjLRxV2-MFXeo/">2</a> - Game Decompilations / Ports<br/><strong>After:</strong> 🌐 <a href="https://docs.google.com/document/d/17BgdKswrijiXCysCcE6Jk8fLoV8JuIzjLRxV2-MFXeo/">Game Decomps That Aren&#x27;t Vibe Coded</a> - Game Decompilations / Ports</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3</guid>
