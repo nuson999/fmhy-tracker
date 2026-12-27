@@ -188,24 +188,5 @@
 <li>[linux-macos] <a href="https://lua.tools/">LuaTools</a> - Steam Game Unlocker w/ Multitool, DLC Unlocker + Auto Online Fix / <a href="https://discord.gg/luatools">Discord</a> / <a href="https://github.com/madoiscool/LuaTools">GitHub</a></li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>2 added, 3 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991</guid>
-      <link>https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991</link>
-      <pubDate>Fri, 27 Nov 2026 09:40:08 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/739c35d7c9d1cc6b89480d6768fbb89b00596991">739c35d7</a></p>
-<h3>Added Links (2)</h3>
-<ul>
-<li>[linux-macos] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_audio_editors"><strong>Linux Audio Editors</strong></a></li>
-<li>[linux-macos] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_audio_editors"><strong>Mac Audio Editors</strong></a></li>
-</ul>
-<h3>Removed Links (3)</h3>
-<ul>
-<li>[linux-macos] <a href="https://qtractor.org/">Qtractor</a> - Audio Editor</li>
-<li>[linux-macos] <a href="https://calf-studio-gear.org/">Calf Studio Gear</a> - Audio Production Plugins</li>
-<li>[linux-macos] <a href="https://apps.apple.com/us/app/garageband/id682658836?mt=12">Garageband</a> - Audio Editor</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>
