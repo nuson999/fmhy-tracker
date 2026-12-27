@@ -5,9 +5,70 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/major.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>21 added, 12 updated, 11 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>
+      <link>https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</link>
+      <pubDate>Sun, 27 Dec 2026 18:45:40 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d">17ec2583</a></p>
+<h3>Added Links (21)</h3>
+<ul>
+<li>[ai] <a href="https://vo.uy/">⁠Vouy</a> - General Purpose Agent</li>
+<li>[audio] 🌐 <a href="https://sidefind-music.vercel.app/"><strong>⁠Sidefind</strong></a> - Music App Directory</li>
+<li>[audio] <a href="https://savedrop.net/">⁠SaveDrop</a> - Multi-Site / 320kb MP3</li>
+<li>[audio] <a href="https://ncm.squid.wtf/">⁠NetEaseDL</a> - NetEase / MP3</li>
+<li>[educational] <a href="https://github.com/NFRohan/Deskemy">⁠Deskemy</a> - Course Video Player / Manager / Windows, Linux</li>
+<li>[educational] <a href="https://www.openanatomy.org/">⁠The Open Anatomy Project</a>, <a href="https://www.getbodysmart.com/">Get Body Smart</a>, <a href="https://www.kenhub.com/">Kenhub</a> or <a href="https://sites.google.com/a/umich.edu/bluelink/curricula">University of Michigan Anatomy</a> - Anatomy Guides / Atlases</li>
+<li>[educational] <a href="https://mackgrenfell.com/berlin-wall">⁠The Berlin Wall Reconstructed</a> - Digital Reconstruction of Berlin Wall</li>
+<li>[educational] <a href="https://docs.google.com/document/d/14Mn1CrA-CV5YZAkOZtrMKTmn2O4oL-2EhIXhzXZbO0A/edit#">:)</a> - College Dorm Reviews</li>
+<li>[gaming-tools] <a href="https://github.com/dvar0/autochart/">⁠Autochart</a> - Create Charts for YARG + Clone Hero</li>
+<li>[misc] <a href="https://www.spotterguide.net/">⁠SpottersGuide</a> - Plane Spotting Guide / Community Images</li>
+<li>[non-english] <a href="https://www.menasy.com/">⁠Menasy</a> - Sign Language Dictionary</li>
+<li>[non-english] <a href="https://t.me/Kuro_Toon">KuroToon</a> - Cartoons / <a href="https://youtube.com/@kurotoon">YouTube</a></li>
+<li>[non-english] <a href="https://zagziv.com/">zagziv</a>, <a href="https://dadfoz.com/">2</a> - Movies / TV / Anime</li>
+<li>[non-english] ⭐ <a href="https://aether.ist/"><strong>[Aether</strong></a>, <a href="https://aether.cx/">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://rentry.co/aetherdomains">Status</a> / <a href="https://discord.gg/MadMF7xb5q">Discord</a></li>
+<li>[reading] ⭐ <a href="https://readcomicsonline.ru/"><strong>Read Comics Online</strong></a></li>
+<li>[reading] <a href="https://lil.law.harvard.edu/epa-archive-mirror/">⁠EPA Archive Mirror</a> - Environmental Protection Agency Document Archive</li>
+<li>[video-tools] <a href="https://savedrop.net/">⁠SaveDrop</a> - Multi-Site / Online</li>
+<li>[video-tools] ⭐ <a href="https://www.blender.org/"><strong>Blender</strong></a> / <a href="https://blenderartists.org/">Forums</a> / <a href="https://projects.blender.org/blender/blender">Source Code</a>, <a href="https://www.maxon.net/en/autograph">⁠Autograph</a>, <a href="https://opentoonz.github.io/e/">OpenToonz</a> / <a href="https://github.com/opentoonz/opentoonz">GitHub</a>, <a href="https://friction.graphics/">Friction</a> / <a href="https://github.com/friction2d/friction">GitHub</a>, <a href="https://www.wickeditor.com/editor/">Wick Editor</a>, <a href="https://tixl.app/">Tixl</a> / <a href="https://discord.com/invite/tooll3-823853172619083816">Discord</a> / <a href="https://github.com/tixl3d/tixl">GitHub</a>, <a href="https://calcium-chan.itch.io/clipnote">Clipnote Studio</a>, <a href="https://derivative.ca/">⁠Touch Designer</a> or <a href="https://www.pencil2d.org/">Pencil2D</a> - Motion Graphics Editors / Animation Tools</li>
+<li>[video] <a href="https://amasian.tv/">⁠Amasian</a> - TV / Movies</li>
+<li>[video] <a href="https://streamultrashq.com/">⁠StreamUltras</a></li>
+<li>[video] <a href="https://pengu.uk/">⁠PenguPlay</a> - Multi-Source Addon + Live Sports / <a href="https://discord.com/invite/hhBs3ezNE3">Discord</a></li>
+</ul>
+<h3>Updated Links (12)</h3>
+<ul>
+<li>[file-tools] <a href="https://fselect.rocks/">fselect</a> - SQL-like Search Engine / <a href="https://github.com/jhspetersson/fselect">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/jhspetersson/fselect">fselect</a> - SQL-like Search Engine<br/><strong>After:</strong> <a href="https://fselect.rocks/">fselect</a> - SQL-like Search Engine / <a href="https://github.com/jhspetersson/fselect">GitHub</a></li>
+<li>[non-english] <a href="https://purstream.bot/">⁠Purstream</a> - Movies / TV / Anime / <a href="https://purstream.wiki/">Status</a><br/><strong>Before:</strong> <a href="https://purstream.wiki/">⁠Purstream</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://purstream.bot/">⁠Purstream</a> - Movies / TV / Anime / <a href="https://purstream.wiki/">Status</a></li>
+<li>[non-english] <a href="https://frembed.blog/">frembed</a> - Movies / TV / Anime / Dub<br/><strong>Before:</strong> <a href="https://frembed.uno/">frembed</a> - Movies / TV / Anime / Dub<br/><strong>After:</strong> <a href="https://frembed.blog/">frembed</a> - Movies / TV / Anime / Dub</li>
+<li>[non-english] <a href="https://movix.ninja/">Movix</a> - Movies / TV / Anime<br/><strong>Before:</strong> <a href="https://movix.online/">Movix</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://movix.ninja/">Movix</a> - Movies / TV / Anime</li>
+<li>[non-english] <a href="https://kartoons.to/home">Kartoons</a> - Cartoons / Requires Discord Login / <a href="https://discord.com/invite/5fKH3TYVmE">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://kartoons.to/home"><strong>Kartoons</strong></a> - Cartoons / <a href="https://discord.com/invite/5fKH3TYVmE">Discord</a><br/><strong>After:</strong> <a href="https://kartoons.to/home">Kartoons</a> - Cartoons / Requires Discord Login / <a href="https://discord.com/invite/5fKH3TYVmE">Discord</a></li>
+<li>[privacy] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_messages"><strong>Self-Destructing Notes</strong></a><br/><strong>Before:</strong> ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_notes"><strong>Self-Destructing Notes</strong></a><br/><strong>After:</strong> ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_messages"><strong>Self-Destructing Notes</strong></a></li>
+<li>[text-tools] <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_messages">Self-Destructing Notes</a><br/><strong>Before:</strong> <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_notes">Self-Destructing Notes</a><br/><strong>After:</strong> <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_messages">Self-Destructing Notes</a></li>
+<li>[video] 🌟 <a href="https://7movies.la/"><strong>7Movies</strong></a>, <a href="https://7shows.st/">2</a>, <a href="https://7movies.mn/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7movies.fyi/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a><br/><strong>Before:</strong> 🌟 <a href="https://7movies.mn/"><strong>7Movies</strong></a>, <a href="https://7shows.st/">2</a>, <a href="https://7movies.la/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7movies.fyi/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a><br/><strong>After:</strong> 🌟 <a href="https://7movies.la/"><strong>7Movies</strong></a>, <a href="https://7shows.st/">2</a>, <a href="https://7movies.mn/">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://7movies.fyi/">Mirrors</a> / <a href="https://discord.gg/JxgRaYMVHF">Discord</a> / <a href="https://t.me/+0XhCnzzvCt9hMTNl">Telegram</a></li>
+<li>[video] ⭐ <a href="https://moana.st/"><strong>moanatv.</strong></a>, <a href="https://moanatv.live">2</a>, <a href="https://moanatv.lfmx.app/new">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/moanatv">Status</a> / <a href="https://t.me/moanatv">Telegram</a> / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://moanatv.live/"><strong>moanatv.</strong></a>, <a href="https://moanatv.lfmx.app/beta">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/moanatv">Status</a> / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://moana.st/"><strong>moanatv.</strong></a>, <a href="https://moanatv.live">2</a>, <a href="https://moanatv.lfmx.app/new">3</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://rentry.co/moanatv">Status</a> / <a href="https://t.me/moanatv">Telegram</a> / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
+<li>[video] ⭐ <a href="https://bingr.st/home"><strong>Bingr</strong></a>, <a href="https://bingr.ac/home">2</a> or <a href="https://snugtv.one/">SnugTV</a> - 4k / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.com/invite/Dxq6bFv4FP">Discord</a><br/><strong>Before:</strong> <a href="https://bingr.st/home">Bingr</a>, <a href="https://bingr.ac/home">2</a> or <a href="https://snugtv.one/">SnugTV</a> - 4k / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.com/invite/Dxq6bFv4FP">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://bingr.st/home"><strong>Bingr</strong></a>, <a href="https://bingr.ac/home">2</a> or <a href="https://snugtv.one/">SnugTV</a> - 4k / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.com/invite/Dxq6bFv4FP">Discord</a></li>
+<li>[video] ⭐ <a href="https://www.aurorascreen.mov/"><strong>AuroraScreen</strong></a>, <a href="https://www.aurorascreen.org/">2</a> - 4 Sources / <a href="https://discord.com/invite/kPUWwAQCzk">Discord</a><br/><strong>Before:</strong> <a href="https://www.aurorascreen.mov/">AuroraScreen</a>, <a href="https://www.aurorascreen.org/">2</a> - 4 Sources / <a href="https://discord.com/invite/kPUWwAQCzk">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://www.aurorascreen.mov/"><strong>AuroraScreen</strong></a>, <a href="https://www.aurorascreen.org/">2</a> - 4 Sources / <a href="https://discord.com/invite/kPUWwAQCzk">Discord</a></li>
+<li>[video] ⭐ <a href="https://dramahq.to/"><strong>DramaHQ</strong></a> - TV / Movies / <a href="https://discord.gg/VF9kejyxgY">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://dramahq.tv/"><strong>DramaHQ</strong></a> - TV / Movies / <a href="https://discord.gg/VF9kejyxgY">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://dramahq.to/"><strong>DramaHQ</strong></a> - TV / Movies / <a href="https://discord.gg/VF9kejyxgY">Discord</a></li>
+</ul>
+<h3>Removed Links (11)</h3>
+<ul>
+<li>[educational] <a href="https://www.getbodysmart.com/">Get Body Smart</a>, <a href="https://www.kenhub.com/">Kenhub</a> or <a href="https://sites.google.com/a/umich.edu/bluelink/curricula">University of Michigan Anatomy</a> - Anatomy Guides</li>
+<li>[educational] <a href="https://ratemydorm.com">RateMyDorm</a> or <a href="https://docs.google.com/document/d/14Mn1CrA-CV5YZAkOZtrMKTmn2O4oL-2EhIXhzXZbO0A/edit#">:)</a> - College Dorm Reviews</li>
+<li>[internet-tools] ⭐ <a href="https://t.ly/"><strong>T.LY</strong></a> - `t.ly/qqH6`</li>
+<li>[misc] <a href="https://www.gomitier.tech/">⁠GomiTier</a> - Create Custom Anime Tier Lists w/ AniList or Mal Account</li>
+<li>[non-english] ⭐ <a href="https://flixvision.xyz/"><strong>⁠FlixVison</strong></a> - Movies / TV / Anime</li>
+<li>[non-english] <a href="https://pirvab.com/">yablom</a>, <a href="https://dadfoz.com/">2</a> - Movies / TV / Anime</li>
+<li>[non-english] <a href="https://aether.ist/">Aether</a>, <a href="https://aether.cx/">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://rentry.co/aetherdomains">Status</a> / <a href="https://discord.gg/MadMF7xb5q">Discord</a></li>
+<li>[reading] ⭐ <a href="https://www.novelcool.com/"><strong>NovelCool</strong></a> - Online Reading</li>
+<li>[storage] <a href="https://searloc.org/">searloc</a></li>
+<li>[video-tools] <a href="https://www.maxon.net/en/autograph">⁠Autograph</a>, <a href="https://opentoonz.github.io/e/">OpenToonz</a> / <a href="https://github.com/opentoonz/opentoonz">GitHub</a>, <a href="https://friction.graphics/">Friction</a> / <a href="https://github.com/friction2d/friction">GitHub</a>, <a href="https://www.blender.org/">Blender</a> / <a href="https://blenderartists.org/">Forums</a> / <a href="https://projects.blender.org/blender/blender">Source Code</a>, <a href="https://www.wickeditor.com/editor/">Wick Editor</a>, <a href="https://tixl.app/">Tixl</a> / <a href="https://discord.com/invite/tooll3-823853172619083816">Discord</a> / <a href="https://github.com/tixl3d/tixl">GitHub</a>, <a href="https://calcium-chan.itch.io/clipnote">Clipnote Studio</a>, <a href="https://derivative.ca/">⁠Touch Designer</a> or <a href="https://www.pencil2d.org/">Pencil2D</a> - Motion Graphics Editors / Animation Tools</li>
+<li>[video] ⭐ <a href="https://eztvx.to/"><strong>EZTV</strong></a> - TV / Anime</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>22 added, 19 updated, 7 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>

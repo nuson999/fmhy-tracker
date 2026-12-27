@@ -5,9 +5,21 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/gaming-tools.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>
+      <link>https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</link>
+      <pubDate>Sun, 27 Dec 2026 18:45:40 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d">17ec2583</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[gaming-tools] <a href="https://github.com/dvar0/autochart/">⁠Autochart</a> - Create Charts for YARG + Clone Hero</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added, 1 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>

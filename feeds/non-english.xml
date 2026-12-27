@@ -5,9 +5,37 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/non-english.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>4 added, 4 updated, 3 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>
+      <link>https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</link>
+      <pubDate>Sun, 27 Dec 2026 18:45:40 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d">17ec2583</a></p>
+<h3>Added Links (4)</h3>
+<ul>
+<li>[non-english] <a href="https://www.menasy.com/">⁠Menasy</a> - Sign Language Dictionary</li>
+<li>[non-english] <a href="https://t.me/Kuro_Toon">KuroToon</a> - Cartoons / <a href="https://youtube.com/@kurotoon">YouTube</a></li>
+<li>[non-english] <a href="https://zagziv.com/">zagziv</a>, <a href="https://dadfoz.com/">2</a> - Movies / TV / Anime</li>
+<li>[non-english] ⭐ <a href="https://aether.ist/"><strong>[Aether</strong></a>, <a href="https://aether.cx/">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://rentry.co/aetherdomains">Status</a> / <a href="https://discord.gg/MadMF7xb5q">Discord</a></li>
+</ul>
+<h3>Updated Links (4)</h3>
+<ul>
+<li>[non-english] <a href="https://purstream.bot/">⁠Purstream</a> - Movies / TV / Anime / <a href="https://purstream.wiki/">Status</a><br/><strong>Before:</strong> <a href="https://purstream.wiki/">⁠Purstream</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://purstream.bot/">⁠Purstream</a> - Movies / TV / Anime / <a href="https://purstream.wiki/">Status</a></li>
+<li>[non-english] <a href="https://frembed.blog/">frembed</a> - Movies / TV / Anime / Dub<br/><strong>Before:</strong> <a href="https://frembed.uno/">frembed</a> - Movies / TV / Anime / Dub<br/><strong>After:</strong> <a href="https://frembed.blog/">frembed</a> - Movies / TV / Anime / Dub</li>
+<li>[non-english] <a href="https://movix.ninja/">Movix</a> - Movies / TV / Anime<br/><strong>Before:</strong> <a href="https://movix.online/">Movix</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://movix.ninja/">Movix</a> - Movies / TV / Anime</li>
+<li>[non-english] <a href="https://kartoons.to/home">Kartoons</a> - Cartoons / Requires Discord Login / <a href="https://discord.com/invite/5fKH3TYVmE">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://kartoons.to/home"><strong>Kartoons</strong></a> - Cartoons / <a href="https://discord.com/invite/5fKH3TYVmE">Discord</a><br/><strong>After:</strong> <a href="https://kartoons.to/home">Kartoons</a> - Cartoons / Requires Discord Login / <a href="https://discord.com/invite/5fKH3TYVmE">Discord</a></li>
+</ul>
+<h3>Removed Links (3)</h3>
+<ul>
+<li>[non-english] ⭐ <a href="https://flixvision.xyz/"><strong>⁠FlixVison</strong></a> - Movies / TV / Anime</li>
+<li>[non-english] <a href="https://pirvab.com/">yablom</a>, <a href="https://dadfoz.com/">2</a> - Movies / TV / Anime</li>
+<li>[non-english] <a href="https://aether.ist/">Aether</a>, <a href="https://aether.cx/">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://rentry.co/aetherdomains">Status</a> / <a href="https://discord.gg/MadMF7xb5q">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>2 added, 2 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>

@@ -5,9 +5,29 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/educational.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 11:51:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>4 added, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>
+      <link>https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</link>
+      <pubDate>Sun, 27 Dec 2026 18:45:40 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d">17ec2583</a></p>
+<h3>Added Links (4)</h3>
+<ul>
+<li>[educational] <a href="https://github.com/NFRohan/Deskemy">⁠Deskemy</a> - Course Video Player / Manager / Windows, Linux</li>
+<li>[educational] <a href="https://www.openanatomy.org/">⁠The Open Anatomy Project</a>, <a href="https://www.getbodysmart.com/">Get Body Smart</a>, <a href="https://www.kenhub.com/">Kenhub</a> or <a href="https://sites.google.com/a/umich.edu/bluelink/curricula">University of Michigan Anatomy</a> - Anatomy Guides / Atlases</li>
+<li>[educational] <a href="https://mackgrenfell.com/berlin-wall">⁠The Berlin Wall Reconstructed</a> - Digital Reconstruction of Berlin Wall</li>
+<li>[educational] <a href="https://docs.google.com/document/d/14Mn1CrA-CV5YZAkOZtrMKTmn2O4oL-2EhIXhzXZbO0A/edit#">:)</a> - College Dorm Reviews</li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[educational] <a href="https://www.getbodysmart.com/">Get Body Smart</a>, <a href="https://www.kenhub.com/">Kenhub</a> or <a href="https://sites.google.com/a/umich.edu/bluelink/curricula">University of Michigan Anatomy</a> - Anatomy Guides</li>
+<li>[educational] <a href="https://ratemydorm.com">RateMyDorm</a> or <a href="https://docs.google.com/document/d/14Mn1CrA-CV5YZAkOZtrMKTmn2O4oL-2EhIXhzXZbO0A/edit#">:)</a> - College Dorm Reviews</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5e710d9f98110ecaa4e9dc52acb7c17158d5aacd</guid>
