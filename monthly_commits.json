@@ -1,8 +1,31 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-26T21:44:42.599500Z",
-  "totalCommits": 88,
+  "generatedAt": "2026-12-27T05:37:19.275368Z",
+  "totalCommits": 89,
   "commits": [
+    {
+      "sha": "a0546685c5b9c12cddf9c5c19410457ed93744ba",
+      "date": "2026-12-27T00:10:32Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream)",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "5e710d9f98110ecaa4e9dc52acb7c17158d5aacd",
       "date": "2026-12-26T11:51:09Z",

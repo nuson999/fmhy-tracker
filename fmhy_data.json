@@ -1,11 +1,34 @@
 {
-  "lastUpdated": "2026-12-26T21:44:42.121118Z",
-  "totalAdded": 0,
+  "lastUpdated": "2026-12-27T05:37:17.178768Z",
+  "totalAdded": 2,
   "totalRemoved": 0,
   "totalNew": 0,
-  "totalUpdated": 0,
+  "totalUpdated": 2,
   "totalCommits": 5,
   "commits": [
+    {
+      "sha": "a0546685c5b9c12cddf9c5c19410457ed93744ba",
+      "date": "2026-12-27T00:10:32Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream)",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isHistorical": false
+    },
     {
       "sha": "5e710d9f98110ecaa4e9dc52acb7c17158d5aacd",
       "date": "2026-12-26T11:51:09Z",
@@ -857,31 +880,8 @@
         }
       ],
       "isHistorical": true
-    },
-    {
-      "sha": "516b35ae44169eca73c1d780aceba48f05f6cf0a",
-      "date": "2026-12-25T00:09:56Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/), [3](https://7movies.la/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/), [3](https://7movies.la/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)",
-          "level": "cosmetic"
-        },
-        {
-          "link": "* ⭐ **[moanatv.](https://moanatv.live/)**, [2](https://moanatv.lfmx.app/beta) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[moanatv.](https://moanatv.live/)**, [2](https://moanatv.lfmx.app/beta) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)",
-          "level": "cosmetic"
-        }
-      ],
-      "removed": [],
-      "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "5e710d9f98110ecaa4e9dc52acb7c17158d5aacd"
+  "zeroChangeStreakThroughSha": "a0546685c5b9c12cddf9c5c19410457ed93744ba"
 }
