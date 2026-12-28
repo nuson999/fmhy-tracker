@@ -1,8 +1,31 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-27T22:11:34.259434Z",
-  "totalCommits": 90,
+  "generatedAt": "2026-12-28T06:15:35.434912Z",
+  "totalCommits": 91,
   "commits": [
+    {
+      "sha": "6d51550aa94bd1a5960badfa34934034a58e23f9",
+      "date": "2026-12-28T00:10:56Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Atlantic](https://atlantic.st/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Atlantic](https://atlantic.st/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "17ec258314f1bdbcb1f5a28eddaaa4afc48b171d",
       "date": "2026-12-27T18:45:40Z",
