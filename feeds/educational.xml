@@ -5,9 +5,25 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/educational.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:31:38 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>5 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</guid>
+      <link>https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</link>
+      <pubDate>Mon, 28 Dec 2026 14:31:38 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 11 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317">bbb473b8</a></p>
+<h3>Removed Links (5)</h3>
+<ul>
+<li>[educational] <a href="https://dalton-nrs.manchester.ac.uk/">⁠Nuclear Reactor Simulator</a> - ⁠Nuclear Reactor Simulator</li>
+<li>[educational] <a href="http://signwiki.org/">SignWiki</a> - Sign Language Wiki Index / Multi Language</li>
+<li>[educational] <a href="https://signbank.libras.ufsc.br/">⁠Signbank Libras</a> - Brazilian Sign Language Dictionary</li>
+<li>[educational] <a href="http://www-cs-students.stanford.edu/~amitp/gameprog.html">Amit’s Game Programming</a> - Game Programming Guide</li>
+<li>[educational] <a href="https://cheatography.com/">Cheatography</a> - Educational Cheat Sheets</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>4 added, 2 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>
@@ -356,18 +372,6 @@
 <h3>Removed Links (1)</h3>
 <ul>
 <li>[educational] <a href="https://cut-the-knot.org/">Cut The Knot</a> or <a href="https://mathnet.mit.edu/">⁠MathNet</a> - Math Equations / Problems</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 added</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</guid>
-      <link>https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</link>
-      <pubDate>Sat, 28 Nov 2026 06:25:18 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154">450c6b3d</a></p>
-<h3>Added Links (1)</h3>
-<ul>
-<li>[educational] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/games#wiki_.25B7_word_games"><strong>Word Games</strong></a></li>
 </ul>]]></description>
     </item>
   </channel>

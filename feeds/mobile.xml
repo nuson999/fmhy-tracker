@@ -440,22 +440,5 @@
 <li>[mobile] <a href="https://t.me/zarzelworkshop">zarzel&#x27;s workshop</a> - Tweaked Apps</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 added, 2 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</guid>
-      <link>https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</link>
-      <pubDate>Sat, 28 Nov 2026 06:25:18 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154">450c6b3d</a></p>
-<h3>Added Links (1)</h3>
-<ul>
-<li>[mobile] <a href="https://github.com/OffGridPete/Fieldwatch">⁠Fieldwatch</a> - Receive-Only Wi-Fi &amp; Bluetooth LE Observer</li>
-</ul>
-<h3>Removed Links (2)</h3>
-<ul>
-<li>[mobile] 🌐 <a href="https://fdroid.tabler.dev/"><strong>Awesome F-Droid</strong></a> / <a href="https://github.com/moneytoo/awesome-fdroid">GitHub</a></li>
-<li>[mobile] <a href="https://arslan4k1390.github.io/cherrygram">Cherrygram</a> - Advanced Client / <a href="https://github.com/arsLan4k1390/Cherrygram">GitHub</a></li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

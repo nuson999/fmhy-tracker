@@ -5,9 +5,83 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/major.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:31:38 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added, 2 updated, 15 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</guid>
+      <link>https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</link>
+      <pubDate>Mon, 28 Dec 2026 14:31:38 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 11 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317">bbb473b8</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[video] <a href="https://www.anivault.co/">AniVault</a> - Sub / Dub / Auto-Next</li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] ⭐ <a href="https://daoban.lol/"><strong>Daoban</strong></a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a><br/><strong>Before:</strong> <a href="https://daoban.lol/">Daoban</a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://daoban.lol/"><strong>Daoban</strong></a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a></li>
+<li>[video] <a href="https://hesgoal.team/">Live24</a>, <a href="https://livelive24.st/">2</a> - TV / Sports<br/><strong>Before:</strong> <a href="https://livelive24.com/">Live24</a>, <a href="https://livelive24.st/">2</a> - TV / Sports<br/><strong>After:</strong> <a href="https://hesgoal.team/">Live24</a>, <a href="https://livelive24.st/">2</a> - TV / Sports</li>
+</ul>
+<h3>Removed Links (15)</h3>
+<ul>
+<li>[audio] <a href="http://spectro.enpts.com/">Spectro</a></li>
+<li>[developer-tools] <a href="https://gamedevtorch.com/">⁠GameDev Torch</a> - Multi-Site Game Dev Search Engine</li>
+<li>[developer-tools] 🌐 <a href="https://awexplor.github.io/"><strong>⁠Awesome Explorer</strong></a> - Dev Awesome List Frontend / <a href="https://github.com/AweXplor/awexplor.github.io">GitHub</a></li>
+<li>[developer-tools] <a href="https://daftpage.com/">Daft Page</a> - Landing Page Creator</li>
+<li>[developer-tools] ⭐ <a href="https://desec.io/"><strong>deSEC</strong></a> - Free Dynamic DNS with DNSSEC</li>
+<li>[educational] <a href="https://dalton-nrs.manchester.ac.uk/">⁠Nuclear Reactor Simulator</a> - ⁠Nuclear Reactor Simulator</li>
+<li>[educational] <a href="http://signwiki.org/">SignWiki</a> - Sign Language Wiki Index / Multi Language</li>
+<li>[educational] <a href="https://signbank.libras.ufsc.br/">⁠Signbank Libras</a> - Brazilian Sign Language Dictionary</li>
+<li>[educational] <a href="http://www-cs-students.stanford.edu/~amitp/gameprog.html">Amit’s Game Programming</a> - Game Programming Guide</li>
+<li>[educational] <a href="https://cheatography.com/">Cheatography</a> - Educational Cheat Sheets</li>
+<li>[gaming-tools] 🌐 <a href="https://darthsternie.net/"><strong>Darthsternie</strong></a> - Console Firmware Archive</li>
+<li>[gaming] <a href="https://whatlang.fun/">whatlang</a> - Language Guessing Game / <a href="https://github.com/Inventoris/whatlang">GitHub</a></li>
+<li>[linux-macos] <a href="https://github.com/SeniorMatt/kiri">⁠Kiri</a> - Scrollable Tiling Window Manager</li>
+<li>[non-english] <a href="https://signbank.libras.ufsc.br/">⁠Signbank Libras</a> - Brazilian Sign Language Dictionary</li>
+<li>[video] <a href="https://streameast.ga/">StreamEast</a>, <a href="https://streameast.ph/">2</a>, <a href="https://www.streameast.cf/">3</a>, <a href="https://www.streameast.ch/">4</a>, <a href="https://v2.streameast.ga/">5</a>, <a href="https://www.streameast.fi/">6</a> / <a href="https://status.streamea.st/">Status</a> / <a href="https://v5.gostreameast.link/">Mirrors</a> / <a href="https://t.me/streameastmirror">Telegram</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>12 added, 5 updated, 5 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6</guid>
+      <link>https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6</link>
+      <pubDate>Mon, 28 Dec 2026 10:20:32 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 10 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6">0325e4dc</a></p>
+<h3>Added Links (12)</h3>
+<ul>
+<li>[file-tools] <a href="https://rustyfiles.com/">rustyfiles</a> - File Manager / <a href="https://github.com/gelenmedya/rustyfiles">GitHub</a></li>
+<li>[gaming-tools] <a href="https://www.microsoft.com/applied-sciences/projects/anti-ghosting-demo">⁠Anti Ghosting Demo</a> - Concurrent Keyboard Input Test</li>
+<li>[linux-macos] <a href="https://rustyfiles.com/">rustyfiles</a> / <a href="https://github.com/gelenmedya/rustyfiles">GitHub</a>, <a href="https://stratafiles.app/">Strata Files</a> / <a href="https://github.com/cristipufu/strata-files">GitHub</a> or <a href="https://superfile.dev/">superfile</a> / <a href="https://github.com/yorukot/superfile">GitHub</a> - File Managers / Explorers</li>
+<li>[misc] <a href="https://georgi.github.io/violin">⁠Cremona</a> - Browser Violin / <a href="https://github.com/georgi/violin">GitHub</a></li>
+<li>[non-english] <a href="https://baktov.com/">baktov</a>, <a href="https://dadfoz.com/">2</a> - Movies / TV / Anime</li>
+<li>[reading] <a href="https://www.houseofquran.com/">House of Quran</a> - Quran Audio Translations</li>
+<li>[video] <a href="https://7stream.dpdns.org/">7Stream</a> - 1080p / Dual Audio / External Subtitles / Ad-Toggle</li>
+<li>[video] <a href="https://movigato.lol/">MoviGato</a> - 4K / Pop up + Redirect Free</li>
+<li>[video] ⭐ <a href="https://histream.dpdns.org/"><strong>histream</strong></a> - 48 Sources / Pop up + Redirect Free</li>
+<li>[video] <a href="https://moviepire.ru/">Moviepire</a>, <a href="https://moviepire.org/">2</a> or <a href="https://phland.org/">Phland</a> - 38 Sources / <a href="https://t.me/hdoboxapk2">Telegram</a></li>
+<li>[video] <a href="https://xanime.me/">⁠Xanime</a> - Sub / Dub / Auto-Next</li>
+<li>[video] ⭐ <a href="https://offside.st/"><strong>[⁠offside.</strong></a> / <a href="https://discord.com/invite/pyw4vQNDXC">Discord</a></li>
+</ul>
+<h3>Updated Links (5)</h3>
+<ul>
+<li>[ai] <a href="https://mimo.mi.com/studio/">⁠MiMo Studio</a> - MiMo-V2.6-Pro / MiMo-V2.6-Flash / Sign-Up<br/><strong>Before:</strong> <a href="https://aistudio.xiaomimimo.com/">⁠MiMo Studio</a> - MiMo-V2.6-Pro / MiMo-V2.6-Flash / Sign-Up<br/><strong>After:</strong> <a href="https://mimo.mi.com/studio/">⁠MiMo Studio</a> - MiMo-V2.6-Pro / MiMo-V2.6-Flash / Sign-Up</li>
+<li>[video-tools] <a href="https://x265.github.io">IFME</a> - Video Encoding / Windows, Linux / <a href="https://github.com/Anime4000/IFME">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/Anime4000/IFME">IFME</a> - Video Encoding / Windows, Linux<br/><strong>After:</strong> <a href="https://x265.github.io">IFME</a> - Video Encoding / Windows, Linux / <a href="https://github.com/Anime4000/IFME">GitHub</a></li>
+<li>[video] ⭐ <a href="https://4movie.in/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/vS8uWRhHn">Discord</a><br/><strong>Before:</strong> <a href="https://4movie.in/">4movie</a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/vS8uWRhHn">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://4movie.in/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/vS8uWRhHn">Discord</a></li>
+<li>[video] <a href="https://chillflix.lol/">Chillflix</a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://chillflix.lol/"><strong>Chillflix</strong></a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a><br/><strong>After:</strong> <a href="https://chillflix.lol/">Chillflix</a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a></li>
+<li>[video] <a href="https://daoban.lol/">Daoban</a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://daoban.lol/"><strong>Daoban</strong></a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a><br/><strong>After:</strong> <a href="https://daoban.lol/">Daoban</a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a></li>
+</ul>
+<h3>Removed Links (5)</h3>
+<ul>
+<li>[file-tools] <a href="https://rustyfiles.com/">⁠Rustyfiles</a> - File Manager / <a href="https://github.com/gelenmedya/rustyfiles">GitHub</a></li>
+<li>[linux-macos] <a href="https://rustyfiles.com/">⁠Rustyfiles</a> / <a href="https://github.com/gelenmedya/rustyfiles">GitHub</a>, <a href="https://stratafiles.app/">Strata Files</a> / <a href="https://github.com/cristipufu/strata-files">GitHub</a> or <a href="https://superfile.dev/">superfile</a> / <a href="https://github.com/yorukot/superfile">GitHub</a> - File Managers / Explorers</li>
+<li>[non-english] <a href="https://zagziv.com/">zagziv</a>, <a href="https://dadfoz.com/">2</a> - Movies / TV / Anime</li>
+<li>[video] <a href="https://phland.org/">Phland</a> - 38 Sources / <a href="https://t.me/hdoboxapk2">Telegram</a></li>
+<li>[video] <a href="https://offside.st/">⁠offside.</a> / <a href="https://discord.com/invite/pyw4vQNDXC">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>21 added, 12 updated, 11 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>
@@ -1787,61 +1861,6 @@ Updated AI model listings with new features and links.</p>
 <ul>
 <li>[privacy] <a href="https://www.reddit.com/r/degoogle">r/degoogle</a> - Google App Alternatives</li>
 <li>[video] ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated, 1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/3ba45b759e0ee94b182a5e74377ebfd2bf3b4504</guid>
-      <link>https://github.com/fmhy/edit/commit/3ba45b759e0ee94b182a5e74377ebfd2bf3b4504</link>
-      <pubDate>Sat, 28 Nov 2026 06:41:28 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 2 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/3ba45b759e0ee94b182a5e74377ebfd2bf3b4504">3ba45b75</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[video] ⭐ <a href="https://seadex.moe/"><strong>SeaDex</strong></a> or <a href="https://seadex.pages.dev/">SeaDex Mirror</a> - Anime Video Quality Guide / <a href="https://releases.moe/about">Docs</a><br/><strong>Before:</strong> ⭐ <a href="https://releases.moe/"><strong>SeaDex</strong></a> or <a href="https://seadex.pages.dev/">SeaDex Mirror</a> - Anime Video Quality Guide / <a href="https://releases.moe/about">Docs</a><br/><strong>After:</strong> ⭐ <a href="https://seadex.moe/"><strong>SeaDex</strong></a> or <a href="https://seadex.pages.dev/">SeaDex Mirror</a> - Anime Video Quality Guide / <a href="https://releases.moe/about">Docs</a></li>
-</ul>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[video-tools] <a href="https://github.com/hacksider/Deep-Live-Cam">Deep-Live-Cam</a> - Video Face Swap / Windows, macOS, Linux</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>9 added, 5 updated, 8 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</guid>
-      <link>https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</link>
-      <pubDate>Sat, 28 Nov 2026 06:25:18 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154">450c6b3d</a></p>
-<h3>Added Links (9)</h3>
-<ul>
-<li>[educational] ↪️ <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/games#wiki_.25B7_word_games"><strong>Word Games</strong></a></li>
-<li>[gaming] <a href="https://scriptblade.com/">⁠ScriptBlade</a> - Multiplayer Word Battle Game</li>
-<li>[gaming] <a href="https://librecorsa.org/">⁠LibreCorsa</a> - Racing Game / <a href="https://github.com/librecorsa/librecorsa">GitHub</a></li>
-<li>[mobile] <a href="https://github.com/OffGridPete/Fieldwatch">⁠Fieldwatch</a> - Receive-Only Wi-Fi &amp; Bluetooth LE Observer</li>
-<li>[video] 🌟 <a href="https://catflix.mov/"><strong>Catflix</strong></a>, <a href="https://beta.cinecat.eu/">2</a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/mSKTq4FnC">Discord</a></li>
-<li>[video] ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
-<li>[video] <a href="https://plyx.cc/">Plyx</a> - 1080p / Dual Audio / External Subs</li>
-<li>[video] <a href="https://anigato.lol/">⁠AniGato</a> - Sub / Dub / Auto-Next</li>
-<li>[video] ⭐ <a href="https://dramahq.tv/"><strong>DramaHQ</strong></a> - TV / Movies / <a href="https://www.reddit.com/r/dramahq_official/">Subreddit</a> / <a href="https://discord.gg/VF9kejyxgY">Discord</a></li>
-</ul>
-<h3>Updated Links (5)</h3>
-<ul>
-<li>[gaming-tools] <a href="https://lua.tools/">LuaTools</a> - Steam Multi-Tool / Manifest Tool / <a href="https://discord.gg/luatools">Discord</a> / <a href="https://github.com/madoiscool/LuaTools">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://lua.tools/"><strong>LuaTools</strong></a> - Steam Multi-Tool / Manifest Tool / <a href="https://discord.gg/luatools">Discord</a> / <a href="https://github.com/madoiscool/LuaTools">GitHub</a><br/><strong>After:</strong> <a href="https://lua.tools/">LuaTools</a> - Steam Multi-Tool / Manifest Tool / <a href="https://discord.gg/luatools">Discord</a> / <a href="https://github.com/madoiscool/LuaTools">GitHub</a></li>
-<li>[gaming] <a href="https://pm2g.srht.site/">PM2G Repacks</a> - Download / PW: `pm2g` / <a href="https://discord.gg/38FRNdYAEM">Discord</a><br/><strong>Before:</strong> <a href="https://rentry.co/FMHYB64#pm2g">PM2G Repacks</a> - Download / PW: `pm2g` / <a href="https://discord.gg/38FRNdYAEM">Discord</a><br/><strong>After:</strong> <a href="https://pm2g.srht.site/">PM2G Repacks</a> - Download / PW: `pm2g` / <a href="https://discord.gg/38FRNdYAEM">Discord</a></li>
-<li>[misc] 🌐 <a href="https://awesome.ecosyste.ms/">Awesome List Index</a> / <a href="https://github.com/sindresorhus/awesome">GitHub</a>, <a href="https://github.com/topics/awesome">GitHub Topics</a> / <a href="https://github.com/topics/awesome-list">2</a> - All Awesome Lists<br/><strong>Before:</strong> 🌐 <a href="https://github.com/sindresorhus/awesome">Awesome List Index</a>, <a href="https://github.com/topics/awesome">GitHub Topics</a> / <a href="https://github.com/topics/awesome-list">2</a> - All Awesome Lists<br/><strong>After:</strong> 🌐 <a href="https://awesome.ecosyste.ms/">Awesome List Index</a> / <a href="https://github.com/sindresorhus/awesome">GitHub</a>, <a href="https://github.com/topics/awesome">GitHub Topics</a> / <a href="https://github.com/topics/awesome-list">2</a> - All Awesome Lists</li>
-<li>[non-english] <a href="https://animevietsub.zone/">AnimeVietsub</a> - Anime / Chinese Animation / Sub / 1080p / <a href="https://t.me/animevietsub">Telegram</a><br/><strong>Before:</strong> <a href="https://animevietsub.bid/">AnimeVietsub</a> - Anime / Chinese Animation / Sub / 1080p / <a href="https://t.me/animevietsub">Telegram</a><br/><strong>After:</strong> <a href="https://animevietsub.zone/">AnimeVietsub</a> - Anime / Chinese Animation / Sub / 1080p / <a href="https://t.me/animevietsub">Telegram</a></li>
-<li>[video] ⭐ <a href="https://thedaddy.li/"><strong>DaddyLive</strong></a> / <a href="https://daddylive.pk/">Status</a> / <a href="https://t.me/+8uBUT1-0B741NTll">Telegram</a><br/><strong>Before:</strong> ⭐ <a href="https://dlhd.st/"><strong>DaddyLive</strong></a>, <a href="https://thedaddy.li/">2</a> / <a href="https://daddylive.pk/">Status</a> / <a href="https://t.me/+8uBUT1-0B741NTll">Telegram</a><br/><strong>After:</strong> ⭐ <a href="https://thedaddy.li/"><strong>DaddyLive</strong></a> / <a href="https://daddylive.pk/">Status</a> / <a href="https://t.me/+8uBUT1-0B741NTll">Telegram</a></li>
-</ul>
-<h3>Removed Links (8)</h3>
-<ul>
-<li>[mobile] 🌐 <a href="https://fdroid.tabler.dev/"><strong>Awesome F-Droid</strong></a> / <a href="https://github.com/moneytoo/awesome-fdroid">GitHub</a></li>
-<li>[mobile] <a href="https://arslan4k1390.github.io/cherrygram">Cherrygram</a> - Advanced Client / <a href="https://github.com/arsLan4k1390/Cherrygram">GitHub</a></li>
-<li>[non-english] <a href="https://github.com/NaomiLe1811/Unity_Cheat_Sheet_Tieng_Viet">Unity_Cheat_Sheet</a> - Unity Game Engine Cheat Sheet</li>
-<li>[reading] <a href="https://idoc.pub/">IDoc</a> - Document Search</li>
-<li>[video] 🌟 <a href="https://cinecat.eu/"><strong>Cinecat</strong></a>, <a href="https://beta.cinecat.eu/">2</a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/mSKTq4FnC">Discord</a></li>
-<li>[video] 🌟 <a href="https://cinejoy.pk/"><strong>Cinejoy</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
-<li>[video] <a href="https://cinemove.cc/">Cinemove</a> or <a href="https://cinex.lol/">Cinex</a> - 1080p / Dual Audio / External Subs</li>
-<li>[video] ⭐ <a href="https://k-drama.in/"><strong>KatDrama</strong></a> - TV / Movies / <a href="https://discord.com/invite/hf3F25dRv">Discord</a> / <a href="https://t.me/kat_drama_in">Telegram</a></li>
 </ul>]]></description>
     </item>
   </channel>

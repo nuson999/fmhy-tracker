@@ -5,9 +5,25 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/file-tools.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:20:32 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6</guid>
+      <link>https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6</link>
+      <pubDate>Mon, 28 Dec 2026 10:20:32 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 10 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6">0325e4dc</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[file-tools] <a href="https://rustyfiles.com/">rustyfiles</a> - File Manager / <a href="https://github.com/gelenmedya/rustyfiles">GitHub</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[file-tools] <a href="https://rustyfiles.com/">⁠Rustyfiles</a> - File Manager / <a href="https://github.com/gelenmedya/rustyfiles">GitHub</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>

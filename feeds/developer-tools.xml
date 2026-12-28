@@ -5,9 +5,24 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/developer-tools.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 15:02:52 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:31:38 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>4 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</guid>
+      <link>https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</link>
+      <pubDate>Mon, 28 Dec 2026 14:31:38 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 11 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317">bbb473b8</a></p>
+<h3>Removed Links (4)</h3>
+<ul>
+<li>[developer-tools] <a href="https://gamedevtorch.com/">⁠GameDev Torch</a> - Multi-Site Game Dev Search Engine</li>
+<li>[developer-tools] 🌐 <a href="https://awexplor.github.io/"><strong>⁠Awesome Explorer</strong></a> - Dev Awesome List Frontend / <a href="https://github.com/AweXplor/awexplor.github.io">GitHub</a></li>
+<li>[developer-tools] <a href="https://daftpage.com/">Daft Page</a> - Landing Page Creator</li>
+<li>[developer-tools] ⭐ <a href="https://desec.io/"><strong>deSEC</strong></a> - Free Dynamic DNS with DNSSEC</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3</guid>

@@ -1,8 +1,335 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-28T06:15:35.434912Z",
-  "totalCommits": 91,
+  "generatedAt": "2026-12-28T16:38:42.987109Z",
+  "totalCommits": 95,
   "commits": [
+    {
+      "sha": "bbb473b82601d9b9f5d0cd08dd6b7797ced7f317",
+      "date": "2026-12-28T14:31:38Z",
+      "message": "updated 11 pages",
+      "added": [
+        {
+          "link": "* [HTTPToolkit](https://httptoolkit.com/) - Intercept, Debug, and Mock HTTP(S)",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* [HTTPToolkit](https://httptoolkit.com/) / [Pro](https://github.com/xenos1337/httptoolkit-patcher) - Intercept, Debug, and Mock HTTP(S)",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[⁠Institute for the Study of War](https://understandingwar.org/)**, **[CrisisWatch](https://www.crisisgroup.org/crisiswatch)**, [ACLED](https://acleddata.com/conflict-data), [Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), [LiveUAMap](https://liveuamap.com/), [⁠World-Monitor](https://world-monitor.com/), [⁠SitDeck](https://sitdeck.com/), [⁠Conflictly](https://www.conflictly.app/) or [Israeli-Palestine Conflict](https://israelpalestine.liveuamap.com/) - Global Conflict Maps",
+          "source": "misc",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[⁠Institute for the Study of War](https://understandingwar.org/)**, **[CrisisWatch](https://www.crisisgroup.org/crisiswatch)**, [ACLED](https://acleddata.com/conflict-data), [Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), [LiveUAMap](https://liveuamap.com/), [⁠World-Monitor](https://world-monitor.com/), [⁠SitDeck](https://sitdeck.com/), [⁠Iran War Map](https://iranwarmap.com/), [⁠Conflictly](https://www.conflictly.app/) or [Israeli-Palestine Conflict](https://israelpalestine.liveuamap.com/) - Global Conflict Maps",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://opb.sepiol.duckdns.org/opsec/) - Online Anonymity Guide",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://opb.sepiol.duckdns.org/opsec/), [3](https://www.privacydefence.org/opsec/bibleprivacy/opsec/index.html) - Online Anonymity Guide",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Daoban](https://daoban.lol/), [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)",
+          "level": "major"
+        },
+        {
+          "link": "* [AniVault](https://www.anivault.co/) - Sub / Dub / Auto-Next",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [Live24](https://hesgoal.team/), [2](https://livelive24.st/) - TV / Sports",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Live24](https://livelive24.com/), [2](https://livelive24.st/) - TV / Sports",
+          "level": "major"
+        },
+        {
+          "link": "* [PitSport](https://pitsport.st/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Pitsport](https://pitsport.st/) - Motorsports",
+          "level": "minor"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [Spectro](http://spectro.enpts.com/)",
+          "source": "audio",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠GameDev Torch](https://gamedevtorch.com/) - Multi-Site Game Dev Search Engine",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* 🌐 **[⁠Awesome Explorer](https://awexplor.github.io/)** - Dev Awesome List Frontend / [GitHub](https://github.com/AweXplor/awexplor.github.io)",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [Daft Page](https://daftpage.com/) - Landing Page Creator",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[deSEC](https://desec.io/)** - Free Dynamic DNS with DNSSEC",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Nuclear Reactor Simulator](https://dalton-nrs.manchester.ac.uk/) - ⁠Nuclear Reactor Simulator",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [SignWiki](http://signwiki.org/) - Sign Language Wiki Index / Multi Language",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Brazilian Sign Language Dictionary",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [Amit’s Game Programming](http://www-cs-students.stanford.edu/~amitp/gameprog.html) - Game Programming Guide",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [Cheatography](https://cheatography.com/) - Educational Cheat Sheets",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* 🌐 **[Darthsternie](https://darthsternie.net/)** - Console Firmware Archive",
+          "source": "gaming-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [whatlang](https://whatlang.fun/) - Language Guessing Game / [GitHub](https://github.com/Inventoris/whatlang)",
+          "source": "gaming",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Kiri](https://github.com/SeniorMatt/kiri) - Scrollable Tiling Window Manager",
+          "source": "linux-macos",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Brazilian Sign Language Dictionary",
+          "source": "non-english",
+          "type": "removed"
+        },
+        {
+          "link": "* [StreamEast](https://streameast.ga/), [2](https://streameast.ph/), [3](https://www.streameast.cf/), [4](https://www.streameast.ch/), [5](https://v2.streameast.ga/), [6](https://www.streameast.fi/) / [Status](https://status.streamea.st/) / [Mirrors](https://v5.gostreameast.link/) / [Telegram](https://t.me/streameastmirror)",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true
+    },
+    {
+      "sha": "0325e4dc76f86d42047af786a081b1dbb38037a6",
+      "date": "2026-12-28T10:20:32Z",
+      "message": "updated 10 pages",
+      "added": [
+        {
+          "link": "* [⁠MiMo Studio](https://mimo.mi.com/studio/) - MiMo-V2.6-Pro / MiMo-V2.6-Flash / Sign-Up",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [⁠MiMo Studio](https://aistudio.xiaomimimo.com/) - MiMo-V2.6-Pro / MiMo-V2.6-Flash / Sign-Up",
+          "level": "major"
+        },
+        {
+          "link": "* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Digital Reconstruction of The Berlin Wall",
+          "source": "educational",
+          "type": "updated",
+          "relatedLink": "* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Digital Reconstruction of Berlin Wall",
+          "level": "minor"
+        },
+        {
+          "link": "* [rustyfiles](https://rustyfiles.com/) - File Manager / [GitHub](https://github.com/gelenmedya/rustyfiles)",
+          "source": "file-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [Kryptor](https://www.kryptor.co.uk/) - File Encryptor / [GitHub](https://github.com/samuel-lucas6/Kryptor)",
+          "source": "file-tools",
+          "type": "updated",
+          "relatedLink": "* [Kryptor](https://www.kryptor.co.uk/) - File Encryptor",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[⁠Soda Arcade](https://soda-arcade.com/)** - Multiplayer Game Streaming / Matchmaking / Tournaments / Signup Required / Windows, Linux, Android, Web / [Discord](https://discord.com/invite/DsR9NubWYk)",
+          "source": "gaming-tools",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[⁠Soda Arcade](https://soda-arcade.com/)** - Multiplayer Game Streaming / Matchmaking / Tournaments / Signup Required / Windows, Linux, Web / [Discord](https://discord.com/invite/DsR9NubWYk)",
+          "level": "minor"
+        },
+        {
+          "link": "* [⁠Anti Ghosting Demo](https://www.microsoft.com/applied-sciences/projects/anti-ghosting-demo) - Concurrent Keyboard Input Test",
+          "source": "gaming-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [Left on Read](https://leftonread.me/) - iMessage Client / [GitHub](https://github.com/Left-on-Read/leftonread)",
+          "source": "linux-macos",
+          "type": "updated",
+          "relatedLink": "* [Left on Read](https://leftonread.me/) - iMessage Client",
+          "level": "minor"
+        },
+        {
+          "link": "* [rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles), [Strata Files](https://stratafiles.app/) / [GitHub](https://github.com/cristipufu/strata-files) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - File Managers / Explorers",
+          "source": "linux-macos",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Cremona](https://georgi.github.io/violin) - Browser Violin / [GitHub](https://github.com/georgi/violin)",
+          "source": "misc",
+          "type": "new"
+        },
+        {
+          "link": "* [baktov](https://baktov.com/), [2](https://dadfoz.com/) - Movies / TV / Anime",
+          "source": "non-english",
+          "type": "new"
+        },
+        {
+          "link": "* [House of Quran](https://www.houseofquran.com/) - Quran Audio Translations",
+          "source": "reading",
+          "type": "new"
+        },
+        {
+          "link": "* [Segra](https://segra.tv/) / [GitHub](https://github.com/Segergren/Segra), [⁠Rewind](https://biobuch.github.io/Rewind/) / [GitHub](https://github.com/BioBuch/Rewind), [SteelSeries Moments](https://steelseries.com/gg/moments), [⁠Ascent](https://www.ascent.gg/), [⁠Rewarp](https://github.com/reqonn/Rewarp), [⁠Clippy](https://clippy.gg/), [Vice](https://splitshotz.github.io/Vice-Website/) / [GitHub](https://github.com/splitshotz/Vice) or [RePlays](https://github.com/lulzsun/RePlays) - Game Recording / Clipping",
+          "source": "video-tools",
+          "type": "updated",
+          "relatedLink": "* [Segra](https://segra.tv/) / [GitHub](https://github.com/Segergren/Segra), [⁠Rewind](https://biobuch.github.io/Rewind/) / [GitHub](https://github.com/BioBuch/Rewind), [SteelSeries Moments](https://steelseries.com/gg/moments), [⁠Ascent](https://www.ascent.gg/), [⁠Clippy](https://clippy.gg/), [Vice](https://splitshotz.github.io/Vice-Website/) / [GitHub](https://github.com/splitshotz/Vice) or [RePlays](https://github.com/lulzsun/RePlays) - Game Recording / Clipping",
+          "level": "minor"
+        },
+        {
+          "link": "* [IFME](https://x265.github.io) - Video Encoding / Windows, Linux / [GitHub](https://github.com/Anime4000/IFME)",
+          "source": "video-tools",
+          "type": "updated",
+          "relatedLink": "* [IFME](https://github.com/Anime4000/IFME) - Video Encoding / Windows, Linux",
+          "level": "major"
+        },
+        {
+          "link": "* 🌟 **[Atlantic](https://atlantic.st/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/H3JWYySqfW)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Atlantic](https://atlantic.st/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "level": "minor"
+        },
+        {
+          "link": "* 🌟 **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/) / [Discord](https://discord.gg/sm6drh3JEP)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/) / [Discord](https://discord.gg/sm6drh3JEP)",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[4movie](https://4movie.in/)** - 4K / Dual Audio / Ad-Toggle / External Subs / [Telegram](https://t.me/fourmovie_update) / [Discord](https://discord.gg/vS8uWRhHn)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [4movie](https://4movie.in/) - 4K / Dual Audio / Ad-Toggle / External Subs / [Telegram](https://t.me/fourmovie_update) / [Discord](https://discord.gg/vS8uWRhHn)",
+          "level": "major"
+        },
+        {
+          "link": "* [Chillflix](https://chillflix.lol/), [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)",
+          "level": "major"
+        },
+        {
+          "link": "* [Daoban](https://daoban.lol/), [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)",
+          "level": "major"
+        },
+        {
+          "link": "* [7Stream](https://7stream.dpdns.org/) - 1080p / Dual Audio / External Subtitles / Ad-Toggle",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [MoviGato](https://movigato.lol/) - 4K / Pop up + Redirect Free",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[histream](https://histream.dpdns.org/)** - 48 Sources / Pop up + Redirect Free",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [Moviepire](https://moviepire.ru/), [2](https://moviepire.org/) or [Phland](https://phland.org/) - 38 Sources / [Telegram](https://t.me/hdoboxapk2)",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠Xanime](https://xanime.me/) - Sub / Dub / Auto-Next",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[[⁠offside.](https://offside.st/)** / [Discord](https://discord.com/invite/pyw4vQNDXC)",
+          "source": "video",
+          "type": "new"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [⁠Rustyfiles](https://rustyfiles.com/) - File Manager / [GitHub](https://github.com/gelenmedya/rustyfiles)",
+          "source": "file-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Rustyfiles](https://rustyfiles.com/) / [GitHub](https://github.com/gelenmedya/rustyfiles), [Strata Files](https://stratafiles.app/) / [GitHub](https://github.com/cristipufu/strata-files) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - File Managers / Explorers",
+          "source": "linux-macos",
+          "type": "removed"
+        },
+        {
+          "link": "* [zagziv](https://zagziv.com/), [2](https://dadfoz.com/) - Movies / TV / Anime",
+          "source": "non-english",
+          "type": "removed"
+        },
+        {
+          "link": "* [Phland](https://phland.org/) - 38 Sources / [Telegram](https://t.me/hdoboxapk2)",
+          "source": "video",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠offside.](https://offside.st/) / [Discord](https://discord.com/invite/pyw4vQNDXC)",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true
+    },
+    {
+      "sha": "8eb49755dc5e005fb9906de4651b9e370cd5da8c",
+      "date": "2026-12-28T09:45:01Z",
+      "message": "change project name (#8174)",
+      "added": [],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
+    {
+      "sha": "c0809ba2053d71d91f94bb7a71490ebb0cbe717e",
+      "date": "2026-12-28T06:45:27Z",
+      "message": "fix(theme): add scrollbar thumb fallback for older browsers (#8168)",
+      "added": [],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "6d51550aa94bd1a5960badfa34934034a58e23f9",
       "date": "2026-12-28T00:10:56Z",

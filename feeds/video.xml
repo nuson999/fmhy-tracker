@@ -5,9 +5,58 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/video.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:31:38 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added, 2 updated, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</guid>
+      <link>https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</link>
+      <pubDate>Mon, 28 Dec 2026 14:31:38 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 11 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317">bbb473b8</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[video] <a href="https://www.anivault.co/">AniVault</a> - Sub / Dub / Auto-Next</li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] ⭐ <a href="https://daoban.lol/"><strong>Daoban</strong></a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a><br/><strong>Before:</strong> <a href="https://daoban.lol/">Daoban</a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://daoban.lol/"><strong>Daoban</strong></a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a></li>
+<li>[video] <a href="https://hesgoal.team/">Live24</a>, <a href="https://livelive24.st/">2</a> - TV / Sports<br/><strong>Before:</strong> <a href="https://livelive24.com/">Live24</a>, <a href="https://livelive24.st/">2</a> - TV / Sports<br/><strong>After:</strong> <a href="https://hesgoal.team/">Live24</a>, <a href="https://livelive24.st/">2</a> - TV / Sports</li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[video] <a href="https://streameast.ga/">StreamEast</a>, <a href="https://streameast.ph/">2</a>, <a href="https://www.streameast.cf/">3</a>, <a href="https://www.streameast.ch/">4</a>, <a href="https://v2.streameast.ga/">5</a>, <a href="https://www.streameast.fi/">6</a> / <a href="https://status.streamea.st/">Status</a> / <a href="https://v5.gostreameast.link/">Mirrors</a> / <a href="https://t.me/streameastmirror">Telegram</a></li>
+</ul>]]></description>
+    </item>
+    <item>
+      <title>6 added, 3 updated, 2 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6</guid>
+      <link>https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6</link>
+      <pubDate>Mon, 28 Dec 2026 10:20:32 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 10 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0325e4dc76f86d42047af786a081b1dbb38037a6">0325e4dc</a></p>
+<h3>Added Links (6)</h3>
+<ul>
+<li>[video] <a href="https://7stream.dpdns.org/">7Stream</a> - 1080p / Dual Audio / External Subtitles / Ad-Toggle</li>
+<li>[video] <a href="https://movigato.lol/">MoviGato</a> - 4K / Pop up + Redirect Free</li>
+<li>[video] ⭐ <a href="https://histream.dpdns.org/"><strong>histream</strong></a> - 48 Sources / Pop up + Redirect Free</li>
+<li>[video] <a href="https://moviepire.ru/">Moviepire</a>, <a href="https://moviepire.org/">2</a> or <a href="https://phland.org/">Phland</a> - 38 Sources / <a href="https://t.me/hdoboxapk2">Telegram</a></li>
+<li>[video] <a href="https://xanime.me/">⁠Xanime</a> - Sub / Dub / Auto-Next</li>
+<li>[video] ⭐ <a href="https://offside.st/"><strong>[⁠offside.</strong></a> / <a href="https://discord.com/invite/pyw4vQNDXC">Discord</a></li>
+</ul>
+<h3>Updated Links (3)</h3>
+<ul>
+<li>[video] ⭐ <a href="https://4movie.in/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/vS8uWRhHn">Discord</a><br/><strong>Before:</strong> <a href="https://4movie.in/">4movie</a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/vS8uWRhHn">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://4movie.in/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/vS8uWRhHn">Discord</a></li>
+<li>[video] <a href="https://chillflix.lol/">Chillflix</a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://chillflix.lol/"><strong>Chillflix</strong></a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a><br/><strong>After:</strong> <a href="https://chillflix.lol/">Chillflix</a>, <a href="https://toflix.co/">Toflix</a> or <a href="https://vuflix.co/">Vuflix</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/6r5KTZgqXV">Discord</a></li>
+<li>[video] <a href="https://daoban.lol/">Daoban</a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://daoban.lol/"><strong>Daoban</strong></a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a><br/><strong>After:</strong> <a href="https://daoban.lol/">Daoban</a>, <a href="https://daoban.mom/">2</a> - 4K / Dual Audio / External Subs / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a></li>
+</ul>
+<h3>Removed Links (2)</h3>
+<ul>
+<li>[video] <a href="https://phland.org/">Phland</a> - 38 Sources / <a href="https://t.me/hdoboxapk2">Telegram</a></li>
+<li>[video] <a href="https://offside.st/">⁠offside.</a> / <a href="https://discord.com/invite/pyw4vQNDXC">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>3 added, 5 updated, 1 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>
@@ -771,45 +820,6 @@
 <h3>Removed Links (1)</h3>
 <ul>
 <li>[video] ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/3ba45b759e0ee94b182a5e74377ebfd2bf3b4504</guid>
-      <link>https://github.com/fmhy/edit/commit/3ba45b759e0ee94b182a5e74377ebfd2bf3b4504</link>
-      <pubDate>Sat, 28 Nov 2026 06:41:28 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 2 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/3ba45b759e0ee94b182a5e74377ebfd2bf3b4504">3ba45b75</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[video] ⭐ <a href="https://seadex.moe/"><strong>SeaDex</strong></a> or <a href="https://seadex.pages.dev/">SeaDex Mirror</a> - Anime Video Quality Guide / <a href="https://releases.moe/about">Docs</a><br/><strong>Before:</strong> ⭐ <a href="https://releases.moe/"><strong>SeaDex</strong></a> or <a href="https://seadex.pages.dev/">SeaDex Mirror</a> - Anime Video Quality Guide / <a href="https://releases.moe/about">Docs</a><br/><strong>After:</strong> ⭐ <a href="https://seadex.moe/"><strong>SeaDex</strong></a> or <a href="https://seadex.pages.dev/">SeaDex Mirror</a> - Anime Video Quality Guide / <a href="https://releases.moe/about">Docs</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>5 added, 1 updated, 4 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</guid>
-      <link>https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154</link>
-      <pubDate>Sat, 28 Nov 2026 06:25:18 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/450c6b3d27443b50b9714f4a7ed6bfd8438d5154">450c6b3d</a></p>
-<h3>Added Links (5)</h3>
-<ul>
-<li>[video] 🌟 <a href="https://catflix.mov/"><strong>Catflix</strong></a>, <a href="https://beta.cinecat.eu/">2</a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/mSKTq4FnC">Discord</a></li>
-<li>[video] ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
-<li>[video] <a href="https://plyx.cc/">Plyx</a> - 1080p / Dual Audio / External Subs</li>
-<li>[video] <a href="https://anigato.lol/">⁠AniGato</a> - Sub / Dub / Auto-Next</li>
-<li>[video] ⭐ <a href="https://dramahq.tv/"><strong>DramaHQ</strong></a> - TV / Movies / <a href="https://www.reddit.com/r/dramahq_official/">Subreddit</a> / <a href="https://discord.gg/VF9kejyxgY">Discord</a></li>
-</ul>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[video] ⭐ <a href="https://thedaddy.li/"><strong>DaddyLive</strong></a> / <a href="https://daddylive.pk/">Status</a> / <a href="https://t.me/+8uBUT1-0B741NTll">Telegram</a><br/><strong>Before:</strong> ⭐ <a href="https://dlhd.st/"><strong>DaddyLive</strong></a>, <a href="https://thedaddy.li/">2</a> / <a href="https://daddylive.pk/">Status</a> / <a href="https://t.me/+8uBUT1-0B741NTll">Telegram</a><br/><strong>After:</strong> ⭐ <a href="https://thedaddy.li/"><strong>DaddyLive</strong></a> / <a href="https://daddylive.pk/">Status</a> / <a href="https://t.me/+8uBUT1-0B741NTll">Telegram</a></li>
-</ul>
-<h3>Removed Links (4)</h3>
-<ul>
-<li>[video] 🌟 <a href="https://cinecat.eu/"><strong>Cinecat</strong></a>, <a href="https://beta.cinecat.eu/">2</a> - 4K / External Subs / Ad-Toggle / <a href="https://discord.gg/mSKTq4FnC">Discord</a></li>
-<li>[video] 🌟 <a href="https://cinejoy.pk/"><strong>Cinejoy</strong></a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
-<li>[video] <a href="https://cinemove.cc/">Cinemove</a> or <a href="https://cinex.lol/">Cinex</a> - 1080p / Dual Audio / External Subs</li>
-<li>[video] ⭐ <a href="https://k-drama.in/"><strong>KatDrama</strong></a> - TV / Movies / <a href="https://discord.com/invite/hf3F25dRv">Discord</a> / <a href="https://t.me/kat_drama_in">Telegram</a></li>
 </ul>]]></description>
     </item>
   </channel>
