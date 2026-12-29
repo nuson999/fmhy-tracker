@@ -5,9 +5,32 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/major.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 14:31:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:15:16 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>7 added, 2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</guid>
+      <link>https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</link>
+      <pubDate>Tue, 29 Dec 2026 09:15:16 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1">745a7a59</a></p>
+<h3>Added Links (7)</h3>
+<ul>
+<li>[ai] <a href="https://openface.co/">⁠OpenFace</a> - Open-Source AI Model Catalog &amp; Torrent Index</li>
+<li>[internet-tools] <a href="https://urls.eu.cc/">⁠ShortUrl</a></li>
+<li>[linux-macos] <a href="https://assella.pages.dev/">⁠Assella</a> - Steam Game + DLC Unlocker / <a href="https://github.com/niwia/ASSella">GitHub</a></li>
+<li>[non-english] <a href="https://masrawysat.com/">⁠Masrawy Sat</a> - Satellite / TV / Forum / Sign-Up Required</li>
+<li>[social-media-tools] <a href="https://tube.haus/">⁠TubeHaus</a> - YouTube Frontend</li>
+<li>[storage] ⭐ <a href="https://esimplus.me/temporary-numbers"><strong>⁠eSIM Plus</strong></a></li>
+<li>[video] <a href="https://thesubtitledb.org/">⁠The Subtitle DB</a> - Subtitles</li>
+</ul>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[non-english] <a href="https://movix.taxi/">Movix</a>, <a href="https://movix.online/">2</a> - Movies / TV / Anime<br/><strong>Before:</strong> <a href="https://movix.ninja/">Movix</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://movix.taxi/">Movix</a>, <a href="https://movix.online/">2</a> - Movies / TV / Anime</li>
+<li>[video] <a href="https://flixer.gd">Flixer</a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 720p / Ad-Toggle<br/><strong>Before:</strong> ⭐ <a href="https://flixer.gd"><strong>Flixer</strong></a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 1080p / Ad-Toggle<br/><strong>After:</strong> <a href="https://flixer.gd">Flixer</a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 720p / Ad-Toggle</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added, 2 updated, 15 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</guid>
@@ -1800,44 +1823,6 @@ Updated AI model listings with new features and links.</p>
 <li>[reading] <a href="https://idoc.tips/">iDoc</a> - Books</li>
 <li>[reading] <a href="https://lightnovelworld.org/">⁠Light Novel World</a> - Online Reading</li>
 <li>[reading] <a href="https://idoc.tips/">qDoc</a> - Document Search</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>17 added, 7 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</guid>
-      <link>https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</link>
-      <pubDate>Sun, 29 Nov 2026 06:49:17 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5">f8402eed</a></p>
-<h3>Added Links (17)</h3>
-<ul>
-<li>[audio] <a href="https://thelisteningroom.net/">⁠The Listening Room</a> - DJ Mixes / Compilations</li>
-<li>[audio] <a href="https://rox.music/">⁠rox</a> - Audio Player / Windows, macOS, Linux / <a href="https://github.com/zealsprince/rox">GitHub</a></li>
-<li>[educational] <a href="https://mathnet.mit.edu/">⁠MathNet</a> - Math Equations / Problems</li>
-<li>[educational] <a href="https://carboncost.me/">⁠CarbonCost</a> - Compare Carbon Emission Costs of Everyday Things</li>
-<li>[gaming-tools] <a href="https://ankergames.net/launcher">⁠AnkerGames Launcher</a> - Game Launcher / Downloader / Achievement Support / Windows, Linux</li>
-<li>[gaming-tools] <a href="https://homeheadquarters.net/">Home Headquarters</a> or <a href="https://destinationhome.online/">Destination Home</a> - PlayStation Home Revival Projects</li>
-<li>[gaming] <a href="https://homeheadquarters.net/">Home Headquarters</a> or <a href="https://destinationhome.online/">Destination Home</a> - PlayStation Home Revival Projects</li>
-<li>[gaming] <a href="https://jinxed.party/">⁠Jinxed</a> - Multiplayer Trivia Game / <a href="https://discord.com/invite/SKhfPsTvSf">Discord</a></li>
-<li>[gaming] <a href="https://dailyorbs.com/">⁠Daily Orbs</a> - Daily Trivia Puzzles</li>
-<li>[mobile] <a href="https://nexa.mov/apps">Nexa App</a> - Movies / TV / Anime</li>
-<li>[privacy] <a href="https://rentry.co/is-it-safe-to-download">Is It Safe to Download?</a> - Guide to Verifying Links &amp; Files Safely</li>
-<li>[reading] <a href="https://mightyavengers.net/">⁠Mighty Avengers</a> - Avengers Comics Database + Summaries</li>
-<li>[social-media-tools] <a href="https://lurkology.com/">Lurkology</a> - Twitch Chat History / Logs</li>
-<li>[video] <a href="https://itasha.live/">Itasha</a> - Sub / Dub / Auto-Next</li>
-<li>[video] <a href="https://taylor.fyi/parade/">⁠Parade TV</a> - Macy&#x27;s Thanksgiving Day Parade Archive (1924 to Now)</li>
-<li>[video] <a href="https://nexa.mov/apps">Nexa App</a> - Streaming App / Windows, macOS, Linux</li>
-<li>[video] <a href="https://nexa.mov/apps">Nexa App</a> - Streaming App</li>
-</ul>
-<h3>Removed Links (7)</h3>
-<ul>
-<li>[downloading] <a href="https://gist.github.com/4chenz/de3a3490aff19fd72e4fdd9b7dafc8f4">Usenet File Hashes</a> - Link File Hashes</li>
-<li>[educational] <a href="https://cut-the-knot.org/">Cut The Knot</a> or <a href="https://mathnet.mit.edu/">⁠MathNet</a> - Math Equations / Problems</li>
-<li>[gaming-tools] <a href="https://ankergames.net/launcher">⁠Anker Launcher</a> - Game Launcher / Downloader / Achievement Support / Windows, Linux</li>
-<li>[linux-macos] <a href="https://lua.tools/">LuaTools</a> - Steam Game Unlocker w/ Multitool, DLC Unlocker + Auto Online Fix / <a href="https://discord.gg/luatools">Discord</a> / <a href="https://github.com/madoiscool/LuaTools">GitHub</a></li>
-<li>[mobile] <a href="https://t.me/zarzelworkshop">zarzel&#x27;s workshop</a> - Tweaked Apps</li>
-<li>[privacy] <a href="https://github.com/lucahammer/tweetXer">tweetXer</a> - Delete X.com Posts</li>
-<li>[social-media-tools] <a href="https://tv.supa.sh/logs">⁠Twitch Logs</a> - Twitch Chat History / Logs</li>
 </ul>]]></description>
     </item>
   </channel>

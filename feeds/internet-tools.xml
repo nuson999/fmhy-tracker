@@ -5,9 +5,21 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/internet-tools.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:15:16 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</guid>
+      <link>https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</link>
+      <pubDate>Tue, 29 Dec 2026 09:15:16 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1">745a7a59</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[internet-tools] <a href="https://urls.eu.cc/">⁠ShortUrl</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>

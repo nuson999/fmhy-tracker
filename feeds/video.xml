@@ -5,9 +5,25 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/video.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 14:31:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:15:16 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added, 1 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</guid>
+      <link>https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</link>
+      <pubDate>Tue, 29 Dec 2026 09:15:16 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1">745a7a59</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[video] <a href="https://thesubtitledb.org/">⁠The Subtitle DB</a> - Subtitles</li>
+</ul>
+<h3>Updated Links (1)</h3>
+<ul>
+<li>[video] <a href="https://flixer.gd">Flixer</a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 720p / Ad-Toggle<br/><strong>Before:</strong> ⭐ <a href="https://flixer.gd"><strong>Flixer</strong></a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 1080p / Ad-Toggle<br/><strong>After:</strong> <a href="https://flixer.gd">Flixer</a>, <a href="https://flixer.su">2</a>, <a href="https://flixer.cx">3</a> or <a href="https://hexa.su/">Hexa</a> - 720p / Ad-Toggle</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added, 2 updated, 1 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</guid>
@@ -784,21 +800,6 @@
 <li>[video] <a href="https://www.rerace.lol/sports/">Rerace</a><br/><strong>Before:</strong> <a href="https://www.rerace.net/sports/">Rerace</a><br/><strong>After:</strong> <a href="https://www.rerace.lol/sports/">Rerace</a></li>
 <li>[video] <a href="https://www.rerace.lol/">Rerace</a> - Motorsports Replays<br/><strong>Before:</strong> <a href="https://www.rerace.net/">Rerace</a> - Motorsports Replays<br/><strong>After:</strong> <a href="https://www.rerace.lol/">Rerace</a> - Motorsports Replays</li>
 <li>[video] <a href="https://heartivewatch.pages.dev/">Heartive</a> - Movies / TV / Anime<br/><strong>Before:</strong> <a href="https://heartiveplaystv.pages.dev/">Heartive</a> - Movies / TV / Anime<br/><strong>After:</strong> <a href="https://heartivewatch.pages.dev/">Heartive</a> - Movies / TV / Anime</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>4 added</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</guid>
-      <link>https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</link>
-      <pubDate>Sun, 29 Nov 2026 06:49:17 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5">f8402eed</a></p>
-<h3>Added Links (4)</h3>
-<ul>
-<li>[video] <a href="https://itasha.live/">Itasha</a> - Sub / Dub / Auto-Next</li>
-<li>[video] <a href="https://taylor.fyi/parade/">⁠Parade TV</a> - Macy&#x27;s Thanksgiving Day Parade Archive (1924 to Now)</li>
-<li>[video] <a href="https://nexa.mov/apps">Nexa App</a> - Streaming App / Windows, macOS, Linux</li>
-<li>[video] <a href="https://nexa.mov/apps">Nexa App</a> - Streaming App</li>
 </ul>]]></description>
     </item>
   </channel>

@@ -5,9 +5,21 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/social-media-tools.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 15:02:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:15:16 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</guid>
+      <link>https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</link>
+      <pubDate>Tue, 29 Dec 2026 09:15:16 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1">745a7a59</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[social-media-tools] <a href="https://tube.haus/">⁠TubeHaus</a> - YouTube Frontend</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/a60743956e8919bcb8dc6ed6befd911cef658fd3</guid>
@@ -258,22 +270,6 @@
 <ul>
 <li>[social-media-tools] ⭐ <a href="https://funkstelle.hoffnungfuerdiezukunft.net/"><strong>Nitter</strong></a>, <a href="https://tw1tter.com/">2</a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers<br/><strong>Before:</strong> ⭐ <a href="https://nr.evilasswebsite.com/"><strong>Nitter</strong></a>, <a href="https://funkstelle.hoffnungfuerdiezukunft.net/">2</a>, <a href="https://tw1tter.com/">3</a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers<br/><strong>After:</strong> ⭐ <a href="https://funkstelle.hoffnungfuerdiezukunft.net/"><strong>Nitter</strong></a>, <a href="https://tw1tter.com/">2</a> / <a href="https://xnotme.com/">Redirector</a> / <a href="https://codeberg.org/shitter/shitter/wiki/Instances">Instances</a> / <a href="https://status.d420.de/">2</a> / <a href="http://zcbxmgileoovnup5k4yj4w6r3vicqpawqc6b33rnmmsqy6n4micpzoad.onion/">.onion</a>, <a href="https://twitee.co/">⁠Twitee</a>, <a href="https://www.sotwe.com/">⁠sotwe</a>, <a href="https://twstalker.com/">twstalker</a>, <a href="https://twitterviewer.net/">Twitter Viewer</a> or <a href="https://xtwitterviewer.com/">x⁠TwitterViewer</a> - X.com Frontends / Viewers</li>
 <li>[social-media-tools] <a href="https://www.sky-follower-bridge.dev/">Follower Bridge</a> - Import Following from Twitter/X / <a href="https://github.com/kawamataryo/sky-follower-bridge">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/kawamataryo/sky-follower-bridge">Follower Bridge</a> - Import Following from Twitter/X<br/><strong>After:</strong> <a href="https://www.sky-follower-bridge.dev/">Follower Bridge</a> - Import Following from Twitter/X / <a href="https://github.com/kawamataryo/sky-follower-bridge">GitHub</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 added, 1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</guid>
-      <link>https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5</link>
-      <pubDate>Sun, 29 Nov 2026 06:49:17 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 14 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8402eeda94facfe9c5a20cbd64a1eca61992cb5">f8402eed</a></p>
-<h3>Added Links (1)</h3>
-<ul>
-<li>[social-media-tools] <a href="https://lurkology.com/">Lurkology</a> - Twitch Chat History / Logs</li>
-</ul>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[social-media-tools] <a href="https://tv.supa.sh/logs">⁠Twitch Logs</a> - Twitch Chat History / Logs</li>
 </ul>]]></description>
     </item>
   </channel>
