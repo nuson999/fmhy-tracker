@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 16:38:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:49:26 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/58b5c1ea3161031aa242f4e2ed60cc2d2d2edfe1</guid>
+      <link>https://github.com/fmhy/edit/commit/58b5c1ea3161031aa242f4e2ed60cc2d2d2edfe1</link>
+      <pubDate>Tue, 29 Dec 2026 00:10:57 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/58b5c1ea3161031aa242f4e2ed60cc2d2d2edfe1">58b5c1ea</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://shuttletv.pk/"><strong>ShuttleTV</strong></a>, <a href="https://shuttletv.me/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/wsPmVB7ZJZ">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://shuttletv.pk/"><strong>ShuttleTV</strong></a>, <a href="https://shuttletv.me/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/wsPmVB7ZJZ">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://shuttletv.pk/"><strong>ShuttleTV</strong></a>, <a href="https://shuttletv.me/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/wsPmVB7ZJZ">Discord</a></li>
+<li>[video] ⭐ <a href="https://sleepy.lat/"><strong>Sleepy</strong></a> - 4K / External Subs / Pop up + Redirect Free / <a href="https://rentry.co/ypeels">Status</a> / <a href="https://discord.gg/MPbknXWBRk">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://sleepy.lat/"><strong>Sleepy</strong></a> - 4K / External Subs / Pop up + Redirect Free / <a href="https://rentry.co/ypeels">Status</a> / <a href="https://discord.gg/MPbknXWBRk">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://sleepy.lat/"><strong>Sleepy</strong></a> - 4K / External Subs / Pop up + Redirect Free / <a href="https://rentry.co/ypeels">Status</a> / <a href="https://discord.gg/MPbknXWBRk">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added, 6 updated, 15 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</guid>

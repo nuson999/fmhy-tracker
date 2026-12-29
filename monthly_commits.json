@@ -1,8 +1,31 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-28T16:38:42.987109Z",
-  "totalCommits": 95,
+  "generatedAt": "2026-12-29T01:49:28.870082Z",
+  "totalCommits": 96,
   "commits": [
+    {
+      "sha": "58b5c1ea3161031aa242f4e2ed60cc2d2d2edfe1",
+      "date": "2026-12-29T00:10:57Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Status](https://rentry.co/ypeels) / [Discord](https://discord.gg/MPbknXWBRk)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Status](https://rentry.co/ypeels) / [Discord](https://discord.gg/MPbknXWBRk)",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "bbb473b82601d9b9f5d0cd08dd6b7797ced7f317",
       "date": "2026-12-28T14:31:38Z",

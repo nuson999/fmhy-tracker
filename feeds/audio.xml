@@ -339,17 +339,5 @@
 <li>[audio] <a href="https://rox.music/">⁠rox</a> - Audio Player / Windows, macOS, Linux / <a href="https://github.com/zealsprince/rox">GitHub</a></li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12</guid>
-      <link>https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12</link>
-      <pubDate>Sat, 28 Nov 2026 23:29:47 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 6 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/0245ac6b308dabb2690fc3903991a4d68e320a12">0245ac6b</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[audio] ⭐ <a href="https://grapedjuice.github.io/ytm-rs/"><strong>⁠ytm-rs</strong></a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a><br/><strong>Before:</strong> <a href="https://grapedjuice.github.io/ytm-rs/">⁠ytm-rs</a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://grapedjuice.github.io/ytm-rs/"><strong>⁠ytm-rs</strong></a> - YouTube Music Client / Windows, macOS, Linux / <a href="https://github.com/grapedjuice/ytm-rs">GitHub</a></li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

@@ -1,26 +1,165 @@
 {
-  "lastUpdated": "2026-12-28T16:38:40.432360Z",
-  "totalAdded": 31,
-  "totalRemoved": 20,
-  "totalNew": 13,
-  "totalUpdated": 18,
+  "lastUpdated": "2026-12-29T01:49:26.557426Z",
+  "totalAdded": 2,
+  "totalRemoved": 0,
+  "totalNew": 0,
+  "totalUpdated": 2,
   "totalCommits": 5,
   "commits": [
     {
-      "sha": "c0809ba2053d71d91f94bb7a71490ebb0cbe717e",
-      "date": "2026-12-28T06:45:27Z",
-      "message": "fix(theme): add scrollbar thumb fallback for older browsers (#8168)",
-      "added": [],
+      "sha": "58b5c1ea3161031aa242f4e2ed60cc2d2d2edfe1",
+      "date": "2026-12-29T00:10:57Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Status](https://rentry.co/ypeels) / [Discord](https://discord.gg/MPbknXWBRk)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Status](https://rentry.co/ypeels) / [Discord](https://discord.gg/MPbknXWBRk)",
+          "level": "cosmetic"
+        }
+      ],
       "removed": [],
       "isHistorical": false
     },
     {
-      "sha": "8eb49755dc5e005fb9906de4651b9e370cd5da8c",
-      "date": "2026-12-28T09:45:01Z",
-      "message": "change project name (#8174)",
-      "added": [],
-      "removed": [],
-      "isHistorical": false
+      "sha": "bbb473b82601d9b9f5d0cd08dd6b7797ced7f317",
+      "date": "2026-12-28T14:31:38Z",
+      "message": "updated 11 pages",
+      "added": [
+        {
+          "link": "* [HTTPToolkit](https://httptoolkit.com/) - Intercept, Debug, and Mock HTTP(S)",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* [HTTPToolkit](https://httptoolkit.com/) / [Pro](https://github.com/xenos1337/httptoolkit-patcher) - Intercept, Debug, and Mock HTTP(S)",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[⁠Institute for the Study of War](https://understandingwar.org/)**, **[CrisisWatch](https://www.crisisgroup.org/crisiswatch)**, [ACLED](https://acleddata.com/conflict-data), [Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), [LiveUAMap](https://liveuamap.com/), [⁠World-Monitor](https://world-monitor.com/), [⁠SitDeck](https://sitdeck.com/), [⁠Conflictly](https://www.conflictly.app/) or [Israeli-Palestine Conflict](https://israelpalestine.liveuamap.com/) - Global Conflict Maps",
+          "source": "misc",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[⁠Institute for the Study of War](https://understandingwar.org/)**, **[CrisisWatch](https://www.crisisgroup.org/crisiswatch)**, [ACLED](https://acleddata.com/conflict-data), [Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), [LiveUAMap](https://liveuamap.com/), [⁠World-Monitor](https://world-monitor.com/), [⁠SitDeck](https://sitdeck.com/), [⁠Iran War Map](https://iranwarmap.com/), [⁠Conflictly](https://www.conflictly.app/) or [Israeli-Palestine Conflict](https://israelpalestine.liveuamap.com/) - Global Conflict Maps",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://opb.sepiol.duckdns.org/opsec/) - Online Anonymity Guide",
+          "source": "privacy",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://opb.sepiol.duckdns.org/opsec/), [3](https://www.privacydefence.org/opsec/bibleprivacy/opsec/index.html) - Online Anonymity Guide",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Daoban](https://daoban.lol/), [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)",
+          "level": "major"
+        },
+        {
+          "link": "* [AniVault](https://www.anivault.co/) - Sub / Dub / Auto-Next",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [Live24](https://hesgoal.team/), [2](https://livelive24.st/) - TV / Sports",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Live24](https://livelive24.com/), [2](https://livelive24.st/) - TV / Sports",
+          "level": "major"
+        },
+        {
+          "link": "* [PitSport](https://pitsport.st/)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* [Pitsport](https://pitsport.st/) - Motorsports",
+          "level": "minor"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [Spectro](http://spectro.enpts.com/)",
+          "source": "audio",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠GameDev Torch](https://gamedevtorch.com/) - Multi-Site Game Dev Search Engine",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* 🌐 **[⁠Awesome Explorer](https://awexplor.github.io/)** - Dev Awesome List Frontend / [GitHub](https://github.com/AweXplor/awexplor.github.io)",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [Daft Page](https://daftpage.com/) - Landing Page Creator",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* ⭐ **[deSEC](https://desec.io/)** - Free Dynamic DNS with DNSSEC",
+          "source": "developer-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Nuclear Reactor Simulator](https://dalton-nrs.manchester.ac.uk/) - ⁠Nuclear Reactor Simulator",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [SignWiki](http://signwiki.org/) - Sign Language Wiki Index / Multi Language",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Brazilian Sign Language Dictionary",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [Amit’s Game Programming](http://www-cs-students.stanford.edu/~amitp/gameprog.html) - Game Programming Guide",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* [Cheatography](https://cheatography.com/) - Educational Cheat Sheets",
+          "source": "educational",
+          "type": "removed"
+        },
+        {
+          "link": "* 🌐 **[Darthsternie](https://darthsternie.net/)** - Console Firmware Archive",
+          "source": "gaming-tools",
+          "type": "removed"
+        },
+        {
+          "link": "* [whatlang](https://whatlang.fun/) - Language Guessing Game / [GitHub](https://github.com/Inventoris/whatlang)",
+          "source": "gaming",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Kiri](https://github.com/SeniorMatt/kiri) - Scrollable Tiling Window Manager",
+          "source": "linux-macos",
+          "type": "removed"
+        },
+        {
+          "link": "* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Brazilian Sign Language Dictionary",
+          "source": "non-english",
+          "type": "removed"
+        },
+        {
+          "link": "* [StreamEast](https://streameast.ga/), [2](https://streameast.ph/), [3](https://www.streameast.cf/), [4](https://www.streameast.ch/), [5](https://v2.streameast.ga/), [6](https://www.streameast.fi/) / [Status](https://status.streamea.st/) / [Mirrors](https://v5.gostreameast.link/) / [Telegram](https://t.me/streameastmirror)",
+          "source": "video",
+          "type": "removed"
+        }
+      ],
+      "isHistorical": true
     },
     {
       "sha": "0325e4dc76f86d42047af786a081b1dbb38037a6",
@@ -199,164 +338,25 @@
           "type": "removed"
         }
       ],
-      "isHistorical": false
+      "isHistorical": true
     },
     {
-      "sha": "bbb473b82601d9b9f5d0cd08dd6b7797ced7f317",
-      "date": "2026-12-28T14:31:38Z",
-      "message": "updated 11 pages",
-      "added": [
-        {
-          "link": "* [HTTPToolkit](https://httptoolkit.com/) - Intercept, Debug, and Mock HTTP(S)",
-          "source": "developer-tools",
-          "type": "updated",
-          "relatedLink": "* [HTTPToolkit](https://httptoolkit.com/) / [Pro](https://github.com/xenos1337/httptoolkit-patcher) - Intercept, Debug, and Mock HTTP(S)",
-          "level": "minor"
-        },
-        {
-          "link": "* ⭐ **[⁠Institute for the Study of War](https://understandingwar.org/)**, **[CrisisWatch](https://www.crisisgroup.org/crisiswatch)**, [ACLED](https://acleddata.com/conflict-data), [Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), [LiveUAMap](https://liveuamap.com/), [⁠World-Monitor](https://world-monitor.com/), [⁠SitDeck](https://sitdeck.com/), [⁠Conflictly](https://www.conflictly.app/) or [Israeli-Palestine Conflict](https://israelpalestine.liveuamap.com/) - Global Conflict Maps",
-          "source": "misc",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[⁠Institute for the Study of War](https://understandingwar.org/)**, **[CrisisWatch](https://www.crisisgroup.org/crisiswatch)**, [ACLED](https://acleddata.com/conflict-data), [Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), [LiveUAMap](https://liveuamap.com/), [⁠World-Monitor](https://world-monitor.com/), [⁠SitDeck](https://sitdeck.com/), [⁠Iran War Map](https://iranwarmap.com/), [⁠Conflictly](https://www.conflictly.app/) or [Israeli-Palestine Conflict](https://israelpalestine.liveuamap.com/) - Global Conflict Maps",
-          "level": "minor"
-        },
-        {
-          "link": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://opb.sepiol.duckdns.org/opsec/) - Online Anonymity Guide",
-          "source": "privacy",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[The OPSEC Bible](http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/)** (.onion), [2](https://opb.sepiol.duckdns.org/opsec/), [3](https://www.privacydefence.org/opsec/bibleprivacy/opsec/index.html) - Online Anonymity Guide",
-          "level": "minor"
-        },
-        {
-          "link": "* ⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [Daoban](https://daoban.lol/), [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)",
-          "level": "major"
-        },
-        {
-          "link": "* [AniVault](https://www.anivault.co/) - Sub / Dub / Auto-Next",
-          "source": "video",
-          "type": "new"
-        },
-        {
-          "link": "* [Live24](https://hesgoal.team/), [2](https://livelive24.st/) - TV / Sports",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [Live24](https://livelive24.com/), [2](https://livelive24.st/) - TV / Sports",
-          "level": "major"
-        },
-        {
-          "link": "* [PitSport](https://pitsport.st/)",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* [Pitsport](https://pitsport.st/) - Motorsports",
-          "level": "minor"
-        }
-      ],
-      "removed": [
-        {
-          "link": "* [Spectro](http://spectro.enpts.com/)",
-          "source": "audio",
-          "type": "removed"
-        },
-        {
-          "link": "* [⁠GameDev Torch](https://gamedevtorch.com/) - Multi-Site Game Dev Search Engine",
-          "source": "developer-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* 🌐 **[⁠Awesome Explorer](https://awexplor.github.io/)** - Dev Awesome List Frontend / [GitHub](https://github.com/AweXplor/awexplor.github.io)",
-          "source": "developer-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* [Daft Page](https://daftpage.com/) - Landing Page Creator",
-          "source": "developer-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* ⭐ **[deSEC](https://desec.io/)** - Free Dynamic DNS with DNSSEC",
-          "source": "developer-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* [⁠Nuclear Reactor Simulator](https://dalton-nrs.manchester.ac.uk/) - ⁠Nuclear Reactor Simulator",
-          "source": "educational",
-          "type": "removed"
-        },
-        {
-          "link": "* [SignWiki](http://signwiki.org/) - Sign Language Wiki Index / Multi Language",
-          "source": "educational",
-          "type": "removed"
-        },
-        {
-          "link": "* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Brazilian Sign Language Dictionary",
-          "source": "educational",
-          "type": "removed"
-        },
-        {
-          "link": "* [Amit’s Game Programming](http://www-cs-students.stanford.edu/~amitp/gameprog.html) - Game Programming Guide",
-          "source": "educational",
-          "type": "removed"
-        },
-        {
-          "link": "* [Cheatography](https://cheatography.com/) - Educational Cheat Sheets",
-          "source": "educational",
-          "type": "removed"
-        },
-        {
-          "link": "* 🌐 **[Darthsternie](https://darthsternie.net/)** - Console Firmware Archive",
-          "source": "gaming-tools",
-          "type": "removed"
-        },
-        {
-          "link": "* [whatlang](https://whatlang.fun/) - Language Guessing Game / [GitHub](https://github.com/Inventoris/whatlang)",
-          "source": "gaming",
-          "type": "removed"
-        },
-        {
-          "link": "* [⁠Kiri](https://github.com/SeniorMatt/kiri) - Scrollable Tiling Window Manager",
-          "source": "linux-macos",
-          "type": "removed"
-        },
-        {
-          "link": "* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Brazilian Sign Language Dictionary",
-          "source": "non-english",
-          "type": "removed"
-        },
-        {
-          "link": "* [StreamEast](https://streameast.ga/), [2](https://streameast.ph/), [3](https://www.streameast.cf/), [4](https://www.streameast.ch/), [5](https://v2.streameast.ga/), [6](https://www.streameast.fi/) / [Status](https://status.streamea.st/) / [Mirrors](https://v5.gostreameast.link/) / [Telegram](https://t.me/streameastmirror)",
-          "source": "video",
-          "type": "removed"
-        }
-      ],
-      "isHistorical": false
+      "sha": "8eb49755dc5e005fb9906de4651b9e370cd5da8c",
+      "date": "2026-12-28T09:45:01Z",
+      "message": "change project name (#8174)",
+      "added": [],
+      "removed": [],
+      "isHistorical": true
     },
     {
-      "sha": "6d51550aa94bd1a5960badfa34934034a58e23f9",
-      "date": "2026-12-28T00:10:56Z",
-      "message": "chore: rotate streaming aggregators (FIFO)",
-      "added": [
-        {
-          "link": "* 🌟 **[Atlantic](https://atlantic.st/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* 🌟 **[Atlantic](https://atlantic.st/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle",
-          "level": "cosmetic"
-        },
-        {
-          "link": "* ⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs",
-          "source": "video",
-          "type": "updated",
-          "relatedLink": "* ⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs",
-          "level": "cosmetic"
-        }
-      ],
+      "sha": "c0809ba2053d71d91f94bb7a71490ebb0cbe717e",
+      "date": "2026-12-28T06:45:27Z",
+      "message": "fix(theme): add scrollbar thumb fallback for older browsers (#8168)",
+      "added": [],
       "removed": [],
       "isHistorical": true
     }
   ],
   "zeroChangeStreak": 0,
-  "zeroChangeStreakThroughSha": "bbb473b82601d9b9f5d0cd08dd6b7797ced7f317"
+  "zeroChangeStreakThroughSha": "58b5c1ea3161031aa242f4e2ed60cc2d2d2edfe1"
 }
