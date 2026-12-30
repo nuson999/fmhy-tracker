@@ -325,17 +325,5 @@ Updated AI model listings with new features and links.</p>
 <li>[ai] <a href="https://www.vals.ai/">⁠Vals AI</a> - Coding AI Leaderboard / Benchmarks</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</guid>
-      <link>https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</link>
-      <pubDate>Mon, 30 Nov 2026 10:58:07 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf">b529e683</a></p>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[ai] <a href="https://models.dev/">Models.dev</a> - AI Model Database / Pricing / <a href="https://github.com/anomalyco/models.dev">GitHub</a></li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

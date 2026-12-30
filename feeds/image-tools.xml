@@ -246,23 +246,5 @@
 <li>[image-tools] <a href="https://gfxmountain.com/stock-photos/">gfxmountain</a> - Stock Photo Collections</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>2 added, 2 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</guid>
-      <link>https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</link>
-      <pubDate>Mon, 30 Nov 2026 10:58:07 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf">b529e683</a></p>
-<h3>Added Links (2)</h3>
-<ul>
-<li>[image-tools] <a href="https://o-dan.net/en/">O-DAN</a> or <a href="https://librestock.com/">LibreStock</a> - Stock Photo Search Engines</li>
-<li>[image-tools] <a href="https://downpic.cc">DownPic</a> - Paid Stock Photo Downloader</li>
-</ul>
-<h3>Removed Links (2)</h3>
-<ul>
-<li>[image-tools] ⭐ <a href="https://downloader.la/"><strong>Downloader.la</strong></a> or <a href="https://downpic.cc">DownPic</a> - Paid Stock Photo Downloaders</li>
-<li>[image-tools] ⭐ <a href="https://www.everypixel.com/"><strong>EveryPixel</strong></a>, <a href="https://o-dan.net/en/">O-DAN</a> or <a href="https://librestock.com/">LibreStock</a> - Stock Photo Search Engines</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

@@ -328,34 +328,5 @@
 <li>[educational] <a href="https://forums.studentdoctor.net/forums/">⁠Student Doctor Network</a> - Student Doctor Forums</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</guid>
-      <link>https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</link>
-      <pubDate>Mon, 30 Nov 2026 10:58:07 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf">b529e683</a></p>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[educational] <a href="https://www.lingotype.app/">⁠Lingotype</a> - Learn Languages via Typing</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>2 added, 1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</guid>
-      <link>https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</link>
-      <pubDate>Mon, 30 Nov 2026 06:12:15 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249">9999b47d</a></p>
-<h3>Added Links (2)</h3>
-<ul>
-<li>[educational] <a href="https://www.projectlumen.app/">⁠Project Lumen</a>, <a href="https://cognito.org/">Cognito</a> or <a href="https://academo.org/">Academo</a> - Interactive Lessons</li>
-<li>[educational] <a href="https://philosophy.hku.hk/think/">⁠Critical Thinking Web</a> - Critical Thinking Skill Tutorials</li>
-</ul>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[educational] <a href="https://github.com/google-deepmind/mujoco">Mujoco</a>, <a href="https://www.animations.physics.unsw.edu.au/">Physics Animations</a>, <a href="https://ophysics.com/index.html">oPhysics</a> or <a href="https://www.myphysicslab.com/index-en.html">MyPhysicsLab</a> - Physics Simulations / Animations</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

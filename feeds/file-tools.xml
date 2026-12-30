@@ -264,35 +264,5 @@
 <li>[file-tools] <a href="https://file.cafe/">⁠file.cafe</a> - 20GB / 7 Days (30 Days w/ Account)</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</guid>
-      <link>https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf</link>
-      <pubDate>Mon, 30 Nov 2026 10:58:07 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 8 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/b529e6833a69060f97c05bc89c6358d3783cc7bf">b529e683</a></p>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[file-tools] <a href="https://www.filebot.net/">FileBot</a> - Media File Renaming</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>2 updated, 2 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</guid>
-      <link>https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249</link>
-      <pubDate>Mon, 30 Nov 2026 06:12:15 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 17 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/9999b47dc9508a7b9e770c93a56b11827dd25249">9999b47d</a></p>
-<h3>Updated Links (2)</h3>
-<ul>
-<li>[file-tools] <a href="https://getplexo.app/">Plexo</a> - Multi-Connection / Windows, macOS, Linux / <a href="https://github.com/anmolkapil/plexo">GitHub</a><br/><strong>Before:</strong> <a href="https://anmolkapil.github.io/plexo">Plexo</a> - Multi-Connection / Windows, macOS, Linux / <a href="https://github.com/anmolkapil/plexo">GitHub</a><br/><strong>After:</strong> <a href="https://getplexo.app/">Plexo</a> - Multi-Connection / Windows, macOS, Linux / <a href="https://github.com/anmolkapil/plexo">GitHub</a></li>
-<li>[file-tools] <a href="https://shokoanime.com/">Shoko</a> - Anime File Data Automation / <a href="https://github.com/shokoanime">GitHub</a><br/><strong>Before:</strong> <a href="https://github.com/shokoanime">Shoko</a> - Anime File Data Automation<br/><strong>After:</strong> <a href="https://shokoanime.com/">Shoko</a> - Anime File Data Automation / <a href="https://github.com/shokoanime">GitHub</a></li>
-</ul>
-<h3>Removed Links (2)</h3>
-<ul>
-<li>[file-tools] <a href="https://persepolisdm.github.io/">Persepolis</a> - Download Manager / Windows, macOS, Linux / <a href="https://github.com/persepolisdm/persepolis">GitHub</a></li>
-<li>[file-tools] <a href="https://new.fileditch.com/">FileDitch</a> - 150GB / 45 Days / <a href="https://discord.gg/gACnap5kKx">Discord</a></li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>
