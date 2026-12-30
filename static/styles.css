@@ -391,6 +391,8 @@ header h1 {
 
 :root[data-theme="dark"] .stat-filter--starred.active {
   color: rgba(0, 0, 0, 0.87);
+  background-color: #ffca28;
+  border-color: #ffca28;
 }
 
 .search-clear:hover {

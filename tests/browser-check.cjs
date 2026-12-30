@@ -335,6 +335,33 @@ async function verify(page, output) {
   await page.waitForFunction(() => state.showMonthly && !state.monthlyLoading);
   assert.equal(await page.evaluate(() => state.currentPage), 1);
   assert.equal(await page.evaluate(() => state.currentFilter), 'new');
+
+  // A new month can have no star losses yet. Replay the Aya change from a6074395.
+  await page.unroute('**/monthly_commits.json');
+  await page.route('**/monthly_commits.json', route => route.fulfill({ json: { month: '2026-12', totalCommits: 1, commits: [{
+    sha: 'a60743956e8919bcb8dc6ed6befd911cef658fd3', date: '2026-12-25T00:00:00Z',
+    message: 'Update mobile', removed: [], added: [{
+      link: '* [Aya](https://aya.liriliri.io/) - Device Manager / Controller',
+      relatedLink: '* ⭐ **[Aya](https://aya.liriliri.io/)** - Device Manager / Controller',
+      source: 'mobile', type: 'updated', level: 'major',
+    }],
+  }] } }));
+  for (const [theme, width] of [['light', 320], ['dark', 375], ['light', 1280]]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.emulateMedia({ colorScheme: theme, reducedMotion: 'reduce' });
+    await page.evaluate(() => localStorage.removeItem('fmhy-theme'));
+    await page.goto('http://fmhy.test/?history=1&starred=0&filter=updated&q=aya.liriliri.io');
+    await page.waitForFunction(() => state.showMonthly && !state.monthlyLoading);
+    await page.locator('#star-toggle').click();
+    assert.equal(new URL(page.url()).searchParams.get('starred'), '1');
+    const row = page.locator('.updated-link').filter({ hasText: 'Star removed' }).first();
+    await row.waitFor({ timeout: 5000 });
+    assert.equal(await row.locator('.resource-content .resource-marker').count(), 0);
+    assert.equal(await row.locator('.change-before .resource-marker').count(), 1);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await assertTextContrast(page, `star removed ${theme} ${width}`);
+    await page.screenshot({ path: path.join(output, `after-unstar-${theme}-${width}.png`) });
+  }
 }
 
 async function verifyAccessibility(page) {

@@ -33,20 +33,14 @@ function changeIdentity(item, commit) {
   return prepared.changeId;
 }
 
-function renderPreviousLink(item, commit) {
-  const prepared = prepareItem(item, commit);
-  if (!('previousHtml' in prepared)) {
-    prepared.previousHtml = renderLinkContent(String(item.relatedLink).replace(/^\*\s*/, ''));
-  }
-  return prepared.previousHtml;
-}
-
 // Cache the complete facet result independently of pagination. A page change
 // only slices the matching rows; changes to the data or filters recompute once.
-function getFilterView() {
+function getFilterView({ ignoreType, ignoreCategory } = {}) {
+  const type = ignoreType ? 'all' : state.currentFilter;
+  const category = ignoreCategory ? 'all' : state.categoryFilter;
   const allRows = getRows();
   const query = state.searchQuery.trim().toLowerCase();
-  const key = JSON.stringify([query, state.currentFilter, state.categoryFilter, state.showOnlyStarred, state.showMinor]);
+  const key = JSON.stringify([query, type, category, state.showOnlyStarred, state.showMinor]);
   if (filterCache?.source === allRows && filterCache.key === key) return filterCache;
   const rows = [];
   const typeCounts = { new: 0, updated: 0, removed: 0 };
@@ -57,8 +51,8 @@ function getFilterView() {
     const prepared = prepareItem(row.item, row.commit);
     categories.add(prepared.source);
     if ((state.showOnlyStarred && !prepared.starred) || (query && !prepared.text.includes(query))) continue;
-    const typeMatches = state.currentFilter === 'all' || row.type === state.currentFilter;
-    const categoryMatches = state.categoryFilter === 'all' || prepared.source === state.categoryFilter;
+    const typeMatches = type === 'all' || row.type === type;
+    const categoryMatches = category === 'all' || prepared.source === category;
     if (row.item.level === 'minor') {
       if (typeMatches && categoryMatches) minorCount++;
       if (!state.showMinor) continue;
@@ -70,28 +64,27 @@ function getFilterView() {
   filterCache = { source: allRows, key, rows, minorCount, typeCounts, categoryCounts, categories: [...categories].sort() };
   return filterCache;
 }
+const STAR_MARKER = /⭐|🌟/u; // Same markers as change_level.py.
 function prepareItem(item, commit) {
   let prepared = itemCache.get(item);
   if (!prepared) {
+    const starred = STAR_MARKER.test(item.link);
+    const starRemoved = !starred && item.type === "updated" && STAR_MARKER.test(item.relatedLink);
     prepared = {
       text: `${item.link ?? ""} ${item.relatedLink ?? ""} ${item.source ?? ""} ${commit.message ?? ""}`.toLowerCase(),
       source: String(item.source ?? "").toLowerCase(),
-      starred: /⭐|🌟/u.test(item.link ?? ""), // Same markers as change_level.py.
+      starred: starred || starRemoved,
+      starRemoved,
     };
     itemCache.set(item, prepared);
   }
   return prepared;
 }
-function renderCachedLink(item, commit, removed = false) {
-  const prepared = prepareItem(item, commit);
-  const key = removed ? "removedHtml" : "html";
-  if (!(key in prepared)) {
-    prepared[key] = renderLinkContent(
-      String(item.link ?? "").replace(/^\*\s*/, ""),
-      { strikeMain: removed },
-    );
-  }
-  return prepared[key];
+function renderCachedLink(item, commit, key = "html") {
+  return prepareItem(item, commit)[key] ??= renderLinkContent(
+    String((key === "previousHtml" ? item.relatedLink : item.link) ?? "").replace(/^\*\s*/, ""),
+    { strikeMain: key === "removedHtml" },
+  );
 }
 function getRows() {
   const commits = getAllCommits();
@@ -111,23 +104,8 @@ function getRows() {
   ]);
   return commitCache.rows;
 }
-function matchingRows({ ignoreType = false, ignoreCategory = false } = {}) {
-  if (!ignoreType && !ignoreCategory) return getFilterView().rows;
-  const query = state.searchQuery.trim().toLowerCase();
-  return getRows().filter(({ item, commit, type }) => {
-    const prepared = prepareItem(item, commit);
-    return (
-      (!state.showOnlyStarred || prepared.starred) &&
-      (state.showMinor || item.level !== "minor") &&
-      (ignoreType ||
-        state.currentFilter === "all" ||
-        type === state.currentFilter) &&
-      (ignoreCategory ||
-        state.categoryFilter === "all" ||
-        prepared.source === state.categoryFilter) &&
-      (!query || prepared.text.includes(query))
-    );
-  });
+function matchingRows(options) {
+  return getFilterView(options).rows;
 }
 
 // State management
@@ -735,7 +713,7 @@ function renderCommit(commit) {
               linkType === "new"
                 ? '<span class="link-badge new-badge">New</span>'
                 : linkType === "updated"
-                  ? '<span class="link-badge updated-badge">Updated</span>'
+                  ? `<span class="link-badge updated-badge">Updated${prepareItem(item, commit).starRemoved ? " · Star removed" : ""}</span>`
                   : "";
             const query = state.searchQuery.trim().toLowerCase();
             const previousLinkMatches =
@@ -744,7 +722,7 @@ function renderCommit(commit) {
             <div class="resource-meta"><span class="source-badge">${escapeHtml(
               item.source,
             )}</span> ${badge}${renderHistoryLink(item)}</div><div class="resource-content">${renderCachedLink(item, commit)}</div>
-            ${item.type === "updated" && item.relatedLink ? `<details class="change-details" data-change-id="${escapeAttribute(changeIdentity(item, commit))}" ${expandedChanges.has(changeIdentity(item, commit)) || previousLinkMatches ? 'open' : ''}><summary>What changed?</summary><div class="change-before"><strong>Before</strong> ${renderPreviousLink(item, commit)}</div><div><strong>After</strong> ${renderCachedLink(item, commit)}</div></details>` : ""}
+            ${item.type === "updated" && item.relatedLink ? `<details class="change-details" data-change-id="${escapeAttribute(changeIdentity(item, commit))}" ${expandedChanges.has(changeIdentity(item, commit)) || previousLinkMatches ? 'open' : ''}><summary>What changed?</summary><div class="change-before"><strong>Before</strong> ${renderCachedLink(item, commit, "previousHtml")}</div><div><strong>After</strong> ${renderCachedLink(item, commit)}</div></details>` : ""}
           </li>`;
           })
           .join("")}
@@ -763,7 +741,7 @@ function renderCommit(commit) {
             return `<li class="link removed-link">
             <div class="resource-meta"><span class="source-badge">${escapeHtml(
               item.source,
-            )}</span> <span class="link-badge removed-badge">Removed</span>${renderHistoryLink(item)}</div><div class="resource-content">${renderCachedLink(item, commit, true)}</div>
+            )}</span> <span class="link-badge removed-badge">Removed</span>${renderHistoryLink(item)}</div><div class="resource-content">${renderCachedLink(item, commit, "removedHtml")}</div>
           </li>`;
           })
           .join("")}

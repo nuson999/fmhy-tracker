@@ -243,6 +243,44 @@ test("starred filter keeps both FMHY star markers", () => {
   assert.doesNotMatch(a.element("commits-container").innerHTML, /plain/);
 });
 
+test("Starred includes lost stars in history, counts and previous-link search", () => {
+  // fmhy/edit a6074395, mobile
+  const aya = {
+    link: "* [Aya](https://aya.liriliri.io/) - Device Manager / Controller",
+    relatedLink: "* ⭐ **[Aya](https://aya.liriliri.io/)** - Device Manager / Controller",
+    source: "mobile", type: "updated", level: "major",
+  };
+  const lost = { ...link("second", "updated"), relatedLink: "* 🌟 [Old](https://old.example)" };
+  const first = commit("a", [aya, link("plain", "updated")]);
+  const a = app({ commits: [first] });
+  a.context.month = { commits: [first, commit("b", [lost, link("⭐ new")])] };
+  a.run('state.monthlyData = month; state.showMonthly = true; state.showOnlyStarred = true; state.currentFilter = "updated"; state.categoryFilter = "video"; renderCommits()');
+  assert.equal(a.element("total-updated").textContent, 1);
+  assert.equal(a.element("total-new").textContent, 1);
+  assert.equal(a.run("getFilterView().categoryCounts.mobile"), 1);
+  assert.equal(a.run("matchingRows({ ignoreCategory: true }).length"), 2);
+  assert.equal(a.run("matchingRows({ ignoreType: true }).length"), 2);
+  assert.equal(a.run("matchingRows().length"), 1);
+  a.run('state.searchQuery = "old.example"; renderCommits()');
+  const html = a.element("commits-container").innerHTML;
+  assert.match(html, /Updated · Star removed/);
+  assert.match(html, /<details [^>]*open>/);
+  assert.match(html, /Before[\s\S]*Featured source/);
+  assert.doesNotMatch(html.split("<details")[0], /resource-marker/);
+  assert.doesNotMatch(html.split("<strong>After")[1], /resource-marker/);
+});
+
+test("changing star symbols or adding a star never gets a loss badge", () => {
+  const a = app({ commits: [commit("a", [
+    { ...link("🌟 switched", "updated"), relatedLink: "* ⭐ [Old](https://old.example)" },
+    { ...link("⭐ gained", "updated"), relatedLink: "* [Old](https://plain.example)" },
+    { ...link("plain"), relatedLink: "* ⭐ [Unrelated](https://other.example)" },
+  ])] });
+  a.run("state.showOnlyStarred = true; renderCommits()");
+  assert.equal(a.run("matchingRows().length"), 2);
+  assert.doesNotMatch(a.element("commits-container").innerHTML, /Star removed|Unrelated/);
+});
+
 test("storage failures do not prevent application startup or preferences", () => {
   const a = app({ commits: [] });
   a.context.localStorage = {
