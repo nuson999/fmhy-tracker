@@ -1,8 +1,31 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-29T23:30:52.582111Z",
-  "totalCommits": 97,
+  "generatedAt": "2026-12-30T02:09:15.715021Z",
+  "totalCommits": 98,
   "commits": [
+    {
+      "sha": "e43b679346bd3b72da08bc1f0c96f6f44221d570",
+      "date": "2026-12-30T00:10:18Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[SweetFox](https://sweetfox.st/)** or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[SweetFox](https://sweetfox.st/)** or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 4K / Dual Audio / External Subs / Ad-Toggle",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "745a7a59a1607c00db23239d5d8e97a3ffdeece1",
       "date": "2026-12-29T09:15:16Z",

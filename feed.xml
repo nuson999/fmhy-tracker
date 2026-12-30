@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 23:30:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:09:13 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/e43b679346bd3b72da08bc1f0c96f6f44221d570</guid>
+      <link>https://github.com/fmhy/edit/commit/e43b679346bd3b72da08bc1f0c96f6f44221d570</link>
+      <pubDate>Wed, 30 Dec 2026 00:10:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/e43b679346bd3b72da08bc1f0c96f6f44221d570">e43b6793</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://sweetfox.st/"><strong>SweetFox</strong></a> or <a href="https://111flix.net/">111flix</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>Before:</strong> 🌟 <a href="https://sweetfox.st/"><strong>SweetFox</strong></a> or <a href="https://111flix.net/">111flix</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>After:</strong> 🌟 <a href="https://sweetfox.st/"><strong>SweetFox</strong></a> or <a href="https://111flix.net/">111flix</a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
+<li>[video] ⭐ <a href="https://meowtv.ru/"><strong>MeowTV</strong></a> or <a href="https://flickystream.mov/">FlickyStream</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>Before:</strong> ⭐ <a href="https://meowtv.ru/"><strong>MeowTV</strong></a> or <a href="https://flickystream.mov/">FlickyStream</a> - 4K / Dual Audio / External Subs / Ad-Toggle<br/><strong>After:</strong> ⭐ <a href="https://meowtv.ru/"><strong>MeowTV</strong></a> or <a href="https://flickystream.mov/">FlickyStream</a> - 4K / Dual Audio / External Subs / Ad-Toggle</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>7 added, 39 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</guid>
