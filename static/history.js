@@ -21,10 +21,10 @@ const dateFormatter = new Intl.DateTimeFormat("en-US", {
 const formatDay = (day) => dateFormatter.format(new Date(`${day}T00:00:00Z`));
 
 function prepareSites(data) {
-  return data.sites.map(([name, url, starred, pages, events, oldNames = []]) => {
+  return data.sites.map(([name, url, starred, pages, events, oldNames = [], mentions]) => {
     const oldUrls = events.filter((event) => event[0] === "u").map((event) => event[2]);
     return {
-      name, url, pages, events,
+      name, url, pages, events, mentions,
       starred: Boolean(starred),
       listed: pages.length > 0,
       last: events[events.length - 1][1],
@@ -78,6 +78,12 @@ function renderEvent([kind, number, extra], index, site) {
     <a class="commit-sha-text" href="https://github.com/fmhy/edit/commit/${sha}" target="_blank" rel="noopener noreferrer" aria-label="View commit ${sha.slice(0, 8)} on GitHub">${sha.slice(0, 8)} ↗</a>${detail}</div></li>`;
 }
 
+function pageLabel(page) {
+  if (page === "ai") return "AI";
+  if (page === "linux-macos") return "Linux / macOS";
+  return page.replaceAll("-", " ").replace(/\b[a-z]/g, (letter) => letter.toUpperCase());
+}
+
 function renderSite(site) {
   const badge = site.listed
     ? '<span class="link-badge new-badge">Listed</span>'
@@ -90,10 +96,13 @@ function renderSite(site) {
   const address = safe
     ? `<a href="${escapeHtml(site.url)}" target="_blank" rel="noopener noreferrer nofollow">${escapeHtml(site.url)}</a>`
     : escapeHtml(site.url);
+  const note = !site.listed && site.mentions?.length
+    ? `<div class="history-mention">FMHY still links to this address in ${escapeHtml(site.mentions.map(pageLabel).join(", "))}.</div>`
+    : "";
   return `<li class="link ${site.listed ? "added-link" : "removed-link"}">
     <div class="resource-meta">${pages}${badge}${site.starred && site.listed ? '<span class="link-badge updated-badge">Starred</span>' : ""}</div>
     <h3 class="history-name"><a href="?link=${encodeURIComponent(normalizeUrl(site.url))}">${escapeHtml(site.name)}</a></h3>
-    <div class="history-address">${address}</div>
+    <div class="history-address">${address}</div>${note}
     <ol class="history-events">${site.events.map((event, index) => renderEvent(event, index, site)).join("")}</ol>
   </li>`;
 }

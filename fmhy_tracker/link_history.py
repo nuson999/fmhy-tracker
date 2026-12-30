@@ -17,7 +17,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from .change_level import is_starred, normalize_url
-from .markdown_link import clean_name, listed_sites
+from .markdown_link import MARKDOWN_LINK, clean_name, listed_sites
 from .storage import atomic_write_text
 
 logger = logging.getLogger(__name__)
@@ -72,6 +72,7 @@ class LinkHistory:
         self.sites: list[dict] = []
         self._by_url: dict[str, dict] = {}
         self._lines: dict[str, Counter] = {}
+        self._wiki_rows: Counter[tuple[str, str]] = Counter()
 
     def _state(self, url: str) -> tuple[bool, bool]:
         rows = [row for row, count in self._lines.get(url, {}).items() if count > 0]
@@ -83,13 +84,19 @@ class LinkHistory:
         rows = self._lines.get(url, {}) if self._by_url.get(url) is site else {}
         return sorted({row[0] for row, count in rows.items() if count > 0})
 
-    @staticmethod
-    def _entries(link: str, source: str):
-        page = page_name(source)
-        if not page:
-            return
-        for name, url, bold in listed_sites(link):
-            yield normalize_url(url), (page, name, url, bold and is_starred(link))
+    def mention_pages(self, addresses: set[str]) -> dict[str, set[str]]:
+        """Find current links to removed addresses, including extras and wiki pointers."""
+        mentions: dict[str, set[str]] = {}
+        for (page, line), count in self._wiki_rows.items():
+            if count <= 0:
+                continue
+            for match in MARKDOWN_LINK.finditer(line):
+                url = match[2].strip()
+                if url.lower().startswith(("http://", "https://")):
+                    address = normalize_url(url)
+                    if address in addresses:
+                        mentions.setdefault(address, set()).add(page)
+        return mentions
 
     def apply(self, commit: dict) -> None:
         changes: list[tuple[str, str, int]] = []
@@ -106,11 +113,22 @@ class LinkHistory:
                 if page_name(old_source) == page_name(source):
                     swaps.append((previous, item["link"]))
 
-        entries = [
-            (url, row, step)
-            for link, source, step in changes
-            for url, row in self._entries(link, source)
-        ]
+        entries = []
+        for link, source, step in changes:
+            page = page_name(source)
+            if not page:
+                continue
+            # Keep duplicate lines until their last copy goes away. Only scan
+            # for mentions once replay is complete, separately from listings.
+            line = link.strip()
+            if line.startswith("* "):
+                key = (page, line)
+                self._wiki_rows[key] += step
+                if not self._wiki_rows[key]:
+                    del self._wiki_rows[key]
+            for name, url, bold in listed_sites(link):
+                row = (page, name, url, bold and is_starred(link))
+                entries.append((normalize_url(url), row, step))
         before = {url: self._state(url) for url, _, _ in entries}
         latest = {}
         for url, row, step in entries:
@@ -302,9 +320,13 @@ def build_index(commits: list[dict], posts: dict[str, dict]) -> str:
         for number, sha in enumerate(c["sha"] for c in commits if c["sha"] in used)
     }
     reasons = {}
-    pages = sorted({p for site in history.sites for p in history.pages(site)})
+    listings = [(site, history.pages(site)) for site in history.sites]
+    pages = sorted({p for _, listed in listings for p in listed})
+    mentions = history.mention_pages(
+        {normalize_url(site["url"]) for site, listed in listings if not listed}
+    )
     lines = []
-    for site in history.sites:
+    for site, listed in listings:
         events = []
         for event in site["events"]:
             commit = event["commit"]
@@ -314,11 +336,16 @@ def build_index(commits: list[dict], posts: dict[str, dict]) -> str:
             elif "reason" in event:
                 row.append(reasons.setdefault(event["reason"], len(reasons)))
             events.append(row)
-        where = [pages.index(page) for page in history.pages(site)]
+        where = [pages.index(page) for page in listed]
         old_names = site["names"][:-1]
         entry = [site["names"][-1], site["url"], int(site["starred"]), where, events]
-        if old_names:
+        # A different listing may now use this address. Mention-only pages
+        # need not be in the listing page table, so store their names directly.
+        linked = mentions.get(normalize_url(site["url"])) if not listed else None
+        if old_names or linked:
             entry.append(old_names)
+        if linked:
+            entry.append(sorted(linked))
         lines.append(json.dumps(entry, ensure_ascii=False, separators=(",", ":")))
 
     by_sha = {commit["sha"]: commit for commit in commits}

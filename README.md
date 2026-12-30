@@ -150,6 +150,9 @@ shareable `?link=` address, and dashboard rows link to it.
   (`data/removal_reasons.json`). They are never inferred.
 - Only addresses FMHY lists today are clickable; past ones are plain text. The page is `noindex`, and
   `_headers` says the same for its data on Cloudflare Pages.
+- If a removed entry's address still appears in a tracked wiki list, its history names the pages
+  that link to it. A mirror, a guide or another entry can use the same address. The note does
+  not change the removal date or make the address clickable.
 - Site pages, posts, the unsafe-sites list and the adult page FMHY dropped in 2024 are not tracked.
 
 To rebuild all archives from scratch, use a clone (the GitHub API leaves out large patches):
@@ -252,7 +255,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Facet counts and matching rows are computed together and reused during pagination. Unchanged category controls retain their DOM; off-screen resource layout is deferred by the browser.
 - The page is a centered column at most 1120px wide, so wide screens get side margins instead of stretched rows.
 - System fonts avoid external font requests. Search and filters scroll naturally with the page. Above 600px the search is a 150px field in the header, before the theme switcher; on phones it takes the header's second row. The phone category select has no visible label (its accessible name is "Filter by category"). When `FMHY_TELEGRAM_URL` is set, a Telegram button follows the RSS icon on the title row at every width. The header holds at most three icons (theme, RSS, Telegram) so they fit beside the title at 320px; the fmhy/edit GitHub link is in the footer.
-- The HTML generator writes minified, content-hashed CSS/JS under `static/dist/`. Both Pages workflows include these assets. Rebuild after changing template/source assets using the Python environment where you installed the project dependencies:
+- The HTML generator writes minified, content-hashed CSS/JS under `static/dist/`. Both Pages workflows include these assets. To keep the published Telegram button during a local rebuild, set `FMHY_TELEGRAM_URL` to the public channel URL in `index.html` first. Rebuild after changing template/source assets using the Python environment where you installed the project dependencies:
 
   ```bash
   python -c "import json; from pathlib import Path; from fmhy_tracker import HTMLGenerator; HTMLGenerator().generate(json.loads(Path('fmhy_data.json').read_text(encoding='utf-8')))"

@@ -463,6 +463,22 @@ test("removed addresses are plain text and stated reasons are escaped with their
   assert.match(html, /href="https:\/\/fmhy\.net\/posts\/jan-2026"/);
 });
 
+test("a reused address gets a plain mention only on its removed history", async () => {
+  const data = structuredClone(historyData);
+  data.sites[1].push(["Former"], ["linux-macos", "image-tools", "<img>"]);
+  data.sites.push(["Another site", "https://gone.example/", 0, [0], [["a", 2]]]);
+  const page = historyPage(data, "?q=former");
+  await page.run("load()");
+  const html = page.html("history-results").innerHTML;
+  assert.match(html, /Removed Jan 2, 2026/);
+  assert.match(html, /FMHY still links to this address in Linux \/ macOS, Image Tools, &lt;Img&gt;\./);
+  assert.doesNotMatch(html, /href="https:\/\/gone\.example|<img/i);
+  page.run('window.location.search = "?link=gone.example"; render()');
+  const both = page.html("history-results").innerHTML;
+  assert.equal(both.match(/class="history-mention"/g).length, 1);
+  assert.equal(both.match(/href="https:\/\/gone\.example\//g).length, 1);
+});
+
 test("history finds a site by old name or old address and ranks exact names first", async () => {
   const page = historyPage(historyData, "?link=https%3A%2F%2Falpha.old");
   await page.run("load()");

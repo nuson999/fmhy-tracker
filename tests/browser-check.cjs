@@ -40,6 +40,23 @@ async function checkHistory(page) {
   await page.locator('.link').first().waitFor();
   assert.match(page.url(), /link=/);
   assert.equal(await page.locator('.history-name').first().textContent(), title);
+  // The first page of removals need not include any surviving references.
+  const mentions = await page.evaluate(() => view.data.sites
+    .filter(row => !row[3].length && row[6]?.length)
+    .sort((a, b) => b[6].join().length - a[6].join().length)[0]);
+  assert.ok(mentions, 'expected a removed address still linked in the wiki');
+  for (const [theme, width] of [['light', 1280], ['light', 320], ['dark', 375]]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.emulateMedia({ colorScheme: theme, reducedMotion: 'reduce' });
+    await page.goto('http://fmhy.test/history.html?link=' + encodeURIComponent(mentions[1]));
+    const note = page.locator('.removed-link .history-mention').first();
+    await note.waitFor();
+    assert.match(await note.innerText(), /FMHY still links to this address/);
+    assert.equal(await page.locator('.removed-link .history-address a, .history-mention a').count(), 0);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await assertTextContrast(page, `history mention ${theme} ${width}`);
+    await page.screenshot({ path: path.join(output, `after-mention-${theme}-${width}.png`) });
+  }
   await page.goto('http://fmhy.test/feeds.html');
   for (const href of await page.locator('main a').evaluateAll(links => links.map(link => link.getAttribute('href')))) {
     assert.equal(fs.existsSync(path.join(root, href)), true, `${href} is missing`);

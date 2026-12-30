@@ -147,6 +147,64 @@ def test_renamed_pages_continue_and_untracked_pages_are_ignored():
     assert page_name("unsafe") is page_name("posts/dec-2026") is None
 
 
+def test_planify_github_address_remains_as_an_extra_link():
+    """fmhy/edit f3542c547 moved Planify's GitHub link into its other listing."""
+    todo = "* [todo](https://github.com/sioodmy/todo/)"
+    app = "* [\u2060Planify](https://useplanify.com/) - Task Manager / To Do App"
+    github = "https://github.com/alainm23/planify"
+    before = [
+        ("linux-macos", f"{todo} or [Planify]({github}) - To-Do Apps"),
+        ("linux-macos", app),
+    ]
+    after = [
+        ("linux-macos", f"{todo} - To-Do Apps"),
+        ("linux-macos", f"{app} / [GitHub]({github})"),
+    ]
+    commits = [commit(1, before), commit(2, after, before)]
+    sites = {s[1]: s for s in json.loads(build_index(commits, {}))["sites"]}
+    assert sites[github][3:] == [[], [["a", 0], ["r", 1]], [], ["linux-macos"]]
+    assert sites["https://useplanify.com/"][3:] == [[0], [["a", 0]]]
+
+
+def test_mentions_follow_current_rows_including_pointers_and_duplicates():
+    pointer = "* ↪️ [Alpha](http://alpha.example)"
+    first = ("audio", pointer)
+    other = ("videopiracyguide", pointer)
+    ignored = [("unsafe", pointer), ("posts/jan-2026", pointer)]
+    commits = [
+        commit(1, [ALPHA]),
+        commit(2, [first, first, other, *ignored], [ALPHA]),
+        commit(3, [], [first]),
+    ]
+
+    def alpha():
+        (site,) = json.loads(build_index(commits, {}))["sites"]
+        return site
+
+    assert alpha()[6] == ["audio", "video"]
+    commits.append(commit(4, [], [("video", pointer)]))
+    assert alpha()[6] == ["audio"]
+    commits.append(
+        commit(5, [("audio", "* ↪️ [Alpha](https://alpha.example/sub)")], [first])
+    )
+    assert len(alpha()) == 5
+
+
+def test_address_reused_by_a_listed_site_only_marks_the_removed_history():
+    other = ("video", "* [Beta](https://beta.example)")
+    moved = ("video", "* [Beta](https://alpha.example/)")
+    commits = [
+        commit(1, [ALPHA, other]),
+        commit(2, [], [ALPHA]),
+        commit(3, [moved], [other]),
+    ]
+    sites = {site[0]: site for site in json.loads(build_index(commits, {}))["sites"]}
+    assert sites["Alpha"][3] == []
+    assert sites["Alpha"][6] == ["video"]
+    assert sites["Beta"][3] == [0]
+    assert len(sites["Beta"]) == 5
+
+
 def test_removal_pasted_back_within_a_day_is_left_out():
     index = json.loads(
         build_index(

@@ -28,7 +28,8 @@
   font-weight: 600;
 }
 
-.history-address {
+.history-address,
+.history-mention {
   color: var(--md-text-secondary);
   font-size: 0.875rem;
   overflow-wrap: anywhere;
