@@ -5,9 +5,27 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/video.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 09:15:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:42:02 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added, 3 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</guid>
+      <link>https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</link>
+      <pubDate>Thu, 31 Dec 2026 06:42:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882">100259d9</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[video] <a href="https://cinevid.sbs/channels">⁠Cinevid</a> -</li>
+</ul>
+<h3>Updated Links (3)</h3>
+<ul>
+<li>[video] ⭐ <a href="https://4movie.sbs/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/hbEPTqTE6">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://4movie.in/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/vS8uWRhHn">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://4movie.sbs/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/hbEPTqTE6">Discord</a></li>
+<li>[video] <a href="http://cmvhw.pages.dev/">⁠CMVTV</a><br/><strong>Before:</strong> <a href="https://cmv-tv.pages.dev/">⁠CMVTV</a><br/><strong>After:</strong> <a href="http://cmvhw.pages.dev/">⁠CMVTV</a></li>
+<li>[video] <a href="https://livelive24.st/">Live24</a><br/><strong>Before:</strong> <a href="https://livelive24.com/">Live24</a>, <a href="https://livelive24.st/">2</a><br/><strong>After:</strong> <a href="https://livelive24.st/">Live24</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added, 1 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</guid>
@@ -740,18 +758,6 @@
 <ul>
 <li>[video] ⭐ <a href="https://rentry.co/FMHYB64#defe"><strong>downloadeverythingfromeverywhere</strong></a> - Multi-Site Aggregator / Movies / TV / Anime / 4K / HEVC</li>
 <li>[video] <a href="https://d3.downloadhub.tw/">⁠DownloadHub</a> - Movie / TV / 4K / HEVC</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d</guid>
-      <link>https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d</link>
-      <pubDate>Tue, 01 Dec 2026 08:23:27 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> Dec Update + Updated 12 Pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d">77ccc092</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[video] <a href="https://reedstreams.pk/">Reedstreams</a>, <a href="https://reedstreams.st/">2</a> - Stream Aggregator / <a href="https://reedstreams.link/">Mirrors</a><br/><strong>Before:</strong> <a href="https://reedstreams.to/">Reedstreams</a>, <a href="https://reedstreams.st/">2</a> - Stream Aggregator / <a href="https://reedstreams.link/">Mirrors</a><br/><strong>After:</strong> <a href="https://reedstreams.pk/">Reedstreams</a>, <a href="https://reedstreams.st/">2</a> - Stream Aggregator / <a href="https://reedstreams.link/">Mirrors</a></li>
 </ul>]]></description>
     </item>
   </channel>

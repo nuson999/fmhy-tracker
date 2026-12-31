@@ -5,9 +5,50 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/major.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 09:15:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:42:02 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>6 added, 15 updated, 3 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</guid>
+      <link>https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</link>
+      <pubDate>Thu, 31 Dec 2026 06:42:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882">100259d9</a></p>
+<h3>Added Links (6)</h3>
+<ul>
+<li>[ai] <a href="https://chat.thewave.cv/">Chatwave</a> - GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / <a href="https://discord.gg/eC69xNTDSV">Discord</a></li>
+<li>[audio] <a href="https://melo.audio/">melo</a> - YouTube Music Client / Windows, Linux / <a href="https://discord.gg/T2jHMX6AcG">Discord</a></li>
+<li>[educational] <a href="https://oscarliang.com/dji-goggles-mods/">DJI Goggles Mods</a> - ⁠Every Analog Mod for DJI Goggles</li>
+<li>[mobile] <strong>Note</strong> - Keep in mind that some thing like Banking apps or certain games may not work on a jailbroken device.</li>
+<li>[non-english] ⭐ <a href="https://aether.ist/"><strong>Aether</strong></a>, <a href="https://aether.cx/">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://rentry.co/aetherdomains">Status</a> / <a href="https://discord.gg/MadMF7xb5q">Discord</a></li>
+<li>[video] <a href="https://cinevid.sbs/channels">⁠Cinevid</a> -</li>
+</ul>
+<h3>Updated Links (15)</h3>
+<ul>
+<li>[beginners-guide] **Android: <a href="https://wispy.pages.dev/morphe-obtainium/">Morphe</a> (YTM Patch) / <a href="https://archivetune.miuka.moe/">⁠ArchiveTune</a> / <a href="https://mornye.com/">Mornye</a><br/><strong>Before:</strong> **Android: <a href="https://wispydocs.pages.dev/morphe-obtainium/">Morphe</a> (YTM Patch) / <a href="https://archivetune.miuka.moe/">⁠ArchiveTune</a> / <a href="https://mornye.com/">Mornye</a><br/><strong>After:</strong> **Android: <a href="https://wispy.pages.dev/morphe-obtainium/">Morphe</a> (YTM Patch) / <a href="https://archivetune.miuka.moe/">⁠ArchiveTune</a> / <a href="https://mornye.com/">Mornye</a></li>
+<li>[beginners-guide] <a href="https://wispy.pages.dev/windows/"><strong>Windows Install / Debloat Guide</strong></a><br/><strong>Before:</strong> <a href="https://wispydocs.pages.dev/windows/"><strong>Windows Install / Debloat Guide</strong></a><br/><strong>After:</strong> <a href="https://wispy.pages.dev/windows/"><strong>Windows Install / Debloat Guide</strong></a></li>
+<li>[gaming] ⭐ <a href="https://tensear.ch/"><strong>Tensearch</strong></a> - ROMs / Switch / <a href="https://discord.gg/9xKzzdabKC">Discord</a> / <a href="https://github.com/huulme/tensearch-web">GitHub</a><br/><strong>Before:</strong> <a href="https://tensear.ch/">Tensearch</a> - ROMs / Switch<br/><strong>After:</strong> ⭐ <a href="https://tensear.ch/"><strong>Tensearch</strong></a> - ROMs / Switch / <a href="https://discord.gg/9xKzzdabKC">Discord</a> / <a href="https://github.com/huulme/tensearch-web">GitHub</a></li>
+<li>[misc] <a href="https://wispy.pages.dev/">Wispy Docs</a> - List of Guides by Wispy<br/><strong>Before:</strong> <a href="https://wispydocs.pages.dev/">Wispy Docs</a> - List of Guides by Wispy<br/><strong>After:</strong> <a href="https://wispy.pages.dev/">Wispy Docs</a> - List of Guides by Wispy</li>
+<li>[mobile] ⭐ <a href="https://wispy.pages.dev/morphe-piko-obtainium/"><strong>Morphe / Piko Obtainium Guide</strong></a> - Pre-Built Updatable APKs<br/><strong>Before:</strong> ⭐ <a href="https://wispydocs.pages.dev/morphe-piko-obtainium/"><strong>Morphe / Piko Obtainium Guide</strong></a> - Pre-Built Updatable APKs<br/><strong>After:</strong> ⭐ <a href="https://wispy.pages.dev/morphe-piko-obtainium/"><strong>Morphe / Piko Obtainium Guide</strong></a> - Pre-Built Updatable APKs</li>
+<li>[privacy] <strong>Note</strong> - It&#x27;s best to keep Windows Defender&#x27;s real-time protection on. You can select ‘Allow on device’ for pirated software detections like patches, or exclude by ‘File‘ in ‘Exclusions’ for false positives when needed + <a href="https://wispy.pages.dev/windows/#antivirus">More Info</a>.<br/><strong>Before:</strong> <strong>Note</strong> - It&#x27;s best to keep Windows Defender&#x27;s real-time protection on. You can select ‘Allow on device’ for pirated software detections like patches, or exclude by ‘File‘ in ‘Exclusions’ for false positives when needed + <a href="https://wispydocs.pages.dev/windows/#antivirus">More Info</a>.<br/><strong>After:</strong> <strong>Note</strong> - It&#x27;s best to keep Windows Defender&#x27;s real-time protection on. You can select ‘Allow on device’ for pirated software detections like patches, or exclude by ‘File‘ in ‘Exclusions’ for false positives when needed + <a href="https://wispy.pages.dev/windows/#antivirus">More Info</a>.</li>
+<li>[privacy] <strong>Note</strong> - It&#x27;s generally best to use a paid VPN, especially if you have privacy or speed in mind. Free VPNs are mostly useful for things like unblocking websites. Remember to <a href="https://wispy.pages.dev/torrent-client/">bind</a> your VPN to your client to avoid ISP letters.<br/><strong>Before:</strong> <strong>Note</strong> - It&#x27;s generally best to use a paid VPN, especially if you have privacy or speed in mind. Free VPNs are mostly useful for things like unblocking websites. Remember to <a href="https://wispydocs.pages.dev/torrenting/">bind</a> your VPN to your client to avoid ISP letters.<br/><strong>After:</strong> <strong>Note</strong> - It&#x27;s generally best to use a paid VPN, especially if you have privacy or speed in mind. Free VPNs are mostly useful for things like unblocking websites. Remember to <a href="https://wispy.pages.dev/torrent-client/">bind</a> your VPN to your client to avoid ISP letters.</li>
+<li>[privacy] ⭐ <a href="https://wispy.pages.dev/torrent-client/"><strong>VPN Binding Guide</strong></a> - Bind VPN to Torrent Client to Avoid ISP Letters<br/><strong>Before:</strong> ⭐ <a href="https://wispydocs.pages.dev/torrenting/"><strong>VPN Binding Guide</strong></a> - Bind VPN to Torrent Client to Avoid ISP Letters<br/><strong>After:</strong> ⭐ <a href="https://wispy.pages.dev/torrent-client/"><strong>VPN Binding Guide</strong></a> - Bind VPN to Torrent Client to Avoid ISP Letters</li>
+<li>[privacy] ⭐ <a href="https://xtls.github.io/en/"><strong>Project X</strong></a> - Xray Proxy Core / <a href="https://github.com/XTLS/Xray-core">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/XTLS/Xray-core"><strong>Project X</strong></a> - Xray Proxy Core / <a href="https://t.me/projectXray">Telegram</a>, <a href="https://t.me/projectVless">2</a><br/><strong>After:</strong> ⭐ <a href="https://xtls.github.io/en/"><strong>Project X</strong></a> - Xray Proxy Core / <a href="https://github.com/XTLS/Xray-core">GitHub</a></li>
+<li>[system-tools] ⭐ <a href="https://wispy.pages.dev/windows/"><strong>Windows Install / Debloat Guide</strong></a><br/><strong>Before:</strong> ⭐ <a href="https://wispydocs.pages.dev/windows/"><strong>Windows Install / Debloat Guide</strong></a><br/><strong>After:</strong> ⭐ <a href="https://wispy.pages.dev/windows/"><strong>Windows Install / Debloat Guide</strong></a></li>
+<li>[torrenting] <strong>Warning</strong> - Remember to <a href="https://wispy.pages.dev/torrent-client/">bind</a> your <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_vpn">VPN</a> to your client to avoid ISP letters.<br/><strong>Before:</strong> <strong>Warning</strong> - Remember to <a href="https://wispydocs.pages.dev/torrenting/">bind</a> your <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_vpn">VPN</a> to your client to avoid ISP letters.<br/><strong>After:</strong> <strong>Warning</strong> - Remember to <a href="https://wispy.pages.dev/torrent-client/">bind</a> your <a href="https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_vpn">VPN</a> to your client to avoid ISP letters.</li>
+<li>[torrenting] <a href="https://wispy.pages.dev/torrent-client/#port-forwarding">Port Forwarding Guide</a><br/><strong>Before:</strong> <a href="https://wispydocs.pages.dev/torrenting/#port-forwarding">Port Forwarding Guide</a><br/><strong>After:</strong> <a href="https://wispy.pages.dev/torrent-client/#port-forwarding">Port Forwarding Guide</a></li>
+<li>[video] ⭐ <a href="https://4movie.sbs/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/hbEPTqTE6">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://4movie.in/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/vS8uWRhHn">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://4movie.sbs/"><strong>4movie</strong></a> - 4K / Dual Audio / Ad-Toggle / External Subs / <a href="https://t.me/fourmovie_update">Telegram</a> / <a href="https://discord.gg/hbEPTqTE6">Discord</a></li>
+<li>[video] <a href="http://cmvhw.pages.dev/">⁠CMVTV</a><br/><strong>Before:</strong> <a href="https://cmv-tv.pages.dev/">⁠CMVTV</a><br/><strong>After:</strong> <a href="http://cmvhw.pages.dev/">⁠CMVTV</a></li>
+<li>[video] <a href="https://livelive24.st/">Live24</a><br/><strong>Before:</strong> <a href="https://livelive24.com/">Live24</a>, <a href="https://livelive24.st/">2</a><br/><strong>After:</strong> <a href="https://livelive24.st/">Live24</a></li>
+</ul>
+<h3>Removed Links (3)</h3>
+<ul>
+<li>[audio] <a href="https://github.com/anandprtp/Antra">⁠Antra</a> - Qobuz / Tidal / Amazon Music / Soulseek / Converts from Multiple Sites / <a href="https://t.me/antraaverse">Telegram</a> / <a href="https://discord.gg/J4yMnnMjqt">Discord</a></li>
+<li>[non-english] ⭐ <a href="https://otakudesu.cloud/"><strong>OtakuDesu</strong></a> - Anime / Sub / 720p</li>
+<li>[non-english] ⭐ <a href="https://aether.ist/"><strong>[Aether</strong></a>, <a href="https://aether.cx/">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://rentry.co/aetherdomains">Status</a> / <a href="https://discord.gg/MadMF7xb5q">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>7 added, 2 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</guid>
@@ -1665,48 +1706,6 @@ Updated AI model listings with new features and links.</p>
 <ul>
 <li>[audio] <a href="https://gtaradio.net/">⁠GTA Radio</a> or <a href="https://gtav-radio-nine.vercel.app/">GTA Radio Nine</a> - GTA Radio Stations</li>
 <li>[privacy] <a href="https://github.com/j0be/PowerDeleteSuite">Power Delete Suite</a> - Reddit Auto Post Delete</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5</guid>
-      <link>https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5</link>
-      <pubDate>Tue, 01 Dec 2026 09:30:42 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> small fix</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5">f8f05344</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[ai] ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>Before:</strong> <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3</guid>
-      <link>https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3</link>
-      <pubDate>Tue, 01 Dec 2026 09:21:02 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 4 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3">dcd139c2</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[ai] <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>After:</strong> <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>3 updated, 1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d</guid>
-      <link>https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d</link>
-      <pubDate>Tue, 01 Dec 2026 08:23:27 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> Dec Update + Updated 12 Pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d">77ccc092</a></p>
-<h3>Updated Links (3)</h3>
-<ul>
-<li>[misc] <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>Before:</strong> <a href="https://iceout.org/en/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>After:</strong> <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps</li>
-<li>[privacy] <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>Before:</strong> <a href="https://iceout.org/en/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>After:</strong> <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps</li>
-<li>[video] <a href="https://reedstreams.pk/">Reedstreams</a>, <a href="https://reedstreams.st/">2</a> - Stream Aggregator / <a href="https://reedstreams.link/">Mirrors</a><br/><strong>Before:</strong> <a href="https://reedstreams.to/">Reedstreams</a>, <a href="https://reedstreams.st/">2</a> - Stream Aggregator / <a href="https://reedstreams.link/">Mirrors</a><br/><strong>After:</strong> <a href="https://reedstreams.pk/">Reedstreams</a>, <a href="https://reedstreams.st/">2</a> - Stream Aggregator / <a href="https://reedstreams.link/">Mirrors</a></li>
-</ul>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[non-english] <a href="https://ar.mo3jam.com">Mo3jam</a> - Colloquial / Slang Dictionary</li>
 </ul>]]></description>
     </item>
   </channel>

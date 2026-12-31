@@ -5,9 +5,24 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/privacy.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 18:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:42:02 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>4 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</guid>
+      <link>https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</link>
+      <pubDate>Thu, 31 Dec 2026 06:42:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882">100259d9</a></p>
+<h3>Updated Links (4)</h3>
+<ul>
+<li>[privacy] <strong>Note</strong> - It&#x27;s best to keep Windows Defender&#x27;s real-time protection on. You can select ‘Allow on device’ for pirated software detections like patches, or exclude by ‘File‘ in ‘Exclusions’ for false positives when needed + <a href="https://wispy.pages.dev/windows/#antivirus">More Info</a>.<br/><strong>Before:</strong> <strong>Note</strong> - It&#x27;s best to keep Windows Defender&#x27;s real-time protection on. You can select ‘Allow on device’ for pirated software detections like patches, or exclude by ‘File‘ in ‘Exclusions’ for false positives when needed + <a href="https://wispydocs.pages.dev/windows/#antivirus">More Info</a>.<br/><strong>After:</strong> <strong>Note</strong> - It&#x27;s best to keep Windows Defender&#x27;s real-time protection on. You can select ‘Allow on device’ for pirated software detections like patches, or exclude by ‘File‘ in ‘Exclusions’ for false positives when needed + <a href="https://wispy.pages.dev/windows/#antivirus">More Info</a>.</li>
+<li>[privacy] <strong>Note</strong> - It&#x27;s generally best to use a paid VPN, especially if you have privacy or speed in mind. Free VPNs are mostly useful for things like unblocking websites. Remember to <a href="https://wispy.pages.dev/torrent-client/">bind</a> your VPN to your client to avoid ISP letters.<br/><strong>Before:</strong> <strong>Note</strong> - It&#x27;s generally best to use a paid VPN, especially if you have privacy or speed in mind. Free VPNs are mostly useful for things like unblocking websites. Remember to <a href="https://wispydocs.pages.dev/torrenting/">bind</a> your VPN to your client to avoid ISP letters.<br/><strong>After:</strong> <strong>Note</strong> - It&#x27;s generally best to use a paid VPN, especially if you have privacy or speed in mind. Free VPNs are mostly useful for things like unblocking websites. Remember to <a href="https://wispy.pages.dev/torrent-client/">bind</a> your VPN to your client to avoid ISP letters.</li>
+<li>[privacy] ⭐ <a href="https://wispy.pages.dev/torrent-client/"><strong>VPN Binding Guide</strong></a> - Bind VPN to Torrent Client to Avoid ISP Letters<br/><strong>Before:</strong> ⭐ <a href="https://wispydocs.pages.dev/torrenting/"><strong>VPN Binding Guide</strong></a> - Bind VPN to Torrent Client to Avoid ISP Letters<br/><strong>After:</strong> ⭐ <a href="https://wispy.pages.dev/torrent-client/"><strong>VPN Binding Guide</strong></a> - Bind VPN to Torrent Client to Avoid ISP Letters</li>
+<li>[privacy] ⭐ <a href="https://xtls.github.io/en/"><strong>Project X</strong></a> - Xray Proxy Core / <a href="https://github.com/XTLS/Xray-core">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://github.com/XTLS/Xray-core"><strong>Project X</strong></a> - Xray Proxy Core / <a href="https://t.me/projectXray">Telegram</a>, <a href="https://t.me/projectVless">2</a><br/><strong>After:</strong> ⭐ <a href="https://xtls.github.io/en/"><strong>Project X</strong></a> - Xray Proxy Core / <a href="https://github.com/XTLS/Xray-core">GitHub</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 updated</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/17ec258314f1bdbcb1f5a28eddaaa4afc48b171d</guid>
@@ -196,18 +211,6 @@
 <h3>Removed Links (1)</h3>
 <ul>
 <li>[privacy] <a href="https://github.com/j0be/PowerDeleteSuite">Power Delete Suite</a> - Reddit Auto Post Delete</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d</guid>
-      <link>https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d</link>
-      <pubDate>Tue, 01 Dec 2026 08:23:27 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> Dec Update + Updated 12 Pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/77ccc0926970062d09c8c258a6d7c3da632fd80d">77ccc092</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[privacy] <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>Before:</strong> <a href="https://iceout.org/en/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>After:</strong> <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps</li>
 </ul>]]></description>
     </item>
   </channel>

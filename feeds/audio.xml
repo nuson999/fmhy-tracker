@@ -5,9 +5,25 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/audio.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 14:31:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:42:02 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added, 1 removed</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</guid>
+      <link>https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</link>
+      <pubDate>Thu, 31 Dec 2026 06:42:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882">100259d9</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://melo.audio/">melo</a> - YouTube Music Client / Windows, Linux / <a href="https://discord.gg/T2jHMX6AcG">Discord</a></li>
+</ul>
+<h3>Removed Links (1)</h3>
+<ul>
+<li>[audio] <a href="https://github.com/anandprtp/Antra">⁠Antra</a> - Qobuz / Tidal / Amazon Music / Soulseek / Converts from Multiple Sites / <a href="https://t.me/antraaverse">Telegram</a> / <a href="https://discord.gg/J4yMnnMjqt">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbb473b82601d9b9f5d0cd08dd6b7797ced7f317</guid>

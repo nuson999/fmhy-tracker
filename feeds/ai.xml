@@ -5,9 +5,21 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/ai.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 09:15:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:42:02 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>1 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</guid>
+      <link>https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</link>
+      <pubDate>Thu, 31 Dec 2026 06:42:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882">100259d9</a></p>
+<h3>Added Links (1)</h3>
+<ul>
+<li>[ai] <a href="https://chat.thewave.cv/">Chatwave</a> - GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / <a href="https://discord.gg/eC69xNTDSV">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/745a7a59a1607c00db23239d5d8e97a3ffdeece1</guid>
@@ -273,30 +285,6 @@ Updated AI model listings with new features and links.</p>
 <h3>Removed Links (1)</h3>
 <ul>
 <li>[ai] <a href="https://paper2gal.com/">⁠Paper2Gal</a> - Turn Academic Papers into Visual Novels via AI</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5</guid>
-      <link>https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5</link>
-      <pubDate>Tue, 01 Dec 2026 09:30:42 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> small fix</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/f8f053446acec25f2cb0f09a468239eeaff9b8a5">f8f05344</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[ai] ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>Before:</strong> <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a></li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>1 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3</guid>
-      <link>https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3</link>
-      <pubDate>Tue, 01 Dec 2026 09:21:02 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 4 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/dcd139c20ffa449a9730597eae04062485d010c3">dcd139c2</a></p>
-<h3>Updated Links (1)</h3>
-<ul>
-<li>[ai] <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>After:</strong> <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a></li>
 </ul>]]></description>
     </item>
   </channel>
