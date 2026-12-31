@@ -210,22 +210,5 @@
 <li>[privacy] <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>Before:</strong> <a href="https://iceout.org/en/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps<br/><strong>After:</strong> <a href="https://www.peopleoverpapersmap.com/">People Over Papers</a> or <a href="https://www.icemap.dev/">ICE Map</a> - ICE Activity Information / Maps</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 added, 2 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</guid>
-      <link>https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</link>
-      <pubDate>Tue, 01 Dec 2026 04:42:18 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c">6974b665</a></p>
-<h3>Added Links (1)</h3>
-<ul>
-<li>[privacy] ⭐ <strong>Pi-Hole Tools</strong> - <a href="https://www.nlnetlabs.nl/projects/unbound/">DNS Resolver</a> / <a href="https://github.com/PinchToDebug/Pihole-Tray/">Tray App</a> / <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">Android Server</a> (root) / Windows, Android</li>
-</ul>
-<h3>Removed Links (2)</h3>
-<ul>
-<li>[privacy] ⭐ <strong>Pi-Hole Tools</strong> - <a href="https://github.com/zachlagden/Pi-hole-Optimized-Blocklists">Filters</a> / <a href="https://www.nlnetlabs.nl/projects/unbound/">DNS Resolver</a> / <a href="https://github.com/PinchToDebug/Pihole-Tray/">Tray App</a> / <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">Android Server</a> (root) / Windows, Android</li>
-<li>[privacy] <a href="https://dnsforge.de/">DNS Forge</a> - German DNS Servers with Four Filtering Levels</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

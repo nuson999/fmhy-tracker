@@ -1709,47 +1709,5 @@ Updated AI model listings with new features and links.</p>
 <li>[non-english] <a href="https://ar.mo3jam.com">Mo3jam</a> - Colloquial / Slang Dictionary</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>10 added, 6 updated, 9 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</guid>
-      <link>https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</link>
-      <pubDate>Tue, 01 Dec 2026 04:42:18 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c">6974b665</a></p>
-<h3>Added Links (10)</h3>
-<ul>
-<li>[ai] ⭐ <a href="https://www.vals.ai/"><strong>Vals AI</strong></a> - AI Leaderboards / Real-World Benchmarks / Coding</li>
-<li>[ai] <a href="https://www.swebench.com/">SWE-bench</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/princeton-nlp/SWE-bench">GitHub</a></li>
-<li>[audio] <a href="https://hostrider.com/">Coding Cat</a> - Lofi Radio / Nyan Cat&#x27;s Cousin</li>
-<li>[audio] <a href="https://github.com/haroldalan/singable">Singable</a> - Romanization, Translation &amp; Fetching for Spotify Web Player Lyrics</li>
-<li>[audio] <a href="https://github.com/haroldalan/singable">⁠Singable</a> - Word-by-Word Synced Lyrics, Romanization &amp; Translation for Spotify Web Player</li>
-<li>[gaming-tools] <a href="https://wkd.gg/minecraft/world-explorer/">⁠World Explorer</a> - 3D Seed Map Viewer</li>
-<li>[non-english] <a href="https://movix.online/">Movix</a> - Movies / TV / Anime</li>
-<li>[privacy] ⭐ <strong>Pi-Hole Tools</strong> - <a href="https://www.nlnetlabs.nl/projects/unbound/">DNS Resolver</a> / <a href="https://github.com/PinchToDebug/Pihole-Tray/">Tray App</a> / <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">Android Server</a> (root) / Windows, Android</li>
-<li>[social-media-tools] <a href="https://github.com/Michele0303/tiktok-live-recorder">⁠TikTok Live Recorder</a> - Record TikTok Live Streams</li>
-<li>[video] ⭐ <a href="https://ee3.me/"><strong>EE3</strong></a> or <a href="https://rips.cc/">RIPS</a> - 1080p / Pop up + Redirect Free / Invite Codes: `mpgh` or `1hack` / Requires Sign-Up</li>
-</ul>
-<h3>Updated Links (6)</h3>
-<ul>
-<li>[ai] <a href="https://aistudio.tencent.ai/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up<br/><strong>Before:</strong> <a href="https://aistudio.tencent.com/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up<br/><strong>After:</strong> <a href="https://aistudio.tencent.ai/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up</li>
-<li>[ai] ⭐ <a href="https://arena.ai/leaderboard/code/webdev"><strong>WebDev Arena</strong></a> - Web Development AI Leaderboard / Benchmarks<br/><strong>Before:</strong> <a href="https://arena.ai/leaderboard/code/webdev">WebDev Arena</a> - Coding AI Leaderboard / Benchmarks<br/><strong>After:</strong> ⭐ <a href="https://arena.ai/leaderboard/code/webdev"><strong>WebDev Arena</strong></a> - Web Development AI Leaderboard / Benchmarks</li>
-<li>[ai] <a href="https://deepswe.datacurve.ai/">DeepSWE</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://deepswe.datacurve.ai/"><strong>DeepSWE</strong></a> - Coding AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a><br/><strong>After:</strong> <a href="https://deepswe.datacurve.ai/">DeepSWE</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a></li>
-<li>[gaming-tools] ⭐ <a href="https://coderdayton.github.io/nightcap/"><strong>⁠Nightcap</strong></a> - Roblox on Linux / <a href="https://vinegarhq.org/">Vinegar (Studio Only)</a> / <a href="https://discord.com/invite/DbAUG9hBFU">Discord</a> / <a href="https://github.com/CoderDayton/nightcap/">GitHub</a><br/><strong>Before:</strong> <a href="https://coderdayton.github.io/nightcap/">⁠Nightcap</a> - Roblox on Linux / <a href="https://vinegarhq.org/">Vinegar (Studio Only)</a> / <a href="https://discord.com/invite/DbAUG9hBFU">Discord</a> / <a href="https://github.com/CoderDayton/nightcap">GitHub</a><br/><strong>After:</strong> ⭐ <a href="https://coderdayton.github.io/nightcap/"><strong>⁠Nightcap</strong></a> - Roblox on Linux / <a href="https://vinegarhq.org/">Vinegar (Studio Only)</a> / <a href="https://discord.com/invite/DbAUG9hBFU">Discord</a> / <a href="https://github.com/CoderDayton/nightcap/">GitHub</a></li>
-<li>[system-tools] <a href="https://www.mitec.cz/wp/tmx/">Task Manager DeLuxe</a>, <a href="https://www.appcontrol.com/">⁠AppControl</a> / <a href="https://discord.gg/txdQZtW8AV">Discord</a> or <a href="https://systeminformer.sourceforge.io/">System Informer</a> / <a href="https://github.com/winsiderss/systeminformer/">GitHub</a> - Task Manager Alts / Windows<br/><strong>Before:</strong> <a href="https://www.mitec.cz/tmx.html">Task Manager DeLuxe</a>, <a href="https://www.appcontrol.com/">⁠AppControl</a> / <a href="https://discord.gg/txdQZtW8AV">Discord</a> or <a href="https://systeminformer.sourceforge.io/">System Informer</a> / <a href="https://github.com/winsiderss/systeminformer/">GitHub</a> - Task Manager Alts / Windows<br/><strong>After:</strong> <a href="https://www.mitec.cz/wp/tmx/">Task Manager DeLuxe</a>, <a href="https://www.appcontrol.com/">⁠AppControl</a> / <a href="https://discord.gg/txdQZtW8AV">Discord</a> or <a href="https://systeminformer.sourceforge.io/">System Informer</a> / <a href="https://github.com/winsiderss/systeminformer/">GitHub</a> - Task Manager Alts / Windows</li>
-<li>[video] <a href="https://scorezone.cv/">⁠ScoreZone TV</a><br/><strong>Before:</strong> <a href="https://scorezonetv.live/">⁠ScoreZone TV</a><br/><strong>After:</strong> <a href="https://scorezone.cv/">⁠ScoreZone TV</a></li>
-</ul>
-<h3>Removed Links (9)</h3>
-<ul>
-<li>[ai] <a href="https://github.com/fofr/waveformer">Waveformer</a></li>
-<li>[ai] ⭐ <a href="https://www.swebench.com/"><strong>SWEBench</strong></a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/princeton-nlp/SWE-bench">GitHub</a></li>
-<li>[ai] <a href="https://aider.chat/docs/leaderboards/">Aider LLM Leaderboards</a> - Coding AI Leaderboard / Benchmarks</li>
-<li>[ai] <a href="https://www.vals.ai/">⁠Vals AI</a> - Coding AI Leaderboard / Benchmarks</li>
-<li>[audio] <a href="https://github.com/haroldalan/spotify-karaoke">⁠Spotify Karaoke</a> - Fetching, Romanization &amp; Translation for Web Player Lyrics</li>
-<li>[audio] <a href="https://github.com/haroldalan/spotify-karaoke">⁠Spotify Karaoke</a> - Karaoke, Romanization + Translation for Spotify Web Player Lyrics</li>
-<li>[image-tools] <a href="https://gfxmountain.com/stock-photos/">gfxmountain</a> - Stock Photo Collections</li>
-<li>[privacy] ⭐ <strong>Pi-Hole Tools</strong> - <a href="https://github.com/zachlagden/Pi-hole-Optimized-Blocklists">Filters</a> / <a href="https://www.nlnetlabs.nl/projects/unbound/">DNS Resolver</a> / <a href="https://github.com/PinchToDebug/Pihole-Tray/">Tray App</a> / <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">Android Server</a> (root) / Windows, Android</li>
-<li>[privacy] <a href="https://dnsforge.de/">DNS Forge</a> - German DNS Servers with Four Filtering Levels</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

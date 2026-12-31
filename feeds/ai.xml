@@ -299,31 +299,5 @@ Updated AI model listings with new features and links.</p>
 <li>[ai] <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://chat.deepseek.com/"><strong>DeepSeek</strong></a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a><br/><strong>After:</strong> <a href="https://chat.deepseek.com/">DeepSeek</a> - DeepSeek V4.1 Flash 1017 / Sign-Up / <a href="https://www.reddit.com/r/DeepSeek/">Subreddit</a> / <a href="https://discord.com/invite/Tc7c45Zzu5">Discord</a> / <a href="https://github.com/deepseek-ai">GitHub</a></li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>2 added, 3 updated, 4 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</guid>
-      <link>https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c</link>
-      <pubDate>Tue, 01 Dec 2026 04:42:18 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 12 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/6974b665c3b7dfc8f4260ab4145f43334320d11c">6974b665</a></p>
-<h3>Added Links (2)</h3>
-<ul>
-<li>[ai] ⭐ <a href="https://www.vals.ai/"><strong>Vals AI</strong></a> - AI Leaderboards / Real-World Benchmarks / Coding</li>
-<li>[ai] <a href="https://www.swebench.com/">SWE-bench</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/princeton-nlp/SWE-bench">GitHub</a></li>
-</ul>
-<h3>Updated Links (3)</h3>
-<ul>
-<li>[ai] <a href="https://aistudio.tencent.ai/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up<br/><strong>Before:</strong> <a href="https://aistudio.tencent.com/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up<br/><strong>After:</strong> <a href="https://aistudio.tencent.ai/">Tencent AI Studio</a> - Hy4 / Unlimited / Sign-Up</li>
-<li>[ai] ⭐ <a href="https://arena.ai/leaderboard/code/webdev"><strong>WebDev Arena</strong></a> - Web Development AI Leaderboard / Benchmarks<br/><strong>Before:</strong> <a href="https://arena.ai/leaderboard/code/webdev">WebDev Arena</a> - Coding AI Leaderboard / Benchmarks<br/><strong>After:</strong> ⭐ <a href="https://arena.ai/leaderboard/code/webdev"><strong>WebDev Arena</strong></a> - Web Development AI Leaderboard / Benchmarks</li>
-<li>[ai] <a href="https://deepswe.datacurve.ai/">DeepSWE</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a><br/><strong>Before:</strong> ⭐ <a href="https://deepswe.datacurve.ai/"><strong>DeepSWE</strong></a> - Coding AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a><br/><strong>After:</strong> <a href="https://deepswe.datacurve.ai/">DeepSWE</a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/datacurve-ai/deep-swe">GitHub</a></li>
-</ul>
-<h3>Removed Links (4)</h3>
-<ul>
-<li>[ai] <a href="https://github.com/fofr/waveformer">Waveformer</a></li>
-<li>[ai] ⭐ <a href="https://www.swebench.com/"><strong>SWEBench</strong></a> - Software Engineering AI Leaderboard / Benchmarks / <a href="https://github.com/princeton-nlp/SWE-bench">GitHub</a></li>
-<li>[ai] <a href="https://aider.chat/docs/leaderboards/">Aider LLM Leaderboards</a> - Coding AI Leaderboard / Benchmarks</li>
-<li>[ai] <a href="https://www.vals.ai/">⁠Vals AI</a> - Coding AI Leaderboard / Benchmarks</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

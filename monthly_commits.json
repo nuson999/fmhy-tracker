@@ -1,8 +1,31 @@
 {
   "month": "2026-12",
-  "generatedAt": "2026-12-30T23:34:40.058152Z",
-  "totalCommits": 98,
+  "generatedAt": "2026-12-31T06:10:23.929385Z",
+  "totalCommits": 99,
   "commits": [
+    {
+      "sha": "88e86f47bd62e2ccdfcbd6c99962c0ba62200528",
+      "date": "2026-12-31T00:09:56Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://flystream.net/domains) / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://flystream.net/domains) / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "e43b679346bd3b72da08bc1f0c96f6f44221d570",
       "date": "2026-12-30T00:10:18Z",
