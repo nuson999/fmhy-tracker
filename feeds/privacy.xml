@@ -201,17 +201,5 @@
 <li>[privacy] <strong>Note</strong> - Keep in mind that even with E2EE enabled metadata may still be visible to your homeserver and homeservers of those you&#x27;re chatting with.</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</guid>
-      <link>https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</link>
-      <pubDate>Tue, 01 Dec 2026 15:02:35 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561">157ebec5</a></p>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[privacy] <a href="https://github.com/j0be/PowerDeleteSuite">Power Delete Suite</a> - Reddit Auto Post Delete</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>

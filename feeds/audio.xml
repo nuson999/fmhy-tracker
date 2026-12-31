@@ -291,21 +291,5 @@
 <li>[audio] <a href="https://vgm.mmosvc.com/">VGM</a> - Game Music Radio</li>
 </ul>]]></description>
     </item>
-    <item>
-      <title>1 added, 1 removed</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</guid>
-      <link>https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561</link>
-      <pubDate>Tue, 01 Dec 2026 15:02:35 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 13 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/157ebec57299ae789fdce5869605e3bdaa9a3561">157ebec5</a></p>
-<h3>Added Links (1)</h3>
-<ul>
-<li>[audio] <a href="https://gtamusic.fun/">GTA Music</a>, <a href="https://gtaradio.net/">⁠GTA Radio</a> or <a href="https://gtav-radio-nine.vercel.app/">GTA Radio Nine</a> - GTA Radio Stations</li>
-</ul>
-<h3>Removed Links (1)</h3>
-<ul>
-<li>[audio] <a href="https://gtaradio.net/">⁠GTA Radio</a> or <a href="https://gtav-radio-nine.vercel.app/">GTA Radio Nine</a> - GTA Radio Stations</li>
-</ul>]]></description>
-    </item>
   </channel>
 </rss>
