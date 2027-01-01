@@ -1136,5 +1136,35 @@
     "text": "Unstarred squid(wtf) as it it now only supports KHInsider & JioSaavn."
    }
   ]
+ },
+ "jan-2027.md": {
+  "sha": "3871285f48fc526aee3b16e271c404e1503d832b",
+  "reasons": [
+   {
+    "kind": "r",
+    "subject": "Anna's Archive",
+    "text": "Removed Anna's Archive as its been shut down."
+   },
+   {
+    "kind": "r",
+    "subject": "Acer Movies + Vadapav",
+    "text": "Removed Acer Movies + Vadapav as both have been broken for at least 4+ weeks now."
+   },
+   {
+    "kind": "r",
+    "subject": "Scloud",
+    "text": "Removed Scloud as they've removed their free tier."
+   },
+   {
+    "kind": "r",
+    "subject": "Ziperto & Romspedia",
+    "text": "Removed Ziperto & Romspedia as they have been compromised and are now serving malicious files."
+   },
+   {
+    "kind": "r",
+    "subject": "EZTV",
+    "text": "Removed EZTV as they have been compromised and are now serving malicious files."
+   }
+  ]
  }
 }
