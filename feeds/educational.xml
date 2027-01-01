@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/educational.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 06:42:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:23:18 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5784e468855e0b16b3acbcd2877fbd8f6d07ca6b</guid>
+      <link>https://github.com/fmhy/edit/commit/5784e468855e0b16b3acbcd2877fbd8f6d07ca6b</link>
+      <pubDate>Fri, 01 Jan 2027 08:23:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 11 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5784e468855e0b16b3acbcd2877fbd8f6d07ca6b">5784e468</a></p>
+<h3>Added Links (2)</h3>
+<ul>
+<li>[educational] <a href="https://greatfamilytrees.com/">Great Family Trees</a> - Family Trees of Royalty, Historical Dynasties, and Mythological Figures</li>
+<li>[educational] <a href="https://antipolygraph.org/">⁠AntiPolygraph</a> - Learn to Avoid Wrongly Failing Polygraph</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/100259d9d1772ee557483011f3dba645b262b882</guid>

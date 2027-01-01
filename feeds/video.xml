@@ -5,9 +5,23 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feeds/video.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 04:10:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:23:18 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>3 added</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5784e468855e0b16b3acbcd2877fbd8f6d07ca6b</guid>
+      <link>https://github.com/fmhy/edit/commit/5784e468855e0b16b3acbcd2877fbd8f6d07ca6b</link>
+      <pubDate>Fri, 01 Jan 2027 08:23:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> updated 11 pages</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/5784e468855e0b16b3acbcd2877fbd8f6d07ca6b">5784e468</a></p>
+<h3>Added Links (3)</h3>
+<ul>
+<li>[video] <a href="https://watchly.bz/">Watchly</a> - 4K / Dual Audio / External Subtitles / Pop up + Redirect Free</li>
+<li>[video] ⭐ <a href="https://moovie.fun/"><strong>Moovie</strong></a> - Dual Audio / External Subtitles / Pop up + Redirect Free</li>
+<li>[video] <a href="https://ring-channel-tv.emergent.host/">⁠SlamVision</a> - Retro Wrestling</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>1 added, 1 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/ac532a43ae2d119ce0c9812fe0d97180b2254f9d</guid>
@@ -723,31 +737,6 @@
 <h3>Removed Links (1)</h3>
 <ul>
 <li>[video] <a href="https://gitlab.com/auva-app/Auva">⁠Auva</a> - Streaming App / Windows</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>5 added, 6 updated</title>
-      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</guid>
-      <link>https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be</link>
-      <pubDate>Wed, 02 Dec 2026 16:51:18 GMT</pubDate>
-      <description><![CDATA[<p><strong>Commit:</strong> updated 18 pages</p>
-<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/bbfce7aaf29c01f59dc9bfff37ad5ee9fa1ec2be">bbfce7aa</a></p>
-<h3>Added Links (5)</h3>
-<ul>
-<li>[video] <a href="https://daoban.lol/">Daoban</a> - 4K / Dual Audio / External Subtitles / Popup + Redirect Free / <a href="https://discord.com/invite/BGDypgnpUm">Discord</a></li>
-<li>[video] <a href="https://shrooms.llc/">Shrooms</a> - 4K / External Subtitles / Popup + Redirect Free</li>
-<li>[video] <a href="https://subzero.pw/">SubZero</a> - 4K / Dual Audio / Popup + Redirect Free</li>
-<li>[video] <a href="https://yt.vyla.cc/">VylaTube</a> - 66 Sources / Popup + Redirect Free</li>
-<li>[video] <a href="https://gurux.sportsguru.st/">GuruXsports</a></li>
-</ul>
-<h3>Updated Links (6)</h3>
-<ul>
-<li>[video] ⭐ <a href="https://moanatv.lfmx.app/beta"><strong>moanatv.</strong></a>, <a href="https://moanatv.live/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://lfmx.app/"><strong>moanatv.</strong></a>, <a href="https://moanatv.live/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://moanatv.lfmx.app/beta"><strong>moanatv.</strong></a>, <a href="https://moanatv.live/">2</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/7CBgYwN82F">Discord</a></li>
-<li>[video] <a href="https://www.greyboxtv.stream">GreyBox</a> - 1080p / Dual Audio / Popup + Redirect Free / <a href="https://discord.gg/avY9fYm9TA">Discord</a><br/><strong>Before:</strong> <a href="https://greyboxtv.duckdns.org">GreyBox</a> - 1080p / Dual Audio / Popup + Redirect Free / <a href="https://discord.gg/avY9fYm9TA">Discord</a><br/><strong>After:</strong> <a href="https://www.greyboxtv.stream">GreyBox</a> - 1080p / Dual Audio / Popup + Redirect Free / <a href="https://discord.gg/avY9fYm9TA">Discord</a></li>
-<li>[video] <a href="https://framextv.fun/">frameXTV</a> - 4K / External Subs / <a href="https://discord.gg/vPCHZ6PgRX">Discord</a><br/><strong>Before:</strong> <a href="https://framextv.cc/">frameXTV</a> - 4K / External Subs / <a href="https://discord.gg/vPCHZ6PgRX">Discord</a><br/><strong>After:</strong> <a href="https://framextv.fun/">frameXTV</a> - 4K / External Subs / <a href="https://discord.gg/vPCHZ6PgRX">Discord</a></li>
-<li>[video] <a href="https://aurasports.biz/">AuraSports</a>, <a href="https://aurasports.xyz/">2</a> / <a href="https://discord.gg/NPuBAJZy7Y">Discord</a><br/><strong>Before:</strong> <a href="https://aurasports.cfd/">AuraSports</a>, <a href="https://aurasports.xyz/">2</a> / <a href="https://discord.gg/NPuBAJZy7Y">Discord</a><br/><strong>After:</strong> <a href="https://aurasports.biz/">AuraSports</a>, <a href="https://aurasports.xyz/">2</a> / <a href="https://discord.gg/NPuBAJZy7Y">Discord</a></li>
-<li>[video] <a href="https://scorezonetv.cv/">⁠ScoreZone TV</a><br/><strong>Before:</strong> <a href="https://scorezone.cv/">⁠ScoreZone TV</a><br/><strong>After:</strong> <a href="https://scorezonetv.cv/">⁠ScoreZone TV</a></li>
-<li>[video] <a href="https://www.fctv33go.skin/">⁠FCTV33</a> / <a href="https://t.me/madplay77_b">Telegram</a><br/><strong>Before:</strong> <a href="https://www.fctv33go.beauty/">⁠FCTV33</a> / <a href="https://t.me/madplay77_b">Telegram</a><br/><strong>After:</strong> <a href="https://www.fctv33go.skin/">⁠FCTV33</a> / <a href="https://t.me/madplay77_b">Telegram</a></li>
 </ul>]]></description>
     </item>
   </channel>

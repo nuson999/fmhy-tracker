@@ -1,8 +1,162 @@
 {
   "month": "2027-01",
-  "generatedAt": "2027-01-01T06:45:12.982249Z",
-  "totalCommits": 3,
+  "generatedAt": "2027-01-01T19:47:21.619385Z",
+  "totalCommits": 4,
   "commits": [
+    {
+      "sha": "5784e468855e0b16b3acbcd2877fbd8f6d07ca6b",
+      "date": "2027-01-01T08:23:18Z",
+      "message": "updated 11 pages",
+      "added": [
+        {
+          "link": "* [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Instant / Slides / Google Login or Phone # Required / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [Kimi](https://www.kimi.ai/), [2](https://www.kimi.com/) - Kimi K3.2 / Slides / Google Login or Phone # Required / [Subreddit](https://www.reddit.com/r/kimi/) / [Discord](https://discord.gg/TYU2fdJykW) / [GitHub](https://github.com/MoonshotAI)",
+          "level": "minor"
+        },
+        {
+          "link": "* [⁠LongCat](https://longcat.ai/chat/) - LongCat 2.6 Flash / Sign-Up / Unlimited / [X](https://x.com/Meituan_LongCat)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [⁠LongCat](https://longcat.ai/chat/) - LongCat 2.5 / Sign-Up / Unlimited / [X](https://x.com/Meituan_LongCat)",
+          "level": "minor"
+        },
+        {
+          "link": "* [⁠Solar](https://solar-chat.upstage.ai/), [2](https://console.upstage.ai/playground/chat) - Solar Pro 4 / Solar Mini 4.5 / No Sign-Up / Unlimited / [Discord](https://discord.com/invite/Cge9FYjV4h)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [⁠Solar](https://solar-chat.upstage.ai/), [2](https://console.upstage.ai/playground/chat) - Solar Pro 4 / No Sign-Up / [Discord](https://discord.com/invite/Cge9FYjV4h)",
+          "level": "minor"
+        },
+        {
+          "link": "* [⁠Sakana Chat](https://chat.sakana.ai/) - Multiple Models /Namazu (No Sign-Up) and Fugu Max 2.0 (Sign-Up)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [⁠Sakana Chat](https://chat.sakana.ai/) - Multiple Models /Namazu (No Sign-Up) and Fugu Max 1.0 (Sign-Up)",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[Vibes](https://vibes.ai/)** - Muse Video / Meta Sign-Up",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Vibes](https://vibes.ai/)** - Unlimited / May Require Meta Sign-Up",
+          "level": "minor"
+        },
+        {
+          "link": "* ⭐ **[Meta AI](https://www.meta.ai/)** - Muse Image / Generating + Editing / Meta Sign-Up / Unlimited",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[Meta AI](https://www.meta.ai/)** - Muse Image / Generating + Editing / Unlimited / May Require Meta Sign-Up",
+          "level": "minor"
+        },
+        {
+          "link": "* [Bing Create](https://www.bing.com/images/create) - MAI-Image-2.6-Flash / Editing + Generating / Sign-Up / Unlimited",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [Bing Create](https://www.bing.com/images/create) - AI-Image-2.6-Flash / Editing + Generating / Sign-Up / Unlimited",
+          "level": "minor"
+        },
+        {
+          "link": "* [Qwen](https://chat.qwen.ai/) - Qwen-Image 3.0 / Generating + Editing / Sign-Up / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)",
+          "source": "ai",
+          "type": "updated",
+          "relatedLink": "* [Qwen](https://chat.qwen.ai/) - 30 Per 24 Hours / Editing / Sign-Up / [Discord](https://discord.com/invite/CV4E9rpNSD) / [GitHub](https://github.com/QwenLM)",
+          "level": "minor"
+        },
+        {
+          "link": "* 🌐 **[Let's Code](https://www.lets-code.co.in/articles/Awesome-Github-Repositories/)** - Dev Focused Git Repos",
+          "source": "developer-tools",
+          "type": "new"
+        },
+        {
+          "link": "* 🌐 **[⁠an-eye](https://rentry.co/an-eye)** or **[⁠Skills (Anthropic)](https://github.com/anthropics/skills)** - AI Agent Skill Indexes",
+          "source": "developer-tools",
+          "type": "updated",
+          "relatedLink": "* 🌐 **[⁠an-eye](https://rentry.co/an-eye)** - AI Agent Skill Indexes",
+          "level": "minor"
+        },
+        {
+          "link": "* [⁠Lurker](https://lurker.chat/) - Self-hosted IRC Client",
+          "source": "downloading",
+          "type": "new"
+        },
+        {
+          "link": "* [Great Family Trees](https://greatfamilytrees.com/) - Family Trees of Royalty, Historical Dynasties, and Mythological Figures",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠AntiPolygraph](https://antipolygraph.org/) - Learn to Avoid Wrongly Failing Polygraph",
+          "source": "educational",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **CS.RIN Tools** - [Status](https://stats.uptimerobot.com/QCEXR5FemB) / [Enhancements](https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod) / [Steam Buttons](https://github.com/Altansar69/CS.RIN.RU-Enhanced-external) / [Cover Hover + Grid View](https://greasyfork.org/scripts/560361) / [Steam Hover](https://greasyfork.org/scripts/580613) / [Search Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/csrin-search.md)",
+          "source": "gaming",
+          "type": "updated",
+          "relatedLink": "* ⭐ **CS.RIN Tools** - [Status](https://csrinstaff.writeas.com/) / [Enhancements](https://github.com/SubZeroPL/cs-rin-ru-enhanced-mod) / [Steam Buttons](https://github.com/Altansar69/CS.RIN.RU-Enhanced-external) / [Cover Hover + Grid View](https://greasyfork.org/scripts/560361) / [Steam Hover](https://greasyfork.org/scripts/580613) / [Search Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/csrin-search.md)",
+          "level": "major"
+        },
+        {
+          "link": "* [Image Scrubber](https://everestpipkin.github.io/image-scrubber/) or [Blur](https://blur.tool.arambartholl.com/) - Blur Faces / Scrub Metadata",
+          "source": "image-tools",
+          "type": "updated",
+          "relatedLink": "* [Image Scrubber](https://everestpipkin.github.io/image-scrubber/) - Blur Images / Scrub Metadata",
+          "level": "minor"
+        },
+        {
+          "link": "* [⁠Proton Meet](https://proton.me/meet) - Video Chat / All Platforms / [GitHub](https://github.com/ProtonMeet)",
+          "source": "internet-tools",
+          "type": "updated",
+          "relatedLink": "* [⁠Proton Meet](https://proton.me/meet) - Video Chat / All Platforms",
+          "level": "minor"
+        },
+        {
+          "link": "* [YT Interruptions Fix](https://addons.mozilla.org/en-US/firefox/addon/youtube-interruptions-fix/), [YouT-ube](https://www.yout-ube.com/) or [MUI Tube](https://muitube.com/) - Bypass YouTubes Interruptions / Delay",
+          "source": "privacy",
+          "type": "new"
+        },
+        {
+          "link": "* [YT Interruptions Fix](https://addons.mozilla.org/en-US/firefox/addon/youtube-interruptions-fix/) - Bypass YouTubes Interruptions / Delay",
+          "source": "social-media-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [Blur](https://blur.tool.arambartholl.com/) - Blur Faces in Videos",
+          "source": "video-tools",
+          "type": "new"
+        },
+        {
+          "link": "* [Watchly](https://watchly.bz/) - 4K / Dual Audio / External Subtitles / Pop up + Redirect Free",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* ⭐ **[Moovie](https://moovie.fun/)** - Dual Audio / External Subtitles / Pop up + Redirect Free",
+          "source": "video",
+          "type": "new"
+        },
+        {
+          "link": "* [⁠SlamVision](https://ring-channel-tv.emergent.host/) - Retro Wrestling",
+          "source": "video",
+          "type": "new"
+        }
+      ],
+      "removed": [
+        {
+          "link": "* [⁠Inception](https://chat.inceptionlabs.ai/) - Mercury 3 / No Sign-Up / Unlimited",
+          "source": "ai",
+          "type": "removed"
+        },
+        {
+          "link": "* [YouT-ube](https://www.yout-ube.com/) or [MUI Tube](https://muitube.com/) - Bypass YouTubes Forced uBO Player Delay",
+          "source": "privacy",
+          "type": "removed"
+        }
+      ],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "ac532a43ae2d119ce0c9812fe0d97180b2254f9d",
       "date": "2027-01-01T04:10:21Z",
