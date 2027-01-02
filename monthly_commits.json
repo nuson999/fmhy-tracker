@@ -1,8 +1,31 @@
 {
   "month": "2027-01",
-  "generatedAt": "2027-01-01T19:47:21.619385Z",
-  "totalCommits": 4,
+  "generatedAt": "2027-01-02T05:59:58.237821Z",
+  "totalCommits": 5,
   "commits": [
+    {
+      "sha": "33348eb8878b1c44a4f68931f6a8a907da7aa446",
+      "date": "2027-01-02T00:09:09Z",
+      "message": "chore: rotate streaming aggregators (FIFO)",
+      "added": [
+        {
+          "link": "* 🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* 🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)",
+          "level": "cosmetic"
+        },
+        {
+          "link": "* ⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)",
+          "source": "video",
+          "type": "updated",
+          "relatedLink": "* ⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)",
+          "level": "cosmetic"
+        }
+      ],
+      "removed": [],
+      "isMonthlyHistorical": true
+    },
     {
       "sha": "5784e468855e0b16b3acbcd2877fbd8f6d07ca6b",
       "date": "2027-01-01T08:23:18Z",

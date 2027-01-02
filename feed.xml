@@ -5,9 +5,22 @@
     <link>https://nuson999.github.io/fmhy-tracker</link>
     <description><![CDATA[Track changes in the FMHY repository - new, updated, and removed links]]></description>
     <atom:link href="https://nuson999.github.io/fmhy-tracker/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 19:47:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:59:56 GMT</lastBuildDate>
     <generator>FMHY Tracker</generator>
     <language>en-us</language>
+    <item>
+      <title>2 updated</title>
+      <guid isPermaLink="true">https://github.com/fmhy/edit/commit/33348eb8878b1c44a4f68931f6a8a907da7aa446</guid>
+      <link>https://github.com/fmhy/edit/commit/33348eb8878b1c44a4f68931f6a8a907da7aa446</link>
+      <pubDate>Sat, 02 Jan 2027 00:09:09 GMT</pubDate>
+      <description><![CDATA[<p><strong>Commit:</strong> chore: rotate streaming aggregators (FIFO)</p>
+<p><strong>SHA:</strong> <a href="https://github.com/fmhy/edit/commit/33348eb8878b1c44a4f68931f6a8a907da7aa446">33348eb8</a></p>
+<h3>Updated Links (2)</h3>
+<ul>
+<li>[video] 🌟 <a href="https://vivarium.st/"><strong>Vivarium</strong></a>, <a href="https://vivarium.cx/">2</a> or <a href="https://sinya.st/">Sinya</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/pxVxUdFxj5">Discord</a><br/><strong>Before:</strong> 🌟 <a href="https://vivarium.st/"><strong>Vivarium</strong></a>, <a href="https://vivarium.cx/">2</a> or <a href="https://sinya.st/">Sinya</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/pxVxUdFxj5">Discord</a><br/><strong>After:</strong> 🌟 <a href="https://vivarium.st/"><strong>Vivarium</strong></a>, <a href="https://vivarium.cx/">2</a> or <a href="https://sinya.st/">Sinya</a> - 4K / Dual Audio / External Subs / Ad-Toggle / <a href="https://discord.gg/pxVxUdFxj5">Discord</a></li>
+<li>[video] ⭐ <a href="https://bingebang.sx/"><strong>BingeBang</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://bingebang.club/">Status</a> / <a href="https://discord.com/invite/v3EmsANYNM">Discord</a><br/><strong>Before:</strong> ⭐ <a href="https://bingebang.sx/"><strong>BingeBang</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://bingebang.club/">Status</a> / <a href="https://discord.com/invite/v3EmsANYNM">Discord</a><br/><strong>After:</strong> ⭐ <a href="https://bingebang.sx/"><strong>BingeBang</strong></a> - 4K / External Subs / Ad-Toggle / <a href="https://bingebang.club/">Status</a> / <a href="https://discord.com/invite/v3EmsANYNM">Discord</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>10 added, 12 updated, 2 removed</title>
       <guid isPermaLink="true">https://github.com/fmhy/edit/commit/5784e468855e0b16b3acbcd2877fbd8f6d07ca6b</guid>
